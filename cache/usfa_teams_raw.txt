@@ -1,17 +1,15 @@
 T|45771|10 Under Girls|Alabama Fury 10u Hall|C-Class
 T|45771|10 Under Girls|Big Bend Lightning Parsons|B-Class
 T|45771|10 Under Girls|Bluewave|C-Class
-T|45771|10 Under Girls|Dothan Warriors Rogers|C-Class
+T|45771|10 Under Girls|Elite Academy Titans (Obert)|B-Class
 T|45771|10 Under Girls|Florida Rise|C-Class
 T|45771|10 Under Girls|Havoc Miller 10U|C-Class
 T|45771|10 Under Girls|Jacksonville Storm|B-Class
 T|45771|10 Under Girls|Power Softball Gulf South|C-Class
 T|45771|10 Under Girls|Power Softball Gulf South 10u Jenkins|C-Class
 T|45771|10 Under Girls|Purple Reign|B-Class
-T|45771|10 Under Girls|Sowega Lady Spartans|C-Class
 T|45771|12 Under Girls|Alabama Fury 12u - Aplin|B-Class
 T|45771|12 Under Girls|Alabama Fury Jones 11u|
-T|45771|12 Under Girls|AP Rucker 12u|B-Class
 T|45771|12 Under Girls|Big Bend Lightning Briscoe|B-Class
 T|45771|12 Under Girls|Elite Academy Titans 12U (Tuel)|C-Class
 T|45771|12 Under Girls|Panhandle Heat-Mock|C-Class
@@ -44,6 +42,7 @@ T|45791|14 Under Girls|Stars Fastpitch - GA - Czarnecke|B-Class
 T|45791|14 Under Girls|West Cobb Crush 2013|B-Class
 T|45791|16 Under Girls|Georgia Finesse|B-Class
 T|45791|18 Under Girls|WGS Elite|C-Class
+T|45824|8 Under Girls|AL Firecrackers - Spurlock|C-Class
 T|45824|8 Under Girls|Blue Crush 2036|League/Rec
 T|45824|8 Under Girls|Carrollton Dirt Divas 8U|C-Class
 T|45824|8 Under Girls|Naturals 8u|C-Class
@@ -140,24 +139,25 @@ T|46020|16U C-CLASS|Firecrackers Kay/Barnes|C-Class
 T|46020|18U OPEN|Midwest Aftershock - BT|A-Class
 T|46020|18U OPEN|Oklahoma Bombers 18u Gold|A-Class
 T|46020|18U C-CLASS|Texas Inferno 08|C-Class
-T|46031|11 Under Girls|D1VISION Softball 12U GA Elite|B-Class
-T|46031|14 Under Girls|FOD Select Winfrey|C-Class
-T|46031|16 Under Girls|7i Lady Royals Foster 16U|B-Class
-T|46031|16 Under Girls|Atlanta Crush 16U Hebert|B-Class
-T|46031|16 Under Girls|Atlanta Premier MMR|B-Class
-T|46031|16 Under Girls|Brooks Pressure 16u|B-Class
-T|46031|16 Under Girls|Ga Fire Banes 16u|B-Class
-T|46031|16 Under Girls|GA FIRE WILKINS|C-Class
-T|46031|16 Under Girls|Georgia Finesse|B-Class
-T|46031|16 Under Girls|Georgia Misfits 16U-Gibel|C-Class
-T|46031|16 Under Girls|Georgia Strike|C-Class
-T|46031|16 Under Girls|Impact Caymol- Helms|B-Class
-T|46031|16 Under Girls|North Georgia Menace|B-Class
-T|46031|16 Under Girls|Smoke Fastpitch|C-Class
-T|46031|18 Under Girls|Dirty Diamonds Bell|B-Class
-T|46031|18 Under Girls|Georgia United Elite|B-Class
-T|46031|18 Under Girls|RELENTLESS RIVALS|C-Class
-T|46031|18 Under Girls|Sharon Springs Spartans|B-Class
+T|46031|11 Under Girls|D1VISION Softball 12U GA Elite|Pay Later
+T|46031|14 Under Girls|FOD Select Winfrey|Pay Later
+T|46031|16 Under Girls|7i Lady Royals Foster 16U|Accepted
+T|46031|16 Under Girls|Atlanta Crush 16U Hebert|Accepted
+T|46031|16 Under Girls|Brooks Pressure 16u|Accepted
+T|46031|16 Under Girls|Ga Fire Banes 16u|Pay Later
+T|46031|16 Under Girls|GA FIRE WILKINS|Accepted
+T|46031|16 Under Girls|Georgia Finesse|Accepted
+T|46031|16 Under Girls|Georgia Misfits 16U-Gibel|Pay Later
+T|46031|16 Under Girls|Georgia Strike|Accepted
+T|46031|16 Under Girls|Impact Caymol- Helms|Accepted
+T|46031|16 Under Girls|North Georgia Menace|Pay Later
+T|46031|16 Under Girls|Smoke Fastpitch|Pay Later
+T|46031|18 Under Girls|Dirty Diamonds Bell|Accepted
+T|46031|18 Under Girls|Georgia Crush - Rose|Accepted
+T|46031|18 Under Girls|Georgia United Elite|Accepted
+T|46031|18 Under Girls|RELENTLESS RIVALS|Pay Later
+T|46031|18 Under Girls|Sharon Springs Spartans|Accepted
+T|46031|18 Under Girls|WGS Elite|Accepted
 T|46105|8 Under Girls|Lady Outlaws|C-Class
 T|46105|8 Under Girls|Lady Prospects-Roberts|C-Class
 T|46105|8 Under Girls|TN River Surge|C-Class
