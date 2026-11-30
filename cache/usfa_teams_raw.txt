@@ -2,6 +2,7 @@ T|45771|10 Under Girls|Alabama Fury 10u Hall|C-Class
 T|45771|10 Under Girls|Big Bend Lightning Parsons|B-Class
 T|45771|10 Under Girls|Bluewave|C-Class
 T|45771|10 Under Girls|Elite Academy Titans (Obert)|B-Class
+T|45771|10 Under Girls|Firecrackers- F4L Ayers|C-Class
 T|45771|10 Under Girls|Havoc Miller 10U|C-Class
 T|45771|10 Under Girls|Jacksonville Storm|B-Class
 T|45771|10 Under Girls|Power Softball Gulf South|C-Class
@@ -26,7 +27,7 @@ T|45791|10 Under Girls|Georgia Platinum Cherokee|Wait List
 T|45791|12 Under Girls|Carrollton Dirt Divas 2033|Accepted
 T|45791|12 Under Girls|CRUSH Livermore 12U|Pay Later
 T|45791|12 Under Girls|West Ga Lady Bombers|Pay Later
-T|45791|14 Under Girls|7th Inning Lady Royals - 14U - Hall|Pay Later
+T|45791|14 Under Girls|7th Inning Lady Royals - 14U - Hall|Accepted
 T|45791|14 Under Girls|Blaze Fastpitch|Accepted
 T|45791|14 Under Girls|Fayette Thunder Select|Accepted
 T|45791|14 Under Girls|Fury Platinum 2031|Pay Later
@@ -53,6 +54,7 @@ T|45825|10 Under Girls|Ga Fire - Rogers|B-Class
 T|45825|10 Under Girls|Georgia Misfits 10U|C-Class
 T|45825|12 Under Girls|Georgia Force 2033 Smith/Heggood|B-Class
 T|45825|14 Under Girls|Georgia Misfits-Holland|C-Class
+T|45982|10 Under Girls|Diamond Dogs 2034|C-Class
 T|45982|10 Under Girls|Hocking Valley Thunder|C-Class
 T|45982|10 Under Girls|Midwest Crush 10U|C-Class
 T|45982|11 Under Girls|Kryptonite softball|C-Class
