@@ -22,36 +22,31 @@ T|45771|14 Under Girls|North Florida Fire|C-Class
 T|45771|14 Under Girls|Power Softball Gulf South 14u|C-Class
 T|45771|14 Under Girls|Sowega Tribe 14U- Dickens|C-Class
 T|45771|14 Under Girls|Vibe 850|C-Class
-T|45791|10 Under Girls|Georgia Platinum Cherokee|B-Class
-T|45791|11 Under Girls|Carrollton Dirt Divas 2033|C-Class
-T|45791|12 Under Girls|CRUSH Livermore 12U|C-Class
-T|45791|12 Under Girls|Diamond Queens|C-Class
-T|45791|12 Under Girls|Ga Fire 2032 - Sappenfield|B-Class
-T|45791|12 Under Girls|Wow Factor Softball - Evans|C-Class
-T|45791|13 Under Girls|Ga Power Smith 2031|B-Class
-T|45791|14 Under Girls|7th Inning Lady Royals - 14U - Hall|C-Class
-T|45791|14 Under Girls|Blaze Fastpitch|C-Class
-T|45791|14 Under Girls|Fayette Thunder Select|C-Class
-T|45791|14 Under Girls|Fury Platinum 2031|B-Class
-T|45791|14 Under Girls|Lady Mafia 14U|C-Class
-T|45791|14 Under Girls|North Georgia Wrath|C-Class
-T|45791|14 Under Girls|Premier Fastpitch 31/32|C-Class
-T|45791|14 Under Girls|Stars Fastpitch - GA - Czarnecke|B-Class
-T|45791|14 Under Girls|West Cobb Crush 2013|B-Class
-T|45791|16 Under Girls|Georgia Finesse|B-Class
-T|45791|18 Under Girls|WGS Elite|C-Class
-T|45824|8 Under Girls|AL Firecrackers - Spurlock|C-Class
-T|45824|8 Under Girls|Blue Crush 2036|League/Rec
-T|45824|8 Under Girls|Carrollton Dirt Divas 8U|C-Class
-T|45824|8 Under Girls|Naturals 8u|C-Class
-T|45824|8 Under Girls|West Georgia Bomb Pops|C-Class
-T|45824|8 Under Girls|West Georgia Diamonds 2K18|C-Class
-T|45824|10 Under Girls|Carrollton Dirt Divas|C-Class
-T|45824|10 Under Girls|Diamond Queens-10U Nolan|League/Rec
-T|45824|10 Under Girls|Dirty Diamonds 10U|C-Class
-T|45824|10 Under Girls|Lady Mafia 10U|C-Class
-T|45824|10 Under Girls|West Georgia Diamonds 2K17|C-Class
-T|45824|10 Under Girls|West Georgia Nightmare|C-Class
+T|45791|10 Under Girls|Georgia Platinum Cherokee|Wait List
+T|45791|12 Under Girls|Carrollton Dirt Divas 2033|Accepted
+T|45791|12 Under Girls|CRUSH Livermore 12U|Pay Later
+T|45791|12 Under Girls|West Ga Lady Bombers|Pay Later
+T|45791|14 Under Girls|7th Inning Lady Royals - 14U - Hall|Pay Later
+T|45791|14 Under Girls|Blaze Fastpitch|Accepted
+T|45791|14 Under Girls|Fayette Thunder Select|Accepted
+T|45791|14 Under Girls|Fury Platinum 2031|Pay Later
+T|45791|14 Under Girls|Ga Power Smith 2031|Accepted
+T|45791|14 Under Girls|Lady Mafia 14U|Accepted
+T|45791|14 Under Girls|North Georgia Wrath|Accepted
+T|45791|14 Under Girls|Premier Fastpitch 31/32|Accepted
+T|45791|14 Under Girls|Stars Fastpitch - GA - Czarnecke|Accepted
+T|45791|14 Under Girls|West Cobb Crush 2013|Accepted
+T|45791|16 Under Girls|Georgia Finesse|Wait List
+T|45791|18 Under Girls|WGS Elite|Wait List
+T|45824|8 Under Girls|AL Firecrackers - Spurlock|Accepted
+T|45824|8 Under Girls|Blue Crush 2036|Accepted
+T|45824|8 Under Girls|Carrollton Dirt Divas 8U|Accepted
+T|45824|8 Under Girls|Naturals 8u|Accepted
+T|45824|8 Under Girls|West Georgia Diamonds 2K18|Accepted
+T|45824|10 Under Girls|Dirty Diamonds 10U|Accepted
+T|45824|10 Under Girls|Lady Mafia 10U|Accepted
+T|45824|10 Under Girls|West Georgia Diamonds 2K17|Accepted
+T|45824|10 Under Girls|West Georgia Nightmare|Accepted
 T|45825|9 Under Girls|Carrollton Dirt Divas|C-Class
 T|45825|10 Under Girls|Diamond Queens-10U Nolan|League/Rec
 T|45825|10 Under Girls|Ga Fire - Rogers|B-Class
@@ -93,6 +88,7 @@ T|46019|8U C-CLASS DIVISION|West Georgia Diamonds 2K18|C-Class
 T|46019|9U 2K17 DIVISION|ETX Triple Threat|C-Class
 T|46019|9U 2K17 DIVISION|Lady Outlaws Cruz|C-Class
 T|46019|9U 2K17 DIVISION|Power Softball Gulf South|C-Class
+T|46019|9U 2K17 DIVISION|Prodigy 2035 Vasquez|C-Class
 T|46019|9U 2K17 DIVISION|Sudden Impact 2k17-Schneider|A-Class
 T|46019|9U 2K17 DIVISION|Tennessee Impact 2k35|
 T|46019|9U 2K17 DIVISION|TN Rampage|C-Class
@@ -108,6 +104,7 @@ T|46019|10U C-CLASS DIVISION|TN HEAT|C-Class
 T|46019|11U 2K15 DIVISION|Georgia Fire 12U- Anderson|B-Class
 T|46019|11U 2K15 DIVISION|Lebanon Heat|League/Rec
 T|46019|11U 2K15 DIVISION|Militia 14|C-Class
+T|46019|11U 2K15 DIVISION|Unity Stubbs/Wiley 33/34|B-Class
 T|46019|12U OPEN DIVISION|Ohio Hawks 2k14- Gabbard|B-Class
 T|46019|12U OPEN DIVISION|Ohio Storm 2032 Streby|B-Class
 T|46019|12U OPEN DIVISION|Rhyne Park Renegades|B-Class
@@ -148,12 +145,13 @@ T|46031|16 Under Girls|Georgia Misfits 16U-Gibel|Pay Later
 T|46031|16 Under Girls|Georgia Strike|Accepted
 T|46031|16 Under Girls|Impact Caymol- Helms|Accepted
 T|46031|16 Under Girls|North Georgia Menace|Pay Later
-T|46031|16 Under Girls|Smoke Fastpitch|Pay Later
+T|46031|16 Under Girls|Smoke Fastpitch|Accepted
+T|46031|16 Under Girls|WC Crush 16U|Pay Later
 T|46031|18 Under Girls|Dirty Diamonds Bell|Accepted
 T|46031|18 Under Girls|EC Edge - Townsend '10|Accepted
 T|46031|18 Under Girls|Georgia Crush - Rose|Accepted
 T|46031|18 Under Girls|Georgia United Elite|Accepted
-T|46031|18 Under Girls|RELENTLESS RIVALS|Pay Later
+T|46031|18 Under Girls|RELENTLESS RIVALS|Accepted
 T|46031|18 Under Girls|Sharon Springs Spartans|Accepted
 T|46031|18 Under Girls|WGS Elite|Accepted
 T|46105|8 Under Girls|Lady Outlaws|C-Class
