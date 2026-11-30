@@ -2,7 +2,6 @@ T|45771|10 Under Girls|Alabama Fury 10u Hall|C-Class
 T|45771|10 Under Girls|Big Bend Lightning Parsons|B-Class
 T|45771|10 Under Girls|Bluewave|C-Class
 T|45771|10 Under Girls|Elite Academy Titans (Obert)|B-Class
-T|45771|10 Under Girls|Florida Rise|C-Class
 T|45771|10 Under Girls|Havoc Miller 10U|C-Class
 T|45771|10 Under Girls|Jacksonville Storm|B-Class
 T|45771|10 Under Girls|Power Softball Gulf South|C-Class
@@ -18,7 +17,6 @@ T|45771|12 Under Girls|Power Softball Gulf South 12u|C-Class
 T|45771|12 Under Girls|South Alabama Panthers|C-Class
 T|45771|12 Under Girls|South Georgia Spark|C-Class
 T|45771|12 Under Girls|Southwest Georgia Diamond Dealers|C-Class
-T|45771|12 Under Girls|SOWEGA TRIBE 12U|C-Class
 T|45771|12 Under Girls|Warriors 11U Messick|C-Class
 T|45771|14 Under Girls|North Florida Fire|C-Class
 T|45771|14 Under Girls|Power Softball Gulf South 14u|C-Class
@@ -52,6 +50,7 @@ T|45824|10 Under Girls|Carrollton Dirt Divas|C-Class
 T|45824|10 Under Girls|Diamond Queens-10U Nolan|League/Rec
 T|45824|10 Under Girls|Dirty Diamonds 10U|C-Class
 T|45824|10 Under Girls|Lady Mafia 10U|C-Class
+T|45824|10 Under Girls|West Georgia Diamonds 2K17|C-Class
 T|45824|10 Under Girls|West Georgia Nightmare|C-Class
 T|45825|9 Under Girls|Carrollton Dirt Divas|C-Class
 T|45825|10 Under Girls|Diamond Queens-10U Nolan|League/Rec
@@ -139,8 +138,6 @@ T|46020|16U C-CLASS|Firecrackers Kay/Barnes|C-Class
 T|46020|18U OPEN|Midwest Aftershock - BT|A-Class
 T|46020|18U OPEN|Oklahoma Bombers 18u Gold|A-Class
 T|46020|18U C-CLASS|Texas Inferno 08|C-Class
-T|46031|11 Under Girls|D1VISION Softball 12U GA Elite|Pay Later
-T|46031|14 Under Girls|FOD Select Winfrey|Pay Later
 T|46031|16 Under Girls|7i Lady Royals Foster 16U|Accepted
 T|46031|16 Under Girls|Atlanta Crush 16U Hebert|Accepted
 T|46031|16 Under Girls|Brooks Pressure 16u|Accepted
@@ -153,6 +150,7 @@ T|46031|16 Under Girls|Impact Caymol- Helms|Accepted
 T|46031|16 Under Girls|North Georgia Menace|Pay Later
 T|46031|16 Under Girls|Smoke Fastpitch|Pay Later
 T|46031|18 Under Girls|Dirty Diamonds Bell|Accepted
+T|46031|18 Under Girls|EC Edge - Townsend '10|Accepted
 T|46031|18 Under Girls|Georgia Crush - Rose|Accepted
 T|46031|18 Under Girls|Georgia United Elite|Accepted
 T|46031|18 Under Girls|RELENTLESS RIVALS|Pay Later
