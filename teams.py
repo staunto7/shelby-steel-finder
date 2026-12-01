@@ -76,7 +76,17 @@ def usssa_coming(ev):
             if len(c) >= 3 and c[1] and c[1] != "Team Name":
                 record = c[-1] if re.match(r"^\d+-\d+", c[-1]) else ""
                 current["teams"].append([c[1], c[2], record, c[0]])
-    return [d for d in divisions if d["teams"]]
+    divisions = [d for d in divisions if d["teams"]]
+    if divisions and all(not age_of(d["name"]) for d in divisions):
+        # Since late Nov 2026 USSSA sends one "Tournament Teams" table; each row's class ("14B", "10A") gives its age.
+        by_age = {}
+        for d in divisions:
+            for t in d["teams"]:
+                m = re.match(r"\s*(\d{1,2})", t[3] or "")
+                key = f"{int(m.group(1))}U" if m else (t[3].strip() or "Other")
+                by_age.setdefault(key, {"name": key, "teams": []})["teams"].append(t)
+        divisions = sorted(by_age.values(), key=lambda d: int(re.match(r"(\d+)", d["name"]).group(1)) if d["name"][0].isdigit() else 99)
+    return divisions
 
 
 def grand_slam_coming(ev):

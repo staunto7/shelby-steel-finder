@@ -216,16 +216,22 @@ def nsa():
     return eventconnect("NSA", rows, lambda e: f"https://nationalsoftballassociation.com/pages/event/{e['_key']}")
 
 
-# AL and FL associations answer scripts directly; TN, MS and GA sit behind Cloudflare on registerplay.com,
+# The AL association answers scripts directly; FL, TN, MS and GA sit behind Cloudflare on registerplay.com
+# (FL moved there in Nov 2026 when usasoftballflorida.com lapsed),
 # so the hourly job saves their feeds to cache/usa_softball_raw_<st>.json through the browser (see REFRESH.md).
-USA_DIRECT = {"AL": "usasoftballofalabama.com", "FL": "usasoftballflorida.com"}
-USA_BROWSER = {"TN": "tn.registerplay.com", "MS": "ms.registerplay.com", "GA": "ga.registerplay.com"}
+USA_DIRECT = {"AL": "usasoftballofalabama.com"}
+USA_BROWSER = {"FL": "fl.registerplay.com", "TN": "tn.registerplay.com", "MS": "ms.registerplay.com", "GA": "ga.registerplay.com"}
 
 
 def usa_softball():
     rows = []
     for host in USA_DIRECT.values():
-        for e in json.loads(get(f"https://{host}/api/v1/Event/display/active")):
+        try:  # one state's site failing shouldn't drop the others
+            found = json.loads(get(f"https://{host}/api/v1/Event/display/active"))
+        except ValueError:
+            print(f"USA Softball: {host} didn't answer with events", file=sys.stderr)
+            continue
+        for e in found:
             e["host"] = host
             rows.append(e)
     for st in USA_BROWSER:

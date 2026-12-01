@@ -45,6 +45,18 @@ jobs:
         with:
           path: site
 
+  # Separate from deploy so a stale source never blocks publishing; a failure here emails the repo owner.
+  health:
+    if: github.event_name == 'schedule'
+    needs: refresh
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check every source has fresh data
+        run: python3 -I local/health.py
+
   deploy:
     needs: refresh
     runs-on: ubuntu-latest

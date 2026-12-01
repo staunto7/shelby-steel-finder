@@ -25,7 +25,7 @@ USSSA's state sites and NSA answer 403 to GitHub's servers, so the Mac runs `loc
 
 ## Mac job: browser-only sources (runs when the Mac is on)
 
-USFA (SincSports / usfaevents.com) and USA Softball TN/MS/GA (registerplay.com) block servers, so the
+USFA (SincSports / usfaevents.com) and USA Softball FL/TN/MS/GA (registerplay.com) block servers, so the
 Mac's scheduled task refreshes them through the built-in browser:
 
 1. `cd /Users/stephentaunton/Claude/shelby-steel-finder && git pull --rebase -X theirs origin main`
@@ -33,9 +33,9 @@ Mac's scheduled task refreshes them through the built-in browser:
 3. `git add cache/ && git commit -m "Refresh browser-only sources" && git push origin main`
    (the push triggers GitHub to rebuild and republish the site). If nothing changed, skip the commit.
 
-## USA Softball TN, MS, GA (registerplay.com is behind Cloudflare, so use the browser)
+## USA Softball FL, TN, MS, GA (registerplay.com is behind Cloudflare, so use the browser)
 
-For each of `tn`, `ms`, `ga`: navigate the browser to `https://<st>.registerplay.com/`, wait a few seconds,
+For each of `fl`, `tn`, `ms`, `ga`: navigate the browser to `https://<st>.registerplay.com/`, wait a few seconds,
 run this JavaScript in the page (replace `<st>`), and save the returned JSON to
 `cache/usa_softball_raw_<st>.json`. An empty list `[]` is a valid result (no events posted).
 
