@@ -9,6 +9,7 @@ T|45771|10 Under Girls|Jacksonville Storm|B-Class
 T|45771|10 Under Girls|Power Softball Gulf South|C-Class
 T|45771|10 Under Girls|Power Softball Gulf South 10u Jenkins|C-Class
 T|45771|10 Under Girls|Purple Reign|B-Class
+T|45771|10 Under Girls|Tallahassee Lady Bombers 10U|B-Class
 T|45771|12 Under Girls|Alabama Fury 12u - Aplin|B-Class
 T|45771|12 Under Girls|Alabama Fury Jones 11u|
 T|45771|12 Under Girls|Big Bend Lightning Briscoe|B-Class
@@ -24,20 +25,24 @@ T|45771|14 Under Girls|North Florida Fire|C-Class
 T|45771|14 Under Girls|Power Softball Gulf South 14u|C-Class
 T|45771|14 Under Girls|Sowega Tribe 14U- Dickens|C-Class
 T|45771|14 Under Girls|Vibe 850|C-Class
+T|45791|8 Under Girls|Carrollton Dirt Divas 8U|Accepted
+T|45791|8 Under Girls|Naturals 8u|Accepted
+T|45791|8 Under Girls|West Georgia Diamonds 2K18|Accepted
+T|45791|10 Under Girls|Dirty Diamonds 10U|Accepted
 T|45791|10 Under Girls|Georgia Platinum Cherokee|Wait List
-T|45791|12 Under Girls|Carrollton Dirt Divas 2033|Accepted
 T|45791|12 Under Girls|Cherokee Crush|Pending
 T|45791|12 Under Girls|CRUSH Livermore 12U|Pay Later
 T|45791|12 Under Girls|West Ga Lady Bombers|Pay Later
 T|45791|14 Under Girls|7th Inning Lady Royals - 14U - Hall|Accepted
 T|45791|14 Under Girls|Blaze Fastpitch|Accepted
 T|45791|14 Under Girls|Fayette Thunder Select|Accepted
-T|45791|14 Under Girls|Fury Platinum 2031|Pay Later
+T|45791|14 Under Girls|Fury Platinum 2031|Accepted
 T|45791|14 Under Girls|Ga Power Smith 2031|Accepted
 T|45791|14 Under Girls|Lady Mafia 14U|Accepted
 T|45791|14 Under Girls|North Georgia Wrath|Accepted
 T|45791|14 Under Girls|Premier Fastpitch 31/32|Accepted
 T|45791|14 Under Girls|Stars Fastpitch - GA - Czarnecke|Accepted
+T|45791|14 Under Girls|Underestimate Me|Pay Later
 T|45791|14 Under Girls|West Cobb Crush 2013|Accepted
 T|45791|16 Under Girls|Georgia Finesse|Wait List
 T|45791|18 Under Girls|WGS Elite|Wait List
