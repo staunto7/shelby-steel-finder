@@ -1,3 +1,4 @@
 __pycache__/
 .DS_Store
 cache/*_raw.json
+cache/games_checked.json

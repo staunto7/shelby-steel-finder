@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Pool play (with standings/seeding), brackets and final results for tournaments Shelby Steel is registered in.
+"""Pool play (with standings/seeding), brackets and final results for tournaments in our states.
 
 Reads site/ours.json and site/data.json; writes site/games/<event id>.json plus site/games/index.json.
 Runs from the game-day GitHub workflow every 15 minutes Thu–Sun; exits quickly when nothing is in its window.
 USSSA (Game Center API) and MVP (iTournamentBrackets) are supported; other sanctions link out until added.
 """
-import datetime as dt, json, re, subprocess, sys, urllib.parse
+import datetime as dt, json, os, re, subprocess, sys, urllib.parse
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -154,33 +155,68 @@ def mvp_games(ev, ages):
 READERS = {"USSSA": usssa_games, "MVP": mvp_games}
 
 
+def roster(result):
+    """Every team name in the posted pools, standings and results, by age, so the app can tell which
+    tournaments the teams a parent follows are in (even after the tournament leaves the listings)."""
+    out = {}
+    for d in result["divisions"]:
+        m = re.match(r"\s*(\d{1,2})", d["name"])
+        age = m.group(1) if m else ("18" if re.search(r"\bHS\b|high school", d["name"], re.I) else "0")
+        names = out.setdefault(age, set())
+        for p in d["pools"]:
+            names.update(n for g in p["games"] for n in (g["a"], g["b"]) if n)
+            names.update(r["team"] for r in p.get("standings") or [] if r.get("team"))
+        names.update(r["team"] for r in d.get("results") or [] if r.get("team"))
+    return {a: sorted(n) for a, n in out.items() if n}
+
+
 def main():
+    """Shelby Steel tournaments (ours.json) every run; every other USSSA/MVP tournament in our states from two days
+    before it starts through the day after, at most hourly, so any team a parent follows has pools and standings."""
     ours = json.loads((SITE / "ours.json").read_text())
+    data = json.loads((SITE / "data.json").read_text())
     OUT.mkdir(exist_ok=True)
     index_path = OUT / "index.json"
     index = json.loads(index_path.read_text()) if index_path.exists() else {}
-    now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
+    checked_path = ROOT / "cache" / "games_checked.json"  # local only (.gitignore): when each event was last read
+    checked = json.loads(checked_path.read_text()) if checked_path.exists() else {}
+    now_dt = dt.datetime.now(dt.timezone.utc)
+    now = now_dt.isoformat(timespec="minutes")
+    readers = dict(READERS)
+    if os.environ.get("GITHUB_ACTIONS"):
+        readers.pop("USSSA")  # USSSA blocks GitHub's servers; the Mac job reads it
     lo, hi = (TODAY - dt.timedelta(days=WINDOW_AFTER)).isoformat(), (TODAY + dt.timedelta(days=WINDOW_BEFORE)).isoformat()
+    soon = (TODAY + dt.timedelta(days=2)).isoformat()
     wanted = {}
     for r in ours.get("registrations", []):
-        if r.get("eventId") and r.get("sanction") in READERS and r["start"] <= hi and (r.get("end") or r["start"]) >= lo:
-            w = wanted.setdefault(r["eventId"], {"ev": r, "ages": set()})
-            age = re.match(r"(\d+)U", r.get("team") or "")
-            if age:
-                w["ages"].add(int(age.group(1)))
+        if r.get("eventId") and r.get("sanction") in readers and r["start"] <= hi and (r.get("end") or r["start"]) >= lo:
+            wanted.setdefault(r["eventId"], {"ev": r, "priority": True})
+    for e in data["events"]:
+        if e["sanction"] in readers and e["start"] <= soon and (e.get("end") or e["start"]) >= lo and e["id"] not in wanted:
+            last = checked.get(e["id"])
+            if last and now_dt - dt.datetime.fromisoformat(last) < dt.timedelta(minutes=55):
+                continue  # other teams' tournaments: hourly is plenty
+            wanted[e["id"]] = {"ev": {**e, "eventId": e["id"]}, "priority": False}
     if not wanted:
-        print("no Shelby Steel tournaments in the game-day window", file=sys.stderr)
-    for eid, w in wanted.items():
+        print("no tournaments in the game-day window", file=sys.stderr)
+
+    def work(item):
+        eid, w = item
         try:
-            result = READERS[w["ev"]["sanction"]](w["ev"], w["ages"])
+            return eid, w, readers[w["ev"]["sanction"]](w["ev"], set())
         except Exception as exc:
             print(f"{w['ev']['name']}: {exc}", file=sys.stderr)
-            continue
-        if not result:
-            continue
+            return eid, w, None
+
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        results = list(pool.map(work, wanted.items()))
+    for eid, w, result in results:
+        checked[eid] = now
+        if not result or not (result["divisions"] or w["priority"]):
+            continue  # nothing posted yet for someone else's tournament: no file
         path = OUT / f"{eid}.json"
         before = json.loads(path.read_text()) if path.exists() else {}
-        if {k: v for k, v in before.items() if k != "updated"} == result and eid in index:
+        if {k: v for k, v in before.items() if k != "updated"} == result and eid in index and "roster" in index[eid]:
             continue  # nothing new; leave the files alone so the Mac and GitHub only push real changes
         result["updated"] = now
         path.write_text(json.dumps(result, separators=(",", ":")))
@@ -188,13 +224,16 @@ def main():
         index[eid] = {"updated": now, "name": ev["name"], "pools": sum(len(d["pools"]) for d in result["divisions"]),
                       "brackets": sum(len(d["brackets"]) for d in result["divisions"]),
                       "sanction": ev.get("sanction"), "start": ev["start"], "end": ev.get("end") or ev["start"],
-                      "city": ev.get("city"), "state": ev.get("state"), "url": ev.get("url"),
-                      "teams": sorted({r["team"] for r in ours["registrations"] if r.get("eventId") == eid and r.get("team")})}
-        print(f"{w['ev']['name']}: {index[eid]}", file=sys.stderr)
-    cutoff = (TODAY - dt.timedelta(days=7)).isoformat()  # drop old events from the index after a week
+                      "city": ev.get("city"), "state": ev.get("state"), "url": ev.get("url"), "roster": roster(result)}
+        print(f"{ev['name']}: {index[eid]['pools']} pools, {index[eid]['brackets']} brackets", file=sys.stderr)
+    cutoff = (TODAY - dt.timedelta(days=7)).isoformat()  # last weekend stays a week, then drops
     keep = {e["eventId"] for e in ours.get("registrations", []) if e.get("eventId")}
-    index = {k: v for k, v in index.items() if k in keep or (v.get("end") or "") >= cutoff}  # last weekend stays a week
+    index = {k: v for k, v in index.items() if k in keep or (v.get("end") or "") >= cutoff}
+    for f in OUT.glob("*.json"):
+        if f.stem != "index" and f.stem not in index:
+            f.unlink()  # old tournaments' files
     index_path.write_text(json.dumps(index, separators=(",", ":")))
+    checked_path.write_text(json.dumps({k: v for k, v in checked.items() if k in wanted or k in index}))
 
 
 if __name__ == "__main__":

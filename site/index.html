@@ -235,6 +235,33 @@ body[data-view="ours"] #find, body[data-view="games"] #find, body[data-view="our
 body:not([data-view="games"]) #gamesView{display:none!important}
 body[data-view="saved"] #tally{display:none}
 
+/* Your teams: a sheet to search for teams and pick which ones to follow. */
+.chip.add-team{border-style:dashed;text-transform:none;letter-spacing:.02em}
+.sheet{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.45);display:flex;align-items:flex-end;justify-content:center}
+.sheet[hidden]{display:none}
+.sheet-card{background:var(--surface);color:var(--ink);width:100%;max-width:640px;max-height:88vh;overflow:auto;border-radius:16px 16px 0 0;
+  padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px));display:grid;gap:12px;align-content:start}
+@media (min-width:640px){.sheet{align-items:center}.sheet-card{border-radius:16px}}
+.sheet-head{display:flex;align-items:center;justify-content:space-between}
+.sheet-head h2{margin:0;font-family:var(--f-display);font-weight:400;font-size:19px;letter-spacing:.04em;text-transform:uppercase}
+.sheet .x{width:44px;height:44px;border:0;background:none;color:var(--muted);font-size:26px;line-height:1;cursor:pointer}
+.sheet .lbl{font-family:var(--f-label);font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.sheet .hint{font-size:13px;color:var(--muted)}
+.sheet input[type=search]{width:100%;min-height:48px;font-size:16px;padding:0 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.my-row{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:8px;padding:6px 0 6px 12px;border:1px solid var(--line);border-radius:8px;margin-bottom:6px}
+.my-row .tn{font-weight:700}
+.my-row .muted{grid-column:1;color:var(--muted);font-size:13px}
+.my-row .x{grid-row:1/3;grid-column:2}
+.team-hit{display:grid;grid-template-columns:1fr auto;gap:2px 10px;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:6px;color:var(--ink);font:inherit;cursor:pointer}
+.team-hit .tn{font-weight:700}
+.team-hit .tm{grid-column:1;color:var(--muted);font-size:13px}
+.team-hit .tf{grid-row:1/3;grid-column:2;align-self:center;font:700 13px var(--f-label);letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--ink);border-radius:999px;padding:6px 12px}
+.team-hit[aria-pressed="true"] .tf{background:var(--ink);color:var(--surface)}
+.every{border:1px dashed var(--line);border-radius:8px;padding:10px 12px;margin-bottom:10px;display:grid;gap:8px}
+.import{background:var(--steel-soft);border-radius:8px;padding:12px;display:grid;gap:8px}
+.share-btn{min-height:48px;border-radius:10px;border:1px solid var(--ink);background:var(--ink);color:var(--surface);font:700 15px var(--f-label);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.share-btn.ghost{background:none;color:var(--ink)}
+
 /* Pool play tab: one block per tournament, standings first. */
 .gview{margin-top:16px}
 .gview>h2{margin:0 0 4px;font-family:var(--f-display);font-weight:400;font-size:19px;letter-spacing:.04em;text-transform:uppercase}
@@ -315,6 +342,18 @@ body[data-view="saved"] #tally{display:none}
   <button type="button" data-tab="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.8l2.8 5.9 6.4.8-4.7 4.4 1.2 6.4L12 17.2l-5.7 3.1 1.2-6.4L2.8 9.5l6.4-.8z"/></svg><span>Saved <span class="badge" id="slCount"></span></span></button>
 </nav>
 <div class="ptr" id="ptr" aria-hidden="true">Pull to refresh</div>
+<div class="sheet" id="teamsSheet" hidden>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+    <div class="sheet-head"><h2 id="sheetTitle">Your teams</h2><button type="button" class="x" id="sheetClose" aria-label="Close">×</button></div>
+    <div id="importBox"></div>
+    <div id="myList"></div>
+    <label class="lbl" for="teamQ">Add a team</label>
+    <input type="search" id="teamQ" placeholder="Team name, e.g. Lightning" enterkeyhint="search" autocomplete="off">
+    <div class="hint">Search every team registered for an upcoming tournament, in every sanction. Follow as many as you like, such as a 10U and a 12U team.</div>
+    <div id="teamResults"></div>
+    <button type="button" class="share-btn ghost" id="shareTeams">Share these teams</button>
+  </div>
+</div>
 <div class="watermark" aria-hidden="true"><svg viewBox="0 0 1931 1923"><path fill="currentColor" d="M83 83H892V511L664 423V318H330V443L892 659V1008L83 1840V751L322 846V1250L662 910V810L83 608Z"/><path fill="currentColor" d="M1848 83H1039V511L1267 423V318H1601V443L1039 659V1008L1848 1840V751L1609 846V1250L1269 910V810L1848 608Z"/></svg></div>
 
 <main class="wrap layout">
@@ -363,7 +402,7 @@ body[data-view="saved"] #tally{display:none}
     </div>
     <section class="ours" id="ours" aria-labelledby="oursTitle">
       <div class="ours-head">
-        <h2 id="oursTitle">Shelby Steel schedule</h2>
+        <h2 id="oursTitle">Your teams' schedule</h2>
         <span class="lbl">Following</span>
         <div class="seg" id="follow" role="group" aria-label="Teams you follow"></div>
       </div>
@@ -382,7 +421,7 @@ body[data-view="saved"] #tally{display:none}
 
     <section class="gview" id="gamesView" aria-labelledby="gamesTitle">
       <h2 id="gamesTitle">Pool &amp; bracket play</h2>
-      <div class="sub" id="gamesSub">Standings, games and brackets for Shelby Steel tournaments.</div>
+      <div class="sub" id="gamesSub">Seeding, standings, games and brackets for the teams you follow.</div>
       <div class="ours-head g-follow"><span class="lbl">Following</span><div class="seg" id="followGames" role="group" aria-label="Teams you follow"></div></div>
       <div id="gamesList"><div class="upd">Loading pool play…</div></div>
     </section>
@@ -435,7 +474,38 @@ const state = {
   age: saved.age || "", q: "", shortlist: false
 };
 const stars = new Set(store.get("stars", []));
-const following = new Set(store.get("following", ["8U","10U","12U"]));
+/* Followed teams. Each is a name to look for in the sanctions' team lists plus an age group (or every age), so a
+   parent can follow several (say a 10U and a 12U team) and switch each on or off. Nothing is followed until the
+   parent picks teams in search, or opens a link a coach shared. Saved on this phone. */
+const norm = s => String(s||"").toLowerCase().replace(/\s+/g, " ").trim();
+let MY = [], REGS = [], TEAM_INDEX = null;
+const teamKey = t => t.match + "|" + (t.age||"");
+function initMyTeams(){
+  const saved = store.get("myteams", null);
+  MY = Array.isArray(saved) ? saved : [];
+}
+const saveMy = () => store.set("myteams", MY);
+const activeTeams = () => MY.filter(t => t.on);
+const teamMatches = (t, name, age) => norm(name).includes(t.match) && (!t.age || !age || age === 99 || t.age === age);
+const isFollowedName = n => activeTeams().some(t => norm(n).includes(t.match));
+const ageOfRow = (name, div) => { const a = divAge(div); if (a !== 99) return a; const m = (name||"").match(/\b(\d{1,2})\s*u\b/i); return m ? +m[1] : 99; };
+/* Where the followed teams are registered: every sanction's team lists, plus the org's hand-entered registrations. */
+function computeRegs(){
+  const byId = Object.fromEntries(EVENTS.map(e => [e.id, e])), out = [], seen = new Set();
+  const add = (ev, t, extra) => { const k = ev.eventId + "|" + teamKey(t); if (seen.has(k)) return; seen.add(k);
+    out.push({...ev, ...extra, teamKey:teamKey(t), teamLabel:t.label, age:t.age || extra.age || null}); };
+  for (const [eid, info] of Object.entries(COMING)){
+    const ev = byId[eid]; if (!ev) continue;
+    for (const d of info.divisions) for (const [name] of d.teams){
+      const age = ageOfRow(name, d.name);
+      for (const t of MY) if (teamMatches(t, name, age)) add({...ev, eventId:eid}, t, {teamName:name, division:d.name, age:age===99?null:age});
+    }
+  }
+  for (const r of OURS.registrations || []) if (r.source === "manual")
+    for (const t of MY) if ((TEAM.match||[]).some(m => norm(m) === t.match) && (!t.age || t.age === parseInt(r.team))) add({...r, eventId:r.eventId || r.name}, t, {});
+  REGS = out.sort((a,b) => a.start.localeCompare(b.start));
+}
+const activeKeys = () => new Set(activeTeams().map(teamKey));
 const keyOf = e => e.sanction+"|"+e.name+"|"+e.start+"|"+e.city;
 
 /* Quick date picks, worked out from today so they never need updating. Any other range: the date pickers. */
@@ -603,8 +673,8 @@ const checkSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="curren
 /* What each sanction calls its registered-team list. */
 const LIST_NAME = {"USSSA":"Who's Coming", "USA Softball":"Who's Playing", "NSA":"Who's Playing", "USFA":"Who's Playing",
   "PGF":"Committed Teams", "MVP":"Teams Currently Registered", "Perfect Game":"Accepted Teams", "Grand Slam":"Teams"};
-function ourRegs(id){ return (OURS.registrations||[]).filter(r => r.eventId === id && following.has(r.team)); }
-const isOurEvent = id => (OURS.registrations||[]).some(r => r.eventId === id);
+function ourRegs(id){ const on = activeKeys(); return REGS.filter(r => r.eventId === id && on.has(r.teamKey)); }
+const isOurEvent = id => ourRegs(id).length > 0;
 function card(e, opts = {}){
   const s = parse(e.start), key = keyOf(e), on = stars.has(key);
   const multi = e.end && e.end !== e.start;
@@ -613,8 +683,8 @@ function card(e, opts = {}){
   const nTeams = info ? info.divisions.reduce((n,d)=>n+d.teams.length,0) : 0;
   const tag = e.sanction ? `<span class="tag" style="background:${SANCTIONS[e.sanction]?.color||"var(--muted)"}">${esc(e.sanction)}</span>` : "";
   const title = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.name)}</a>` : esc(e.name);
-  const team = opts.reg ? `<span class="team-pill">${esc(opts.reg.team||TEAM.name)}</span>` : "";
-  const flags = !opts.reg && regs.length ? regs.map(r => `<span class="reg-flag">${checkSvg}${esc(TEAM.name)} ${esc(r.team)} registered</span>`).join(" ") : "";
+  const team = opts.reg ? `<span class="team-pill">${esc(opts.reg.age ? ageLabel(opts.reg.age) : opts.reg.teamLabel)}</span>` : "";
+  const flags = !opts.reg && regs.length ? regs.map(r => `<span class="reg-flag">${checkSvg}${esc(r.teamName||r.teamLabel)} registered</span>`).join(" ") : "";
   const who = opts.reg && opts.reg.teamName ? `<span>${esc(opts.reg.teamName)}${opts.reg.division?` · ${esc(opts.reg.division)}`:""}</span>` : "";
   const id = esc(e.id||"");
   const g = e.id && GAMES[e.id];
@@ -654,13 +724,12 @@ function comingHTML(ev, age){
   const where = ev.url ? ` <a href="${esc(ev.url)}" target="_blank" rel="noopener">Check the event page ↗</a>` : "";
   if (!info || !info.divisions.length)
     return `<div class="upd">No teams posted yet. ${esc(ev.sanction||"The sanction")} calls this list “${esc(term)}”, and it shows up here once the director releases it.${where}</div>`;
-  const pats = (OURS.match||TEAM.match).map(p=>p.toLowerCase());
-  const isUs = n => pats.some(p => n.toLowerCase().includes(p));
+  const isUs = isFollowedName;
   const divs = info.divisions;
   const ages = [...new Set(divs.map(d => divAge(d.name)))].sort((x,y)=>x-y);
   if (age == null){
     const ours = divs.filter(d => d.teams.some(t => isUs(t[0]))).map(d => divAge(d.name));
-    const followed = [...following].map(t => parseInt(t)).filter(n => ages.includes(n));
+    const followed = activeTeams().map(t => t.age).filter(n => ages.includes(n));
     age = ours[0] ?? followed[0] ?? ages[0];
   }
   const note = `<div class="upd">${esc(ev.sanction)}'s “${esc(term)}” list</div>`;
@@ -669,13 +738,13 @@ function comingHTML(ev, age){
   const shown = divs.filter(d => divAge(d.name) === age);
   return note + picker + shown.map(d => {
     const us = d.teams.some(t => isUs(t[0]));
-    return `<details class="div"${us||shown.length===1?" open":""}><summary><span class="div-name">${esc(d.name)}</span><span class="div-count">${d.teams.length} teams${us?" · "+esc(TEAM.name):""}</span></summary><div class="tbl-wrap"><table class="teams-tbl"><tbody>${
+    return `<details class="div"${us||shown.length===1?" open":""}><summary><span class="div-name">${esc(d.name)}</span><span class="div-count">${d.teams.length} teams${us?" · Your team":""}</span></summary><div class="tbl-wrap"><table class="teams-tbl"><tbody>${
       d.teams.map(([n,c,r,k]) => `<tr class="${isUs(n)?"us":""}"><td>${esc(n)}${k?`<span class="cls">${esc(k)}</span>`:""}</td><td class="c">${esc(c)}</td><td class="r">${esc(r||"")}</td></tr>`).join("")
     }</tbody></table></div></details>`;
   }).join("");
 }
 
-/* Pool play and brackets: pulled every 15 minutes on game days for tournaments a Shelby Steel team is in. */
+/* Pool play and brackets: pulled on game days for USSSA and MVP tournaments (every 15 minutes for the org's teams, hourly for the rest). */
 const mapsUrl = v => "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(`${v.name}, ${v.address}`);
 const appleUrl = v => "https://maps.apple.com/?q=" + encodeURIComponent(v.name) + "&address=" + encodeURIComponent(v.address);
 /* Ballparks: from the sanction's event page, with the age groups that play at each when the sanction says so. */
@@ -686,13 +755,12 @@ function venuesFor(e, reg){
 /* Which ages to point out: the age filter, else the Shelby Steel teams registered for this event. */
 function focusAges(ev){
   if (state.age) return [+state.age];
-  return ourRegs(ev.id || ev.eventId).map(r => parseInt(r.team)).filter(Boolean);
+  return ourRegs(ev.id || ev.eventId).map(r => r.age).filter(Boolean);
 }
 function venuesHTML(ev, vs, games){
   const where = ev.url ? ` <a href="${esc(ev.url)}" target="_blank" rel="noopener">Check the event page ↗</a>` : "";
   if (!vs.length) return `<div class="upd">No ballparks posted yet. They show up here once the director adds them.${where}</div>`;
-  const pats = (OURS.match||TEAM.match).map(p=>p.toLowerCase());
-  const isUs = n => pats.some(p => (n||"").toLowerCase().includes(p));
+  const isUs = isFollowedName;
   const atVenue = (v, field) => parkOf(field, vs) === v;
   /* Once pool play posts, the field on each game tells us which ages and Shelby Steel games are at each park. */
   const rows = vs.map(v => {
@@ -713,7 +781,7 @@ function venuesHTML(ev, vs, games){
       <div class="vn">${esc(r.name)}</div>
       ${r.ages.length ? `<div class="vages">${r.ages.map(a => `<span class="${focus.includes(a)?"on":""}">${ageLabel(a)}</span>`).join("")}</div>` : ""}
       <div class="va">${esc(r.address)}</div>
-      ${r.ours.length ? `<div class="vours">${esc(TEAM.name)} here: ${r.ours.map(x => `${esc(fmtGameTime(x.time))} · ${esc(x.field)}`).join("; ")}</div>` : ""}
+      ${r.ours.length ? `<div class="vours">Your team here: ${r.ours.map(x => `${esc(fmtGameTime(x.time))} · ${esc(x.field)}`).join("; ")}</div>` : ""}
       <div class="vlinks"><a href="${mapsUrl(r)}" target="_blank" rel="noopener">Google Maps ↗</a><a href="${appleUrl(r)}" target="_blank" rel="noopener">Apple Maps ↗</a></div>
     </div>`).join("");
 }
@@ -728,9 +796,9 @@ const fieldHTML = (f, vs) => { const v = parkOf(f, vs);
 const fmtGameTime = t => { if (!t) return ""; const d = new Date(t); return `${DOW[d.getDay()]} ${d.toLocaleTimeString([], {hour:"numeric", minute:"2-digit"})}`; };
 function notPosted(ev){
   const where = ev.url ? ` <a href="${esc(ev.url)}" target="_blank" rel="noopener">Event page ↗</a>` : "";
-  return isOurEvent(ev.id)
+  return POOL_SANCTIONS.includes(ev.sanction)
     ? `<div class="upd">Pools and brackets aren't posted yet. They fill in here automatically as soon as the director posts them, usually a day or two before the first pitch.${where}</div>`
-    : `<div class="upd">Pools and brackets aren't posted here yet. They fill in automatically for tournaments a ${esc(TEAM.name)} team is in. For this one, check the sanction's page.${where}</div>`;
+    : `<div class="upd">Pools and brackets aren't posted here yet. ${esc(ev.sanction||"This sanction")}'s pools aren't pulled in here yet, so check the sanction's page.${where}</div>`;
 }
 const ordinal = n => n + (["th","st","nd","rd"][(n%100-20)%10] || ["th","st","nd","rd"][n%100] || "th");
 const num = v => v == null || v === "" ? "–" : (Number.isInteger(v) ? String(v) : Number(v).toFixed(1));
@@ -757,32 +825,34 @@ async function renderGames(focus){
   const box = document.getElementById("gamesList");
   if (!EVENTS.length) return;  // still loading
   document.getElementById("gamesTitle").textContent = "Pool & bracket play";
-  document.getElementById("gamesSub").textContent = `Seeding, standings, games and brackets for ${TEAM.name} tournaments. Checked every 15 minutes on game days.`;
-  const t = iso(today), soon = iso(new Date(today.getTime() + 14*86400e3));
-  const items = Object.entries(GAMES).map(([id, v]) => ({id, ...v, ...(EVENTS.find(e => e.id === id) || {})})).filter(i => i.start);
-  for (const r of OURS.registrations || [])  // upcoming tournaments whose pools aren't in yet
-    if (r.start <= soon && (r.end||r.start) >= t && !items.some(i => i.id === r.eventId)) items.push({id: r.eventId, ...r, waiting: true});
-  const teamsOf = it => [...new Set((OURS.registrations||[]).filter(r => r.eventId === it.id).map(r => r.team).concat(GAMES[it.id]?.teams||[]))].filter(Boolean);
-  /* Same Following buttons as the schedule (and the same saved choice): show only the teams picked. */
-  const seg = document.getElementById("followGames"); seg.innerHTML = "";
-  (OURS.teams||[]).forEach(x => seg.append(chip(x, following.has(x), () => {
-    following.has(x) ? following.delete(x) : following.add(x); store.set("following", [...following]); renderOurs(); renderGames();
-  })));
-  if (!following.size){ box.innerHTML = `<div class="none">Pick a team above to see its pools and brackets.</div>`; return; }
-  const followed = it => { const ts = teamsOf(it); return !ts.length || ts.some(x => following.has(x)); };  // unknown team: always show
-  const live = items.filter(i => (i.end||i.start) >= t && followed(i)).sort((a,b) => a.start.localeCompare(b.start));
-  const past = items.filter(i => (i.end||i.start) < t && followed(i)).sort((a,b) => b.start.localeCompare(a.start));
-  if (!live.length && !past.length && items.length){
-    box.innerHTML = `<div class="empty"><strong>Nothing for ${[...following].join(", ")} right now</strong>Pools and brackets for the teams you follow show up here as soon as the director posts them.</div>`;
-    return;
+  document.getElementById("gamesSub").textContent = "Seeding, standings, games and brackets for the teams you follow, updated through the day on game days.";
+  renderFollowChips("followGames");
+  const t = iso(today), soon = iso(new Date(today.getTime() + 14*86400e3)), act = activeTeams();
+  /* A tournament is yours when a followed team is registered for it, or appears in its posted pools and results. */
+  const hitsIn = id => { const out = []; for (const [a, names] of Object.entries(GAMES[id]?.roster || {}))
+    for (const tm of act) if (names.some(n => teamMatches(tm, n, +a || 99))) out.push(tm); return out; };
+  const items = new Map();
+  const put = (id, base, labels, ages) => { const it = items.get(id) || {id, ...base, teams:new Set(), ages:new Set()};
+    labels.forEach(x => it.teams.add(x)); ages.forEach(x => x && it.ages.add(x)); items.set(id, it); };
+  for (const [id, v] of Object.entries(GAMES)){
+    const regs = ourRegs(id), hits = hitsIn(id);
+    if (regs.length || hits.length || id === focus)
+      put(id, {...v, ...(EVENTS.find(e => e.id === id) || {})}, [...regs.map(r => r.teamLabel), ...hits.map(h => h.label)], [...regs.map(r => r.age), ...hits.map(h => h.age)]);
   }
+  for (const r of REGS)  // upcoming tournaments whose pools aren't in yet
+    if (activeKeys().has(r.teamKey) && r.start <= soon && (r.end||r.start) >= t && (!items.has(r.eventId) || items.get(r.eventId).waiting))
+      put(r.eventId, {...r, id:r.eventId, waiting:!GAMES[r.eventId]}, [r.teamLabel], [r.age]);
+  const all = [...items.values()].filter(i => i.start);
+  if (!act.length){ box.innerHTML = `<div class="none">${MY.length ? "Turn on a team above" : "Add your team above"} to see its pools and brackets.</div>`; return; }
+  const live = all.filter(i => (i.end||i.start) >= t).sort((a,b) => a.start.localeCompare(b.start));
+  const past = all.filter(i => (i.end||i.start) < t).sort((a,b) => b.start.localeCompare(a.start));
   if (!live.length && !past.length){
-    box.innerHTML = `<div class="empty"><strong>No pool play right now</strong>Pools, seeding and brackets for ${esc(TEAM.name)} tournaments show up here as soon as the director posts them, usually a day or two before the first pitch.</div>`;
+    box.innerHTML = `<div class="empty"><strong>No pool play for your teams right now</strong>Pools, seeding and brackets show up here as soon as the director posts them, usually a day or two before the first pitch.</div>`;
     return;
   }
   const head = (it, isPast) => {
     const tag = it.sanction ? `<span class="tag" style="background:${SANCTIONS[it.sanction]?.color||"var(--muted)"}">${esc(it.sanction)}</span>` : "";
-    const teams = teamsOf(it).filter(x => following.has(x)).map(x => `<span class="team-pill">${esc(x)}</span>`).join("");
+    const teams = [...it.teams].map(x => `<span class="team-pill">${esc(x)}</span>`).join("");
     const title = it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name)}</a>` : esc(it.name);
     return `<article class="gev${isPast?" past":""}" id="g-${esc(it.id)}"><h3>${teams}${tag}${title}</h3>
       <div class="meta">${fmtRange(it.start, it.end)}${it.city?` · ${esc(it.city)}, ${esc(it.state)}`:""}${isPast?" · Final":""}</div><div class="games" data-g="${esc(it.id)}"><div class="upd">Loading…</div></div></article>`;
@@ -793,13 +863,12 @@ async function renderGames(focus){
     if (!POOL_SANCTIONS.includes(it.sanction)){ el.innerHTML = `<div class="upd">${esc(it.sanction||"This sanction")} pool play isn't pulled in here yet. Check the event page for pools and brackets.${it.url?` <a href="${esc(it.url)}" target="_blank" rel="noopener">Event page ↗</a>`:""}</div>`; continue; }
     if (it.waiting || !GAMES[it.id]){ el.innerHTML = notPosted(it); continue; }
     fetch(`games/${it.id}.json?t=${Date.now()}`, {cache:"no-store"}).then(x => x.json())
-      .then(g => { el.innerHTML = gamesHTML(g, it, [...following].map(x => parseInt(x)).filter(Boolean)); if (focus === it.id) document.getElementById("g-"+it.id).scrollIntoView({behavior:"smooth"}); })
+      .then(g => { el.innerHTML = gamesHTML(g, it, [...it.ages]); if (focus === it.id) document.getElementById("g-"+it.id).scrollIntoView({behavior:"smooth"}); })
       .catch(() => { el.innerHTML = `<div class="upd">Games didn't load. Try again in a minute.</div>`; });
   }
 }
 function gamesHTML(g, ev, ages){
-  const pats = (OURS.match||TEAM.match).map(p=>p.toLowerCase());
-  const isUs = n => pats.some(p => (n||"").toLowerCase().includes(p));
+  const isUs = isFollowedName;
   if (!g.divisions.length) return notPosted(ev);
   let h = `<div class="upd">Last change ${ago(g.updated)} · checked every 15 minutes on game days · <a href="${esc(g.source)}" target="_blank" rel="noopener">Sanction's game center ↗</a></div>`;
   const divs = ages && ages.length ? g.divisions.filter(d => { const a = parseInt(d.name); return !a || ages.includes(a); }) : g.divisions;
@@ -807,13 +876,13 @@ function gamesHTML(g, ev, ages){
     h += `<div class="dv">${esc(d.name)}</div>`;
     if (d.results && d.results.length){
       const us = d.results.some(r => isUs(r.team));
-      h += `<details class="div" open><summary><span class="div-name">Final results</span><span class="div-count">${us?esc(TEAM.name)+" "+ordinal(d.results.find(r=>isUs(r.team)).place):d.results.length+" teams"}</span></summary>
+      h += `<details class="div" open><summary><span class="div-name">Final results</span><span class="div-count">${us?"Your team "+ordinal(d.results.find(r=>isUs(r.team)).place):d.results.length+" teams"}</span></summary>
         <div class="tbl-wrap"><table class="stand"><thead><tr><th>Place</th><th>Team</th><th>W-L</th></tr></thead><tbody>${
         d.results.map(r => `<tr class="${isUs(r.team)?"us":""}"><td class="seed">${r.place}</td><td>${esc(r.team)}</td><td>${r.w}-${r.l}</td></tr>`).join("")}</tbody></table></div></details>`;
     }
     for (const p of d.pools){
       const us = p.games.some(x => isUs(x.a) || isUs(x.b)) || (p.standings||[]).some(r => isUs(r.team));
-      h += `<details class="div"${us?" open":""}><summary><span class="div-name">${esc(p.name)}${p.final?" · Final":""}</span><span class="div-count">${p.games.length} games${us?" · "+esc(TEAM.name):""}</span></summary>${standingsHTML(p, g, isUs)}${p.games.length?`<div class="sub-h">Games</div>`:""}${
+      h += `<details class="div"${us?" open":""}><summary><span class="div-name">${esc(p.name)}${p.final?" · Final":""}</span><span class="div-count">${p.games.length} games${us?" · Your team":""}</span></summary>${standingsHTML(p, g, isUs)}${p.games.length?`<div class="sub-h">Games</div>`:""}${
         p.games.map(x => `<div class="game"><div class="t">${esc(fmtGameTime(x.time))}<small>${fieldHTML(x.field, g.venues)}</small></div><div>
           <div class="tm${isUs(x.a)?" us":""}"><span>${esc(x.a)}</span></div><div class="tm${isUs(x.b)?" us":""}"><span>${esc(x.b)}</span></div></div>
           <div><div class="sc">${x.as ?? ""}</div><div class="sc">${x.bs ?? ""}</div></div></div>`).join("")
@@ -826,7 +895,7 @@ function gamesHTML(g, ev, ages){
   }
   return h;
 }
-const eventById = id => EVENTS.find(e => e.id === id) || (OURS.registrations||[]).find(r => r.eventId === id) || {id};
+const eventById = id => EVENTS.find(e => e.id === id) || REGS.find(r => r.eventId === id) || {id};
 document.addEventListener("click", async e => {
   const pick = e.target.closest(".age-pick .chip");
   if (pick){ const box = pick.closest(".panel"); box.innerHTML = comingHTML(eventById(box.closest(".ev").dataset.id), +pick.dataset.age); return; }
@@ -840,7 +909,7 @@ document.addEventListener("click", async e => {
   const ev = eventById(art.dataset.id); ev.id = ev.id || ev.eventId;
   if (kind === "coming"){ if (!box.innerHTML) box.innerHTML = comingHTML(ev); return; }
   if (kind === "venues"){
-    const reg = (OURS.registrations||[]).find(r => r.eventId === ev.id);
+    const reg = REGS.find(r => r.eventId === ev.id);
     const vs = venuesFor(ev, reg);
     box.innerHTML = venuesHTML(ev, vs, null);
     if (ev.id && GAMES[ev.id]) try {
@@ -857,19 +926,108 @@ document.addEventListener("click", async e => {
   catch(err){ box.innerHTML = `<div class="upd">Games didn't load. Try again in a minute.</div>`; }
 });
 
-/* Shelby Steel schedule: registrations for the teams this viewer follows. */
+/* Following buttons (schedule and Pool & bracket): one per followed team, each on or off, plus "+ Teams". */
+function renderFollowChips(id){
+  const seg = document.getElementById(id); seg.innerHTML = "";
+  MY.forEach(t => seg.append(chip(t.label, t.on, () => { t.on = !t.on; saveMy(); refreshTeams(); })));
+  const add = document.createElement("button");
+  add.type = "button"; add.className = "chip add-team"; add.textContent = MY.length ? "+ Teams" : "+ Find your team";
+  add.addEventListener("click", openTeams); seg.append(add);
+}
+function refreshTeams(){
+  computeRegs(); renderOurs(); render();
+  if (document.body.dataset.view === "games") renderGames();
+}
+/* Our schedule: where the followed teams are registered. */
 function renderOurs(){
-  const seg = document.getElementById("follow"); seg.innerHTML = "";
-  (OURS.teams||[]).forEach(t => seg.append(chip(t, following.has(t), () => {
-    following.has(t) ? following.delete(t) : following.add(t); store.set("following", [...following]); renderOurs(); render();
-    if (document.body.dataset.view === "games") renderGames();
-  })));
-  const byId = Object.fromEntries(EVENTS.map(e => [e.id, e]));
-  const regs = (OURS.registrations||[]).filter(r => following.has(r.team) && (r.end||r.start) >= iso(today));
+  renderFollowChips("follow");
+  document.getElementById("oursTitle").textContent = "Your teams' schedule";
+  const byId = Object.fromEntries(EVENTS.map(e => [e.id, e])), on = activeKeys();
+  const regs = REGS.filter(r => on.has(r.teamKey) && (r.end||r.start) >= iso(today));
   const list = document.getElementById("oursList");
-  if (!following.size){ list.innerHTML = `<div class="none">Pick a team above to see where they're playing.</div>`; return; }
-  if (!regs.length){ list.innerHTML = `<div class="none">No upcoming tournaments found for ${[...following].join(", ")} yet. Registrations show up here automatically once the sanction lists the team.</div>`; return; }
+  if (!MY.length){ list.innerHTML = `<div class="none">Tap <b>+ Find your team</b> to search for your team and see where it's playing. You can follow more than one.</div>`; return; }
+  if (!on.size){ list.innerHTML = `<div class="none">Turn on a team above to see where they're playing.</div>`; return; }
+  if (!regs.length){ list.innerHTML = `<div class="none">No upcoming tournaments found for ${esc(activeTeams().map(t => t.label).join(", "))} yet. They show up here automatically once a sanction lists the team.</div>`; return; }
   list.innerHTML = regs.map(r => card(r.eventId && byId[r.eventId] ? byId[r.eventId] : r, {reg:r})).join("");
+}
+
+/* Your teams sheet: search every registered team, follow exact teams or every team with a name at an age. */
+const sheet = document.getElementById("teamsSheet"), teamQ = document.getElementById("teamQ");
+function teamIndex(){
+  if (TEAM_INDEX) return TEAM_INDEX;
+  const byId = Object.fromEntries(EVENTS.map(e => [e.id, e])), m = new Map();
+  for (const [eid, info] of Object.entries(COMING)){
+    const ev = byId[eid]; if (!ev) continue;
+    for (const d of info.divisions) for (const [name, city] of d.teams){
+      const age = ageOfRow(name, d.name), k = norm(name) + "|" + age;
+      const e = m.get(k) || {name, age, city:"", events:0, sanctions:new Set()};
+      e.events++; e.sanctions.add(ev.sanction); if (!e.city && city) e.city = city; m.set(k, e);
+    }
+  }
+  return TEAM_INDEX = [...m.values()];
+}
+const follows = (match, age) => MY.some(t => t.match === match && (t.age||null) === (age||null));
+function renderSheet(){
+  document.getElementById("myList").innerHTML = MY.length ? MY.map((t, i) => `<div class="my-row"><span class="tn">${esc(t.label)}</span>
+      <span class="muted">${!t.exact ? `Every team named “${esc(t.match)}”${t.age?" at "+ageLabel(t.age):", all ages"}` : "This team"}${t.on?"":" · turned off"}</span>
+      <button type="button" class="x" data-del="${i}" aria-label="Stop following ${esc(t.label)}">×</button></div>`).join("")
+    : `<div class="hint">You're not following any teams yet.</div>`;
+  const q = norm(teamQ.value), res = document.getElementById("teamResults");
+  if (q.length < 2){ res.innerHTML = ""; return; }
+  const hits = teamIndex().filter(t => norm(t.name).includes(q)).sort((a,b) => b.events - a.events || a.age - b.age).slice(0, 40);
+  const ages = [...new Set(hits.map(h => h.age))].filter(a => a !== 99).sort((a,b) => a-b);
+  const every = q.length >= 3 && hits.length ? `<div class="every"><span class="lbl">Every team named “${esc(teamQ.value.trim())}”</span>
+      <div class="seg"><button type="button" class="chip" data-every="0" aria-pressed="${follows(q, null)}">All ages</button>${ages.map(a => `<button type="button" class="chip" data-every="${a}" aria-pressed="${follows(q, a)}">${ageLabel(a)}</button>`).join("")}</div></div>` : "";
+  res.innerHTML = every + (hits.length ? hits.map(h => { const on = follows(norm(h.name), h.age === 99 ? null : h.age);
+    return `<button type="button" class="team-hit" data-name="${esc(h.name)}" data-age="${h.age}" aria-pressed="${on}"><span class="tn">${esc(h.name)}</span>
+      <span class="tm">${h.age === 99 ? "" : ageLabel(h.age) + " · "}${h.city ? esc(h.city) + " · " : ""}${h.events} tournament${h.events > 1 ? "s" : ""} · ${[...h.sanctions].map(esc).join(", ")}</span>
+      <span class="tf">${on ? "Following" : "Follow"}</span></button>`; }).join("")
+    : `<div class="hint">No team named “${esc(teamQ.value.trim())}” is registered for an upcoming tournament yet. Teams show up once they register for one.</div>`);
+}
+function toggleFollow(t){
+  const i = MY.findIndex(x => teamKey(x) === teamKey(t));
+  i >= 0 ? MY.splice(i, 1) : MY.push(t);
+  saveMy(); renderSheet(); refreshTeams();
+}
+function openTeams(){ renderSheet(); sheet.hidden = false; document.body.style.overflow = "hidden"; }
+function closeTeams(){ sheet.hidden = true; document.body.style.overflow = ""; teamQ.blur(); }
+document.getElementById("sheetClose").addEventListener("click", closeTeams);
+sheet.addEventListener("click", e => {
+  if (e.target === sheet) return closeTeams();
+  const del = e.target.closest("[data-del]");
+  if (del){ MY.splice(+del.dataset.del, 1); saveMy(); renderSheet(); refreshTeams(); return; }
+  const hit = e.target.closest(".team-hit");
+  if (hit){ const name = hit.dataset.name, age = +hit.dataset.age === 99 ? null : +hit.dataset.age;
+    toggleFollow({label: /\b\d{1,2}\s*u\b/i.test(name) || !age ? name : `${name} ${ageLabel(age)}`, match:norm(name), age, exact:true, on:true}); return; }
+  const every = e.target.closest("[data-every]");
+  if (every){ const age = +every.dataset.every || null;
+    toggleFollow({label:`${teamQ.value.trim()} ${age ? ageLabel(age) : "(all ages)"}`, match:norm(teamQ.value), age, on:true}); return; }
+  const imp = e.target.closest("[data-import]");
+  if (imp){ for (const t of PENDING_IMPORT) if (!MY.some(x => teamKey(x) === teamKey(t))) MY.push(t);
+    PENDING_IMPORT = []; document.getElementById("importBox").innerHTML = ""; saveMy(); renderSheet(); refreshTeams(); }
+});
+addEventListener("keydown", e => { if (e.key === "Escape" && !sheet.hidden) closeTeams(); });
+teamQ.addEventListener("input", renderSheet);
+/* Share: a link that offers the same teams to whoever opens it (a coach can send it to the team's parents). */
+document.getElementById("shareTeams").addEventListener("click", async e => {
+  const data = MY.map(t => [t.label, t.match, t.age || 0, t.preset ? 1 : t.exact ? 2 : 0]);
+  const url = location.origin + location.pathname + "#teams=" + encodeURIComponent(JSON.stringify(data));
+  try { if (navigator.share) await navigator.share({title:"Teams to follow", url}); else { await navigator.clipboard.writeText(url); e.currentTarget.textContent = "Link copied"; } }
+  catch(err){}
+});
+let PENDING_IMPORT = [];
+function checkImport(){
+  const m = location.hash.match(/teams=([^&]+)/); if (!m) return;
+  history.replaceState(null, "", location.pathname + location.search);
+  try {
+    PENDING_IMPORT = JSON.parse(decodeURIComponent(m[1])).slice(0, 20).map(([label, match, age, kind]) =>
+      ({label:String(label).slice(0, 80), match:norm(match).slice(0, 80), age:+age || null, preset:kind === 1, exact:kind === 2, on:true})).filter(t => t.match);
+  } catch(err){ return; }
+  PENDING_IMPORT = PENDING_IMPORT.filter(t => !MY.some(x => teamKey(x) === teamKey(t)));
+  if (!PENDING_IMPORT.length) return;
+  document.getElementById("importBox").innerHTML = `<div class="import"><strong>Follow ${PENDING_IMPORT.length === 1 ? "this team" : "these " + PENDING_IMPORT.length + " teams"}?</strong>
+    <span>${PENDING_IMPORT.map(t => esc(t.label)).join(", ")}</span><button type="button" class="share-btn" data-import>Follow</button></div>`;
+  openTeams();
 }
 
 document.getElementById("results").addEventListener("click", e => {
@@ -909,6 +1067,7 @@ async function load(){
     ]);
     if (o) OURS = o; if (c) COMING = c; if (v) VENUES = v;
     GAMES = await fetch("games/index.json?t=" + Date.now(), {cache:"no-store"}).then(x => x.ok ? x.json() : {}).catch(() => ({}));
+    TEAM_INDEX = null; computeRegs();
     renderMeta(); renderOurs(); render();
     if (document.body.dataset.view === "games") renderGames();
   }catch(err){
@@ -931,10 +1090,9 @@ function applyTeam(t){
   document.title = `${TEAM.name} Tournament Finder`;
   document.getElementById("appTitle").content = TEAM.name;
   document.getElementById("orgName").textContent = TEAM.org;
-  document.getElementById("oursTitle").textContent = `${TEAM.name} schedule`;
 }
 fetch("team.json?t=" + Date.now(), {cache:"no-store"}).then(r => r.ok ? r.json() : {}).catch(() => ({}))
-  .then(t => { try { applyTeam(t); } catch(e){} buildFilters(); filterSummary(); showView(store.get("view", "ours")); render(); load(); });
+  .then(t => { try { applyTeam(t); } catch(e){} initMyTeams(); buildFilters(); filterSummary(); showView(store.get("view", "ours")); render(); load().then(checkImport); });
 /* Manual refresh pulls the newest data right away and restarts the 15-minute timer, so the two never double up. */
 let autoTimer = null, refreshing = null;
 const startAuto = () => { clearInterval(autoTimer); autoTimer = setInterval(() => { if (document.visibilityState === "visible") load(); }, 15*60*1000); };

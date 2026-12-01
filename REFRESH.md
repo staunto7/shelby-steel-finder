@@ -94,3 +94,12 @@ both read it, and the tournament data itself is the same for every team. For a c
 - Manual registrations: registrations.json.
 - New states: most sanctions follow `states` automatically. USA Softball needs that state's site added in fetch.py,
   and the Claude browser task covers only the states it lists.
+
+## Following teams
+
+Nobody follows anything by default. Parents tap "+ Find your team", search every team registered in any sanction
+(site/coming.json), and follow exact teams or every team with a name (all ages or one age). They can follow several
+and switch each on or off; it's saved on their phone. "Share these teams" makes a link (#teams=...) that offers the
+same teams to whoever opens it. games.py pulls pool play for every USSSA/MVP tournament in our states from two days
+before it starts (every 15 minutes for the teams in site/team.json, hourly for the rest), and games/index.json lists
+each tournament's team names (roster) so the app knows which ones a parent's teams are in.
