@@ -25,11 +25,14 @@ T|45771|14 Under Girls|North Florida Fire|C-Class
 T|45771|14 Under Girls|Power Softball Gulf South 14u|C-Class
 T|45771|14 Under Girls|Sowega Tribe 14U- Dickens|C-Class
 T|45771|14 Under Girls|Vibe 850|C-Class
+T|45791|8 Under Girls|Blue Crush 2036|Accepted
 T|45791|8 Under Girls|Carrollton Dirt Divas 8U|Accepted
 T|45791|8 Under Girls|Naturals 8u|Accepted
 T|45791|8 Under Girls|West Georgia Diamonds 2K18|Accepted
 T|45791|10 Under Girls|Dirty Diamonds 10U|Accepted
 T|45791|10 Under Girls|Georgia Platinum Cherokee|Wait List
+T|45791|10 Under Girls|Lady Mafia 10U|Accepted
+T|45791|10 Under Girls|West Georgia Diamonds 2K17|Accepted
 T|45791|12 Under Girls|Cherokee Crush|Pending
 T|45791|12 Under Girls|CRUSH Livermore 12U|Pay Later
 T|45791|12 Under Girls|West Ga Lady Bombers|Pay Later
@@ -42,18 +45,12 @@ T|45791|14 Under Girls|Lady Mafia 14U|Accepted
 T|45791|14 Under Girls|North Georgia Wrath|Accepted
 T|45791|14 Under Girls|Premier Fastpitch 31/32|Accepted
 T|45791|14 Under Girls|Stars Fastpitch - GA - Czarnecke|Accepted
-T|45791|14 Under Girls|Underestimate Me|Pay Later
+T|45791|14 Under Girls|Underestimate Me|Accepted
 T|45791|14 Under Girls|West Cobb Crush 2013|Accepted
 T|45791|16 Under Girls|Georgia Finesse|Wait List
 T|45791|18 Under Girls|WGS Elite|Wait List
 T|45824|8 Under Girls|AL Firecrackers - Spurlock|Accepted
-T|45824|8 Under Girls|Blue Crush 2036|Accepted
-T|45824|8 Under Girls|Carrollton Dirt Divas 8U|Accepted
-T|45824|8 Under Girls|Naturals 8u|Accepted
-T|45824|8 Under Girls|West Georgia Diamonds 2K18|Accepted
-T|45824|10 Under Girls|Dirty Diamonds 10U|Accepted
-T|45824|10 Under Girls|Lady Mafia 10U|Accepted
-T|45824|10 Under Girls|West Georgia Diamonds 2K17|Accepted
+T|45824|8 Under Girls|Pink Venom|Pay Later
 T|45824|10 Under Girls|West Georgia Nightmare|Accepted
 T|45825|9 Under Girls|Carrollton Dirt Divas|C-Class
 T|45825|10 Under Girls|Diamond Queens-10U Nolan|League/Rec
@@ -76,6 +73,7 @@ T|45982|14 Under Girls|Lady Dukes Bellamy/Whitt 14u|B-Class
 T|45982|14 Under Girls|Lady Rams 14U|C-Class
 T|45982|14 Under Girls|M-PACT|C-Class
 T|45982|14 Under Girls|Mid Michigan 14u Groom|B-Class
+T|45982|14 Under Girls|Unity 14U-Riggs|C-Class
 T|45982|14 Under Girls|Velocity Fastpitch - Mosier|C-Class
 T|45982|14 Under Girls|WI Bandits 14U National|A-Class
 T|45982|18 Under Girls|Cincy Doom '29/'30 - Niese|C-Class
@@ -154,7 +152,7 @@ T|46031|16 Under Girls|Georgia Strike|Accepted
 T|46031|16 Under Girls|Impact Caymol- Helms|Accepted
 T|46031|16 Under Girls|North Georgia Menace|Accepted
 T|46031|16 Under Girls|Smoke Fastpitch|Accepted
-T|46031|16 Under Girls|WC Crush 16U|Pay Later
+T|46031|16 Under Girls|WC Crush 16U|Accepted
 T|46031|18 Under Girls|Dirty Diamonds Bell|Accepted
 T|46031|18 Under Girls|EC Edge - Townsend '10|Accepted
 T|46031|18 Under Girls|Georgia Crush - Rose|Accepted
