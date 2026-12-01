@@ -1,6 +1,7 @@
 T|45771|10 Under Girls|Alabama Fury 10u Hall|C-Class
 T|45771|10 Under Girls|Big Bend Lightning Parsons|B-Class
 T|45771|10 Under Girls|Bluewave|C-Class
+T|45771|10 Under Girls|EC Elite|C-Class
 T|45771|10 Under Girls|Elite Academy Titans (Obert)|B-Class
 T|45771|10 Under Girls|Firecrackers- F4L Ayers|C-Class
 T|45771|10 Under Girls|Havoc Miller 10U|C-Class
@@ -25,6 +26,7 @@ T|45771|14 Under Girls|Sowega Tribe 14U- Dickens|C-Class
 T|45771|14 Under Girls|Vibe 850|C-Class
 T|45791|10 Under Girls|Georgia Platinum Cherokee|Wait List
 T|45791|12 Under Girls|Carrollton Dirt Divas 2033|Accepted
+T|45791|12 Under Girls|Cherokee Crush|Pending
 T|45791|12 Under Girls|CRUSH Livermore 12U|Pay Later
 T|45791|12 Under Girls|West Ga Lady Bombers|Pay Later
 T|45791|14 Under Girls|7th Inning Lady Royals - 14U - Hall|Accepted
@@ -63,6 +65,7 @@ T|45982|12 Under Girls|Lady Diamondbacks 12U Nutt|C-Class
 T|45982|12 Under Girls|Miami County Blaze Maxson|C-Class
 T|45982|12 Under Girls|Mountain State Misfits|C-Class
 T|45982|12 Under Girls|OC Elite - Berry|C-Class
+T|45982|14 Under Girls|Brazos Valley Bucks 14U - Strain|C-Class
 T|45982|14 Under Girls|Kentucky Smoke|B-Class
 T|45982|14 Under Girls|Lady Dukes Bellamy/Whitt 14u|B-Class
 T|45982|14 Under Girls|Lady Rams 14U|C-Class
@@ -140,13 +143,11 @@ T|46020|18U C-CLASS|Texas Inferno 08|C-Class
 T|46031|16 Under Girls|7i Lady Royals Foster 16U|Accepted
 T|46031|16 Under Girls|Atlanta Crush 16U Hebert|Accepted
 T|46031|16 Under Girls|Brooks Pressure 16u|Accepted
-T|46031|16 Under Girls|Ga Fire Banes 16u|Pay Later
 T|46031|16 Under Girls|GA FIRE WILKINS|Accepted
 T|46031|16 Under Girls|Georgia Finesse|Accepted
-T|46031|16 Under Girls|Georgia Misfits 16U-Gibel|Pay Later
 T|46031|16 Under Girls|Georgia Strike|Accepted
 T|46031|16 Under Girls|Impact Caymol- Helms|Accepted
-T|46031|16 Under Girls|North Georgia Menace|Pay Later
+T|46031|16 Under Girls|North Georgia Menace|Accepted
 T|46031|16 Under Girls|Smoke Fastpitch|Accepted
 T|46031|16 Under Girls|WC Crush 16U|Pay Later
 T|46031|18 Under Girls|Dirty Diamonds Bell|Accepted
