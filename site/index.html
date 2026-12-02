@@ -252,6 +252,11 @@ body[data-view="saved"] #tally{display:none}
 .my-row .tn{font-weight:700}
 .my-row .muted{grid-column:1;color:var(--muted);font-size:13px}
 .my-row .x{grid-row:1/3;grid-column:2}
+.my-row .gc{grid-column:1/3;display:flex;gap:6px;align-items:center;margin:6px 12px 2px 0}
+.my-row .gc input{flex:1;min-width:0;min-height:40px;padding:0 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:16px;background:var(--surface);color:var(--ink)}
+.my-row .gc-err{grid-column:1/3;color:#b3261e;font-size:13px}
+.gc-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;font:700 12px/1 var(--f-label);letter-spacing:.08em;text-transform:uppercase;color:var(--surface);background:#1f6b3a;border-radius:6px;padding:0 10px;margin:8px 6px 0 0;text-decoration:none}
+.gc-btn:hover{filter:brightness(1.1)}
 .team-hit{display:grid;grid-template-columns:1fr auto;gap:2px 10px;width:100%;text-align:left;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;margin-bottom:6px;color:var(--ink);font:inherit;cursor:pointer}
 .team-hit .tn{font-weight:700}
 .team-hit .tm{grid-column:1;color:var(--muted);font-size:13px}
@@ -448,7 +453,7 @@ const SANCTIONS = {
 };
 /* Team settings (site/team.json): name to show and to look for in team lists, its teams, and its states.
    These defaults are used until it loads, or if it can't. */
-let TEAM = {name:"Shelby Steel", org:"Shelby Steel Softball", match:["shelby steel"], teams:["8U","10U","12U"], states:["AL","GA","FL","TN","MS"]};
+let TEAM = {name:"Shelby Steel", org:"Shelby Steel Softball", match:["shelby steel"], teams:["8U","10U","12U"], states:["AL","GA","FL","TN","MS"], gamechanger:[]};
 const STATE_NAMES = {AL:"Alabama",AR:"Arkansas",FL:"Florida",GA:"Georgia",KY:"Kentucky",LA:"Louisiana",MS:"Mississippi",NC:"North Carolina",SC:"South Carolina",TN:"Tennessee",TX:"Texas",VA:"Virginia"};
 let STATES = TEAM.states.map(c => [c, STATE_NAMES[c] || c]);
 const AGES = [6,7,8,9,10,11,12,13,14,15,16,18];
@@ -487,6 +492,17 @@ function initMyTeams(){
 const saveMy = () => store.set("myteams", MY);
 const activeTeams = () => MY.filter(t => t.on);
 const teamMatches = (t, name, age) => norm(name).includes(t.match) && (!t.age || !age || age === 99 || t.age === age);
+/* GameChanger: no API, so a team's GameChanger page is a link someone pastes in. A parent's own link is saved with
+   that followed team on their phone (and travels in a shared link); links in team.json show for everyone. */
+const gcOk = u => { try { const x = new URL(String(u).trim()); return x.protocol === "https:" && /(^|\.)(gc\.com|gamechanger\.(com|io))$/i.test(x.hostname) ? x.href : ""; } catch(e){ return ""; } };
+function gcLink(t, name){
+  if (t && t.gc) return t.gc;
+  const n = norm(name || (t && t.match));
+  const hit = (TEAM.gamechanger || []).find(g => g.match && g.url && n.includes(norm(g.match)));
+  return hit ? gcOk(hit.url) : "";
+}
+const gcBtn = (url, label) => url ? `<a class="gc-btn" href="${esc(url)}" target="_blank" rel="noopener">GameChanger${label ? " · " + esc(label) : ""} ↗</a>` : "";
+const teamByKey = k => MY.find(t => teamKey(t) === k);
 const isFollowedName = n => activeTeams().some(t => norm(n).includes(t.match));
 const ageOfRow = (name, div) => { const a = divAge(div); if (a !== 99) return a; const m = (name||"").match(/\b(\d{1,2})\s*u\b/i); return m ? +m[1] : 99; };
 /* Where the followed teams are registered: every sanction's team lists, plus the org's hand-entered registrations. */
@@ -696,7 +712,7 @@ function card(e, opts = {}){
     <div class="head">
       <h3 class="name">${team}${tag}${title}</h3>
       <div class="meta"><span><b>${esc(e.city)}, ${esc(e.state)}</b></span>${where}${who}${e.ages&&!opts.reg?`<span>${esc(e.ages)}</span>`:""}${e.fee&&!opts.reg?`<span>${esc(e.fee)}</span>`:""}${multi?`<span>${fmtRange(e.start,e.end)}</span>`:""}</div>
-      ${flags}${e.note?`<div class="note">${esc(e.note)}</div>`:""}
+      ${flags}${e.note?`<div class="note">${esc(e.note)}</div>`:""}${opts.reg ? gcBtn(gcLink(teamByKey(opts.reg.teamKey), opts.reg.teamName)) : ""}
     </div>
     ${opts.reg?"<div></div>":`<button type="button" class="star" aria-pressed="${on}" aria-label="${on?"Remove from saved":"Save tournament"}" data-k="${esc(key)}">${starSvg}</button>`}
     <div class="actions">
@@ -832,16 +848,17 @@ async function renderGames(focus){
   const hitsIn = id => { const out = []; for (const [a, names] of Object.entries(GAMES[id]?.roster || {}))
     for (const tm of act) if (names.some(n => teamMatches(tm, n, +a || 99))) out.push(tm); return out; };
   const items = new Map();
-  const put = (id, base, labels, ages) => { const it = items.get(id) || {id, ...base, teams:new Set(), ages:new Set()};
-    labels.forEach(x => it.teams.add(x)); ages.forEach(x => x && it.ages.add(x)); items.set(id, it); };
+  const put = (id, base, labels, ages, links = []) => { const it = items.get(id) || {id, ...base, teams:new Set(), ages:new Set(), gc:new Map()};
+    labels.forEach(x => it.teams.add(x)); ages.forEach(x => x && it.ages.add(x)); links.forEach(([u, l]) => u && it.gc.set(u, l)); items.set(id, it); };
   for (const [id, v] of Object.entries(GAMES)){
     const regs = ourRegs(id), hits = hitsIn(id);
     if (regs.length || hits.length || id === focus)
-      put(id, {...v, ...(EVENTS.find(e => e.id === id) || {})}, [...regs.map(r => r.teamLabel), ...hits.map(h => h.label)], [...regs.map(r => r.age), ...hits.map(h => h.age)]);
+      put(id, {...v, ...(EVENTS.find(e => e.id === id) || {})}, [...regs.map(r => r.teamLabel), ...hits.map(h => h.label)], [...regs.map(r => r.age), ...hits.map(h => h.age)],
+        [...regs.map(r => [gcLink(teamByKey(r.teamKey), r.teamName), r.teamLabel]), ...hits.map(h => [gcLink(h), h.label])]);
   }
   for (const r of REGS)  // upcoming tournaments whose pools aren't in yet
     if (activeKeys().has(r.teamKey) && r.start <= soon && (r.end||r.start) >= t && (!items.has(r.eventId) || items.get(r.eventId).waiting))
-      put(r.eventId, {...r, id:r.eventId, waiting:!GAMES[r.eventId]}, [r.teamLabel], [r.age]);
+      put(r.eventId, {...r, id:r.eventId, waiting:!GAMES[r.eventId]}, [r.teamLabel], [r.age], [[gcLink(teamByKey(r.teamKey), r.teamName), r.teamLabel]]);
   const all = [...items.values()].filter(i => i.start);
   if (!act.length){ box.innerHTML = `<div class="none">${MY.length ? "Turn on a team above" : "Add your team above"} to see its pools and brackets.</div>`; return; }
   const live = all.filter(i => (i.end||i.start) >= t).sort((a,b) => a.start.localeCompare(b.start));
@@ -855,7 +872,7 @@ async function renderGames(focus){
     const teams = [...it.teams].map(x => `<span class="team-pill">${esc(x)}</span>`).join("");
     const title = it.url ? `<a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name)}</a>` : esc(it.name);
     return `<article class="gev${isPast?" past":""}" id="g-${esc(it.id)}"><h3>${teams}${tag}${title}</h3>
-      <div class="meta">${fmtRange(it.start, it.end)}${it.city?` · ${esc(it.city)}, ${esc(it.state)}`:""}${isPast?" · Final":""}</div><div class="games" data-g="${esc(it.id)}"><div class="upd">Loading…</div></div></article>`;
+      <div class="meta">${fmtRange(it.start, it.end)}${it.city?` · ${esc(it.city)}, ${esc(it.state)}`:""}${isPast?" · Final":""}</div>${[...it.gc].map(([u, l]) => gcBtn(u, it.gc.size > 1 ? l : "")).join("")}<div class="games" data-g="${esc(it.id)}"><div class="upd">Loading…</div></div></article>`;
   };
   box.innerHTML = live.map(i => head(i, false)).join("") + (past.length ? `<div class="sub-h" style="padding:8px 0 10px">Last weekend</div>` + past.map(i => head(i, true)).join("") : "");
   for (const it of [...live, ...past]){
@@ -970,7 +987,9 @@ const follows = (match, age) => MY.some(t => t.match === match && (t.age||null) 
 function renderSheet(){
   document.getElementById("myList").innerHTML = MY.length ? MY.map((t, i) => `<div class="my-row"><span class="tn">${esc(t.label)}</span>
       <span class="muted">${!t.exact ? `Every team named “${esc(t.match)}”${t.age?" at "+ageLabel(t.age):", all ages"}` : "This team"}${t.on?"":" · turned off"}</span>
-      <button type="button" class="x" data-del="${i}" aria-label="Stop following ${esc(t.label)}">×</button></div>`).join("")
+      <button type="button" class="x" data-del="${i}" aria-label="Stop following ${esc(t.label)}">×</button>
+      <div class="gc"><input type="url" inputmode="url" data-gc="${i}" value="${esc(t.gc || "")}" placeholder="${gcLink({match:t.match}) ? "GameChanger link set by your club" : "Paste GameChanger team link (optional)"}" aria-label="GameChanger link for ${esc(t.label)}"></div></div>`).join("")
+    + `<div class="hint">GameChanger link: in the GameChanger app, open the team, tap Share, copy the link and paste it here. Each game then gets a button that opens it in GameChanger. It's saved on this phone; "Share these teams" sends it along.</div>`
     : `<div class="hint">You're not following any teams yet.</div>`;
   const q = norm(teamQ.value), res = document.getElementById("teamResults");
   if (q.length < 2){ res.innerHTML = ""; return; }
@@ -1008,9 +1027,17 @@ sheet.addEventListener("click", e => {
 });
 addEventListener("keydown", e => { if (e.key === "Escape" && !sheet.hidden) closeTeams(); });
 teamQ.addEventListener("input", renderSheet);
+sheet.addEventListener("change", e => {
+  const inp = e.target.closest("[data-gc]"); if (!inp) return;
+  const t = MY[+inp.dataset.gc], v = inp.value.trim(), ok = v ? gcOk(v) : "";
+  inp.closest(".my-row").querySelector(".gc-err")?.remove();
+  if (v && !ok){ inp.closest(".my-row").insertAdjacentHTML("beforeend", `<div class="gc-err">That doesn't look like a GameChanger link (it should start with https://web.gc.com/).</div>`); return; }
+  if (ok) t.gc = ok; else delete t.gc;
+  saveMy(); refreshTeams();
+});
 /* Share: a link that offers the same teams to whoever opens it (a coach can send it to the team's parents). */
 document.getElementById("shareTeams").addEventListener("click", async e => {
-  const data = MY.map(t => [t.label, t.match, t.age || 0, t.preset ? 1 : t.exact ? 2 : 0]);
+  const data = MY.map(t => [t.label, t.match, t.age || 0, t.preset ? 1 : t.exact ? 2 : 0, ...(t.gc ? [t.gc] : [])]);
   const url = location.origin + location.pathname + "#teams=" + encodeURIComponent(JSON.stringify(data));
   try { if (navigator.share) await navigator.share({title:"Teams to follow", url}); else { await navigator.clipboard.writeText(url); e.currentTarget.textContent = "Link copied"; } }
   catch(err){}
@@ -1020,9 +1047,12 @@ function checkImport(){
   const m = location.hash.match(/teams=([^&]+)/); if (!m) return;
   history.replaceState(null, "", location.pathname + location.search);
   try {
-    PENDING_IMPORT = JSON.parse(decodeURIComponent(m[1])).slice(0, 20).map(([label, match, age, kind]) =>
-      ({label:String(label).slice(0, 80), match:norm(match).slice(0, 80), age:+age || null, preset:kind === 1, exact:kind === 2, on:true})).filter(t => t.match);
+    PENDING_IMPORT = JSON.parse(decodeURIComponent(m[1])).slice(0, 20).map(([label, match, age, kind, gc]) =>
+      ({label:String(label).slice(0, 80), match:norm(match).slice(0, 80), age:+age || null, preset:kind === 1, exact:kind === 2, on:true, ...(gcOk(gc || "") ? {gc:gcOk(gc)} : {})})).filter(t => t.match);
   } catch(err){ return; }
+  let linked = 0;  // teams already followed pick up a shared GameChanger link they don't have yet
+  for (const t of PENDING_IMPORT){ const x = MY.find(m => teamKey(m) === teamKey(t)); if (x && t.gc && !x.gc){ x.gc = t.gc; linked++; } }
+  if (linked){ saveMy(); refreshTeams(); }
   PENDING_IMPORT = PENDING_IMPORT.filter(t => !MY.some(x => teamKey(x) === teamKey(t)));
   if (!PENDING_IMPORT.length) return;
   document.getElementById("importBox").innerHTML = `<div class="import"><strong>Follow ${PENDING_IMPORT.length === 1 ? "this team" : "these " + PENDING_IMPORT.length + " teams"}?</strong>

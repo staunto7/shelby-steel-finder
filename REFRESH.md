@@ -103,3 +103,13 @@ and switch each on or off; it's saved on their phone. "Share these teams" makes 
 same teams to whoever opens it. games.py pulls pool play for every USSSA/MVP tournament in our states from two days
 before it starts (every 15 minutes for the teams in site/team.json, hourly for the rest), and games/index.json lists
 each tournament's team names (roster) so the app knows which ones a parent's teams are in.
+
+## GameChanger links
+
+GameChanger has no public API, so live scores aren't pulled in. Instead each followed team can carry a link to its
+GameChanger team page, and every schedule card and Pool & bracket entry for that team gets a "GameChanger ↗" button.
+- A parent's own link: pasted under the team in "Your teams". Saved on that phone only; "Share these teams" includes
+  it, and opening a shared link adds it to teams the parent already follows.
+- Club-wide links everyone sees: add `{"match": "shelby steel 2034", "url": "https://web.gc.com/teams/..."}` to
+  `gamechanger` in site/team.json (match = part of the registered team name, lowercase) and push.
+Only https links on gc.com / gamechanger.com / gamechanger.io are accepted.
