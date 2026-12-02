@@ -12,6 +12,7 @@ T|45771|10 Under Girls|Purple Reign|B-Class
 T|45771|10 Under Girls|Tallahassee Lady Bombers 10U|B-Class
 T|45771|14 Under Girls|Power Softball Gulf South 14u|C-Class
 T|45771|14 Under Girls|Southern K'nnect|C-Class
+T|45771|14 Under Girls|Southern K’nnekt|C-Class
 T|45771|14 Under Girls|Sowega Tribe 14U- Dickens|C-Class
 T|45771|14 Under Girls|Vibe 850|C-Class
 T|45791|8 Under Girls|Blue Crush 2036|Accepted
@@ -74,9 +75,12 @@ T|46019|8U OPEN DIVISION|Unity 2036-Cervantes|B-Class
 T|46019|8U C-CLASS DIVISION|8u Sox Select|League/Rec
 T|46019|8U C-CLASS DIVISION|NTX BOOM 2K17|League/Rec
 T|46019|8U C-CLASS DIVISION|Outlaws Select 2036|C-Class
+T|46019|8U C-CLASS DIVISION|Southern Storm 2036|C-Class
 T|46019|8U C-CLASS DIVISION|West Georgia Diamonds 2K18|C-Class
+T|46019|8U C-CLASS DIVISION|Wreckers Fastpitch 2037|C-Class
 T|46019|9U 2K17 DIVISION|ETX Triple Threat|C-Class
 T|46019|9U 2K17 DIVISION|Lady Outlaws Cruz|C-Class
+T|46019|9U 2K17 DIVISION|Mississippi Express 9U Jones|C-Class
 T|46019|9U 2K17 DIVISION|Power Softball Gulf South|C-Class
 T|46019|9U 2K17 DIVISION|Prodigy 2035 Vasquez|C-Class
 T|46019|9U 2K17 DIVISION|Sudden Impact 2k17-Schneider|A-Class
@@ -101,11 +105,14 @@ T|46019|12U OPEN DIVISION|Rhyne Park Renegades|B-Class
 T|46019|12U OPEN DIVISION|Sienna Surge|A-Class
 T|46019|12U OPEN DIVISION|Texas Crossfire Gold|B-Class
 T|46019|12U OPEN DIVISION|Y'alls Walton|B-Class
+T|46019|12U C-CLASS DIVISION|Base Invaders|C-Class
 T|46019|12U C-CLASS DIVISION|Forge Fastpitch 27:17|C-Class
 T|46019|12U C-CLASS DIVISION|HTX Aces 12U LeBlanc|C-Class
 T|46019|12U C-CLASS DIVISION|HTX PINK SOXX|C-Class
 T|46019|12U C-CLASS DIVISION|Mattoon Pride 12U|C-Class
+T|46019|12U C-CLASS DIVISION|MOJO - Malazzo|C-Class
 T|46019|12U C-CLASS DIVISION|Prestige Town 12u|C-Class
+T|46020|14U OPEN|STX Bombers Gold 14U Martinez|A-Class
 T|46020|14U OPEN|West Columbia Select|C-Class
 T|46020|14U C-CLASS|AP-Underwood 2012|B-Class
 T|46020|14U C-CLASS|East Cobb Chaos|C-Class
@@ -128,6 +135,7 @@ T|46020|18U C-CLASS|Texas Inferno 08|C-Class
 T|46031|16 Under Girls|7i Lady Royals Foster 16U|Accepted
 T|46031|16 Under Girls|Atlanta Crush 16U Hebert|Accepted
 T|46031|16 Under Girls|Brooks Pressure 16u|Accepted
+T|46031|16 Under Girls|Example Fastpitch|Accepted
 T|46031|16 Under Girls|GA FIRE WILKINS|Accepted
 T|46031|16 Under Girls|Georgia Finesse|Accepted
 T|46031|16 Under Girls|Georgia Strike|Accepted
