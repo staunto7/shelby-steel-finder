@@ -113,3 +113,13 @@ GameChanger team page, and every schedule card and Pool & bracket entry for that
 - Club-wide links everyone sees: add `{"match": "shelby steel 2034", "url": "https://web.gc.com/teams/..."}` to
   `gamechanger` in site/team.json (match = part of the registered team name, lowercase) and push.
 Only https links on gc.com / gamechanger.com / gamechanger.io are accepted.
+
+## Saved data on phones (never lose it on an update)
+
+Each phone keeps its choices in localStorage under `ssf:` keys: `myteams` (followed teams and GameChanger links),
+`stars` (Saved), `filters`, `view`, `installTip`; `following` is the pre-December-2026 list of ages, carried into
+`myteams` once by initMyTeams(). Rules for every update:
+- Never rename, reshape or stop reading a key without code that converts the old value on first load.
+- Never delete an old key; leave it in place so a later fix can still recover from it.
+- Before pushing a change that touches saved data, test in the browser with the old value saved and confirm the
+  parent's choices are still there after reload.

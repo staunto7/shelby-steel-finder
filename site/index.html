@@ -488,6 +488,14 @@ const teamKey = t => t.match + "|" + (t.age||"");
 function initMyTeams(){
   const saved = store.get("myteams", null);
   MY = Array.isArray(saved) ? saved : [];
+  /* One-time carry-over: before multi-team following, a phone saved just the ages it picked ("following").
+     Bring those over as the club's teams. Only choices someone actually saved; new phones still start empty. */
+  const old = store.get("following", null);
+  if (!Array.isArray(saved) && Array.isArray(old) && old.length){
+    const match = norm((TEAM.match || [])[0] || TEAM.name);
+    MY = old.map(a => parseInt(a)).filter(Boolean).map(age => ({label:`${TEAM.name} ${age}U`, match, age, on:true}));
+    saveMy();
+  }
 }
 const saveMy = () => store.set("myteams", MY);
 const activeTeams = () => MY.filter(t => t.on);
