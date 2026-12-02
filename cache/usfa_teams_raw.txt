@@ -28,6 +28,7 @@ T|45771|14 Under Girls|Vibe 850|C-Class
 T|45791|8 Under Girls|Blue Crush 2036|Accepted
 T|45791|8 Under Girls|Carrollton Dirt Divas 8U|Accepted
 T|45791|8 Under Girls|Naturals 8u|Accepted
+T|45791|8 Under Girls|Pink Venom|Accepted
 T|45791|8 Under Girls|West Georgia Diamonds 2K18|Accepted
 T|45791|10 Under Girls|Dirty Diamonds 10U|Accepted
 T|45791|10 Under Girls|Georgia Platinum Cherokee|Wait List
