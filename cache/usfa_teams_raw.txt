@@ -135,24 +135,24 @@ T|46020|16U C-CLASS|Firecrackers Kay/Barnes|C-Class
 T|46020|18U OPEN|Midwest Aftershock - BT|A-Class
 T|46020|18U OPEN|Oklahoma Bombers 18u Gold|A-Class
 T|46020|18U C-CLASS|Texas Inferno 08|C-Class
-T|46031|16 Under Girls|7i Lady Royals Foster 16U|Accepted
-T|46031|16 Under Girls|Atlanta Crush 16U Hebert|Accepted
-T|46031|16 Under Girls|Brooks Pressure 16u|Accepted
-T|46031|16 Under Girls|Example Fastpitch|Accepted
-T|46031|16 Under Girls|GA FIRE WILKINS|Accepted
-T|46031|16 Under Girls|Georgia Finesse|Accepted
-T|46031|16 Under Girls|Georgia Strike|Accepted
-T|46031|16 Under Girls|Impact Caymol- Helms|Accepted
-T|46031|16 Under Girls|North Georgia Menace|Accepted
-T|46031|16 Under Girls|Smoke Fastpitch|Accepted
-T|46031|16 Under Girls|WC Crush 16U|Accepted
-T|46031|18 Under Girls|Dirty Diamonds Bell|Accepted
-T|46031|18 Under Girls|EC Edge - Townsend '10|Accepted
-T|46031|18 Under Girls|Georgia Crush - Rose|Accepted
-T|46031|18 Under Girls|Georgia United Elite|Accepted
-T|46031|18 Under Girls|RELENTLESS RIVALS|Accepted
-T|46031|18 Under Girls|Sharon Springs Spartans|Accepted
-T|46031|18 Under Girls|WGS Elite|Accepted
+T|46031|16u|7i Lady Royals Foster 16U|Accepted
+T|46031|16u|Atlanta Crush 16U Hebert|Accepted
+T|46031|16u|Brooks Pressure 16u|Accepted
+T|46031|16u|Example Fastpitch|Accepted
+T|46031|16u|GA FIRE WILKINS|Accepted
+T|46031|16u|Georgia Finesse|Accepted
+T|46031|16u|Georgia Strike|Accepted
+T|46031|16u|Impact Caymol- Helms|Accepted
+T|46031|16u|North Georgia Menace|Accepted
+T|46031|16u|Smoke Fastpitch|Accepted
+T|46031|16u|WC Crush 16U|Accepted
+T|46031|18u|Dirty Diamonds Bell|Accepted
+T|46031|18u|EC Edge - Townsend '10|Accepted
+T|46031|18u|Georgia Crush - Rose|Accepted
+T|46031|18u|Georgia United Elite|Accepted
+T|46031|18u|RELENTLESS RIVALS|Accepted
+T|46031|18u|Sharon Springs Spartans|Accepted
+T|46031|18u|WGS Elite|Accepted
 T|46105|8 Under Girls|Lady Outlaws|C-Class
 T|46105|8 Under Girls|Lady Prospects-Roberts|C-Class
 T|46105|8 Under Girls|TN River Surge|C-Class
