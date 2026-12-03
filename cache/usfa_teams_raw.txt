@@ -1,36 +1,39 @@
-T|45771|10 Under Girls|Alabama Fury 10u Hall|C-Class
-T|45771|10 Under Girls|Big Bend Lightning Parsons|B-Class
-T|45771|10 Under Girls|Bluewave|C-Class
-T|45771|10 Under Girls|EC Elite|C-Class
-T|45771|10 Under Girls|Elite Academy Titans (Obert)|B-Class
-T|45771|10 Under Girls|Firecrackers- F4L Ayers|C-Class
-T|45771|10 Under Girls|Havoc Miller 10U|C-Class
-T|45771|10 Under Girls|Jacksonville Storm|B-Class
-T|45771|10 Under Girls|Power Softball Gulf South|C-Class
-T|45771|10 Under Girls|Power Softball Gulf South 10u Jenkins|C-Class
-T|45771|10 Under Girls|Purple Reign|B-Class
-T|45771|10 Under Girls|Tallahassee Lady Bombers 10U|B-Class
-T|45771|14 Under Girls|Power Softball Gulf South 14u|C-Class
-T|45771|14 Under Girls|Southern K'nnect|C-Class
-T|45771|14 Under Girls|Southern K’nnekt|C-Class
-T|45771|14 Under Girls|Sowega Tribe 14U- Dickens|C-Class
-T|45771|14 Under Girls|Vibe 850|C-Class
-T|45791|8 Under Girls|Blue Crush 2036|Accepted
-T|45791|8 Under Girls|Carrollton Dirt Divas 8U|Accepted
-T|45791|8 Under Girls|Naturals 8u|Accepted
-T|45791|8 Under Girls|Pink Venom|Accepted
-T|45791|8 Under Girls|West Georgia Diamonds 2K18|Accepted
-T|45791|14 Under Girls|7th Inning Lady Royals - 14U - Hall|Accepted
-T|45791|14 Under Girls|Blaze Fastpitch|Accepted
-T|45791|14 Under Girls|Fayette Thunder Select|Accepted
-T|45791|14 Under Girls|Fury Platinum 2031|Accepted
-T|45791|14 Under Girls|Ga Power Smith 2031|Accepted
-T|45791|14 Under Girls|Lady Mafia 14U|Accepted
-T|45791|14 Under Girls|North Georgia Wrath|Accepted
-T|45791|14 Under Girls|Premier Fastpitch 31/32|Accepted
-T|45791|14 Under Girls|Stars Fastpitch - GA - Czarnecke|Accepted
-T|45791|14 Under Girls|Underestimate Me|Accepted
-T|45791|14 Under Girls|West Cobb Crush 2013|Accepted
+V|20593|Bill Reynolds Sports Complex|1100 Cox Avenue, Bainbridge, GA 39819|8U Giggling & Wiggling in Bainbridge
+V|20593|Bill Reynolds Sports Complex|1100 Cox Avenue, Bainbridge, GA 39819|12U Open
+T|45771|10U Open|Alabama Fury 10u Hall|C-Class
+T|45771|10U Open|Big Bend Lightning Parsons|B-Class
+T|45771|10U Open|Bluewave|C-Class
+T|45771|10U Open|EC Elite|C-Class
+T|45771|10U Open|Elite Academy Titans (Obert)|B-Class
+T|45771|10U Open|Firecrackers- F4L Ayers|C-Class
+T|45771|10U Open|Havoc Miller 10U|C-Class
+T|45771|10U Open|Jacksonville Storm|B-Class
+T|45771|10U Open|Power Softball Gulf South|C-Class
+T|45771|10U Open|Power Softball Gulf South 10u Jenkins|C-Class
+T|45771|10U Open|Purple Reign|B-Class
+T|45771|10U Open|Tallahassee Lady Bombers 10U|B-Class
+T|45771|14U Open|Power Softball Gulf South 14u|C-Class
+T|45771|14U Open|Southern K’nnekt|C-Class
+T|45771|14U Open|Sowega Tribe 14U- Dickens|C-Class
+T|45771|14U Open|Vibe 850|C-Class
+V|45771|Davis Park Seminole County Recreation|Use Google Maps for Davis Park, Donalsonville, GA 39845|10U Open
+V|45771|Davis Park Seminole County Recreation|Use Google Maps for Davis Park, Donalsonville, GA 39845|14U Open
+T|45791|8u|Blue Crush 2036|Accepted
+T|45791|8u|Carrollton Dirt Divas 8U|Accepted
+T|45791|8u|Naturals 8u|Accepted
+T|45791|8u|Pink Venom|Accepted
+T|45791|8u|West Georgia Diamonds 2K18|Accepted
+T|45791|14u|7th Inning Lady Royals - 14U - Hall|Accepted
+T|45791|14u|Blaze Fastpitch|Accepted
+T|45791|14u|Fayette Thunder Select|Accepted
+T|45791|14u|Fury Platinum 2031|Accepted
+T|45791|14u|Ga Power Smith 2031|Accepted
+T|45791|14u|Lady Mafia 14U|Accepted
+T|45791|14u|North Georgia Wrath|Accepted
+T|45791|14u|Premier Fastpitch 31/32|Accepted
+T|45791|14u|Stars Fastpitch - GA - Czarnecke|Accepted
+T|45791|14u|Underestimate Me|Accepted
+T|45791|14u|West Cobb Crush 2013|Accepted
 T|45824|8 Under Girls|AL Firecrackers - Spurlock|Accepted
 T|45824|8 Under Girls|Pink Venom|Pay Later
 T|45824|10 Under Girls|West Georgia Nightmare|Accepted
