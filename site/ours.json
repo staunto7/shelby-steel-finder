@@ -34,6 +34,33 @@
      "ages": []
     }
    ]
+  },
+  {
+   "sanction": "USSSA",
+   "name": "SPRING KICKOFF CLASSIC",
+   "start": "2027-03-06",
+   "end": "2027-03-07",
+   "state": "TN",
+   "city": "Chattanooga",
+   "ages": "8U - HS",
+   "ageMin": 8,
+   "ageMax": 18,
+   "fee": "$195 - $495",
+   "teams": 5,
+   "url": "https://tnfastpitch.usssa.com/event/spring-kickoff-classic/",
+   "id": "bd196fc7de",
+   "eventId": "bd196fc7de",
+   "team": "10U",
+   "teamName": "Shelby Steel 2034 - Lackey",
+   "division": "10 & Under Open",
+   "source": "auto",
+   "venues": [
+    {
+     "name": "The Summit",
+     "address": "8646 Apison Pike, Chattanooga, TN, 37363",
+     "ages": []
+    }
+   ]
   }
  ]
 }
