@@ -37,11 +37,14 @@ T|45791|14u|West Cobb Crush 2013|Accepted
 T|45824|8 Under Girls|AL Firecrackers - Spurlock|Accepted
 T|45824|8 Under Girls|Pink Venom|Pay Later
 T|45824|10 Under Girls|West Georgia Nightmare|Accepted
+T|45825|8 Under Girls|West Georgia Diamonds 2K18|C-Class
 T|45825|9 Under Girls|Carrollton Dirt Divas|C-Class
 T|45825|10 Under Girls|Diamond Queens-10U Nolan|League/Rec
 T|45825|10 Under Girls|Ga Fire - Rogers|B-Class
 T|45825|10 Under Girls|Georgia Misfits 10U|C-Class
 T|45825|12 Under Girls|Georgia Force 2033 Smith/Heggood|B-Class
+T|45825|13 Under Girls|Premier Fastpitch 31/32|C-Class
+T|45825|14 Under Girls|Blaze Fastpitch|C-Class
 T|45825|14 Under Girls|Georgia Misfits-Holland|C-Class
 T|45982|10 Under Girls|Diamond Dogs 2034|C-Class
 T|45982|10 Under Girls|Hocking Valley Thunder|C-Class
