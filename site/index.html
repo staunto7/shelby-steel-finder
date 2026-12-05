@@ -1,5 +1,23 @@
 <!doctype html>
 <meta charset="utf-8">
+<script>
+/* One live address. Any other copy (e.g. the Cloudflare test copy) forwards here, bringing this phone's
+   followed teams along in a #teams= link so nothing saved is lost. Change LIVE when the site moves. */
+(function(){
+  var LIVE = "https://staunto7.github.io/shelby-steel-finder/";
+  var live = new URL(LIVE);
+  if (location.hostname === live.hostname || /^(localhost|127\.0\.0\.1)$/.test(location.hostname) || location.protocol === "file:") return;
+  var hash = location.hash;
+  if (!/teams=/.test(hash)) {
+    try {
+      var my = JSON.parse(localStorage.getItem("ssf:myteams") || "[]");
+      if (my.length) hash = "#teams=" + encodeURIComponent(JSON.stringify(my.map(function(t){
+        var row = [t.label, t.match, t.age || 0, t.preset ? 1 : t.exact ? 2 : 0]; if (t.gc) row.push(t.gc); return row; })));
+    } catch(e) {}
+  }
+  location.replace(LIVE + hash);
+})();
+</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Shelby Steel Tournament Finder</title>
 <meta name="claude:viewport-fit-sides" content="cover">
