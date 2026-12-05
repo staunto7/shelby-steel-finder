@@ -91,8 +91,13 @@ jobs:
       - if: steps.check.outputs.on == 'true'
         name: Publish site/ to Cloudflare Pages
         env:
-          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          RAW_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: 81f12b43df783db025a015667c4999f6
         run: |
+          # The pasted secret may carry extra lines or spaces; keep only the token itself.
+          T=$(printf '%s' "$RAW_TOKEN" | grep -oE '[A-Za-z0-9_-]{40,}' | head -1)
+          [ -n "$T" ] || T=$(printf '%s' "$RAW_TOKEN" | tr -d '[:space:]')
+          echo "::add-mask::$T"
+          export CLOUDFLARE_API_TOKEN="$T"
           npx --yes wrangler@4 pages project create shelby-steel-finder --production-branch main >/dev/null 2>&1 || true
           npx --yes wrangler@4 pages deploy site --project-name shelby-steel-finder --branch main --commit-dirty=true
