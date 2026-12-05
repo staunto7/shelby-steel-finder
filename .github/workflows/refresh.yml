@@ -73,3 +73,26 @@ jobs:
       - id: retry
         if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
+
+  # Second copy on Cloudflare Pages (free; direct upload, so it doesn't use Cloudflare's 500-builds/month limit).
+  # Does nothing until the repo has a CLOUDFLARE_API_TOKEN secret. GitHub Pages stays the main site meanwhile.
+  cloudflare:
+    needs: refresh
+    runs-on: ubuntu-latest
+    steps:
+      - id: check
+        env:
+          TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: if [ -n "$TOKEN" ]; then echo "on=true" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.check.outputs.on == 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - if: steps.check.outputs.on == 'true'
+        name: Publish site/ to Cloudflare Pages
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: 81f12b43df783db025a015667c4999f6
+        run: |
+          npx --yes wrangler@4 pages project create shelby-steel-finder --production-branch main >/dev/null 2>&1 || true
+          npx --yes wrangler@4 pages deploy site --project-name shelby-steel-finder --branch main --commit-dirty=true
