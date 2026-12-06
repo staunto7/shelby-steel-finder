@@ -10,33 +10,6 @@
  "registrations": [
   {
    "sanction": "USSSA",
-   "name": "Jingle Bell Classic",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "state": "GA",
-   "city": "Dublin",
-   "ages": "8U - 18U",
-   "ageMin": 8,
-   "ageMax": 18,
-   "fee": "$425",
-   "teams": 61,
-   "url": "https://gafastpitch.usssa.com/event/jingle-bell-classic-2/",
-   "id": "a3e64f3b2e",
-   "eventId": "a3e64f3b2e",
-   "team": "10U",
-   "teamName": "Shelby Steel 2034 - Lackey",
-   "division": "10U",
-   "source": "auto",
-   "venues": [
-    {
-     "name": "Southern Pines Regional Sports Complex",
-     "address": "575 Southern Pines Road, Dublin, GA, 31021",
-     "ages": []
-    }
-   ]
-  },
-  {
-   "sanction": "USSSA",
    "name": "SPRING KICKOFF CLASSIC",
    "start": "2027-03-06",
    "end": "2027-03-07",
