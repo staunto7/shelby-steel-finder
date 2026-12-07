@@ -14,6 +14,7 @@ T|45982|10 Under Girls|Hocking Valley Thunder|C-Class
 T|45982|10 Under Girls|Midwest Crush 10U|C-Class
 T|45982|11 Under Girls|Central Ohio Dynamites|C-Class
 T|45982|11 Under Girls|Kryptonite softball|C-Class
+T|45982|12 Under Girls|Centralia Supersonics - Austin|C-Class
 T|45982|12 Under Girls|Knights Elite|C-Class
 T|45982|12 Under Girls|Lady Diamondbacks 12U Nutt|C-Class
 T|45982|12 Under Girls|Miami County Blaze Maxson|C-Class
