@@ -35,6 +35,7 @@ T|45982|18 Under Girls|Fuego|C-Class
 T|45982|18 Under Girls|Ice 16u Ball|B-Class
 T|45982|18 Under Girls|Indiana Revolution 15U|B-Class
 T|45982|18 Under Girls|Lady Rams 16U|C-Class
+T|45982|18 Under Girls|Miami Valley Legends 16U|B-Class
 T|45982|18 Under Girls|Niagara Riptide|B-Class
 T|45982|18 Under Girls|Patriots|C-Class
 T|45982|18 Under Girls|Southwest Ohio Legends|B-Class
