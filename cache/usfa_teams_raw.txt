@@ -69,6 +69,7 @@ T|46019|11U 2K15 DIVISION|Georgia Fire 12U- Anderson|B-Class
 T|46019|11U 2K15 DIVISION|Lebanon Heat|League/Rec
 T|46019|11U 2K15 DIVISION|Militia 14|C-Class
 T|46019|11U 2K15 DIVISION|Unity Stubbs/Wiley 33/34|B-Class
+T|46019|12U OPEN DIVISION|Alabama Impact 12U -Rice|B-Class
 T|46019|12U OPEN DIVISION|Ohio Hawks 2k14- Gabbard|B-Class
 T|46019|12U OPEN DIVISION|Ohio Storm 2032 Streby|B-Class
 T|46019|12U OPEN DIVISION|Rhyne Park Renegades|B-Class
@@ -93,6 +94,7 @@ T|46020|14U C-CLASS|Prodigy Garcia 14U|C-Class
 T|46020|14U C-CLASS|Prodigy Schons|C-Class
 T|46020|14U C-CLASS|Texas Bombers CTX- Salado|C-Class
 T|46020|14U C-CLASS|Texas Lady Hype-O'Neill|C-Class
+T|46020|14U C-CLASS|Vipers Athletics|C-Class
 T|46020|16U OPEN|Finesse - Biederstedt|C-Class
 T|46020|16U OPEN|Midwest Aftershock 16U AD|B-Class
 T|46020|16U OPEN|Ohio Emeralds 15u|A-Class
@@ -102,6 +104,7 @@ T|46020|16U C-CLASS|Firecrackers Kay/Barnes|C-Class
 T|46020|18U OPEN|Midwest Aftershock - BT|A-Class
 T|46020|18U OPEN|Oklahoma Bombers 18u Gold|A-Class
 T|46020|18U C-CLASS|Texas Inferno 08|C-Class
+T|46020|18U C-CLASS|Tremor Fastpitch 18U|C-Class
 T|46105|8 Under Girls|Lady Outlaws|C-Class
 T|46105|8 Under Girls|Lady Prospects-Roberts|C-Class
 T|46105|8 Under Girls|TN River Surge|C-Class
