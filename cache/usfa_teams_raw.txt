@@ -1,16 +1,9 @@
-T|45825|8 Under Girls|Blue Crush 2036|League/Rec
-T|45825|8 Under Girls|West Georgia Diamonds 2K18|C-Class
-T|45825|9 Under Girls|Carrollton Dirt Divas|C-Class
-T|45825|10 Under Girls|Diamond Queens-10U Nolan|League/Rec
-T|45825|12 Under Girls|Base Invaders|C-Class
-T|45825|12 Under Girls|Georgia Force 2033 Smith/Heggood|B-Class
-T|45825|13 Under Girls|Premier Fastpitch 31/32|C-Class
-T|45825|14 Under Girls|Blaze Fastpitch|C-Class
 T|45982|10 Under Girls|Diamond Dogs 2034|C-Class
 T|45982|10 Under Girls|Hocking Valley Thunder|C-Class
 T|45982|10 Under Girls|Midwest Crush 10U|C-Class
 T|45982|11 Under Girls|Central Ohio Dynamites|C-Class
 T|45982|11 Under Girls|Kryptonite softball|C-Class
+T|45982|12 Under Girls|Carrollton Dirt Divas 2032|C-Class
 T|45982|12 Under Girls|Centralia Supersonics - Austin|C-Class
 T|45982|12 Under Girls|Knights Elite|C-Class
 T|45982|12 Under Girls|Lady Diamondbacks 12U Nutt|C-Class
@@ -83,6 +76,7 @@ T|46019|12U C-CLASS DIVISION|HTX PINK SOXX|C-Class
 T|46019|12U C-CLASS DIVISION|Mattoon Pride 12U|C-Class
 T|46019|12U C-CLASS DIVISION|MOJO - Malazzo|C-Class
 T|46019|12U C-CLASS DIVISION|Prestige Town 12u|C-Class
+T|46020|14U OPEN|Force Elite - Lindsay 14U|A-Class
 T|46020|14U OPEN|STX Bombers Gold 14U Martinez|A-Class
 T|46020|14U OPEN|West Columbia Select|C-Class
 T|46020|14U C-CLASS|AP-Underwood 2012|B-Class
