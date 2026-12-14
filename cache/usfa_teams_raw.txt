@@ -11,6 +11,7 @@ T|45982|12 Under Girls|Miami County Blaze Maxson|C-Class
 T|45982|12 Under Girls|Mountain State Misfits|C-Class
 T|45982|12 Under Girls|OC Elite - Berry|C-Class
 T|45982|14 Under Girls|Brazos Valley Bucks 14U - Strain|C-Class
+T|45982|14 Under Girls|Fenix 2031|C-Class
 T|45982|14 Under Girls|Kentucky Smoke|B-Class
 T|45982|14 Under Girls|Lady Dukes Bellamy/Whitt 14u|B-Class
 T|45982|14 Under Girls|Lady Rams 14U|C-Class
