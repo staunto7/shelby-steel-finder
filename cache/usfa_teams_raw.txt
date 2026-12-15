@@ -58,12 +58,14 @@ T|46019|10U C-CLASS DIVISION|Katy Warriors 2K35|C-Class
 T|46019|10U C-CLASS DIVISION|Louisville Lady Sluggers 2034|C-Class
 T|46019|10U C-CLASS DIVISION|Miami County Blaze 9U - Coppock|C-Class
 T|46019|10U C-CLASS DIVISION|MPACK Softball|C-Class
+T|46019|10U C-CLASS DIVISION|Prestige 2016 10U - Kanselaar|C-Class
 T|46019|10U C-CLASS DIVISION|TN HEAT|C-Class
 T|46019|11U 2K15 DIVISION|Georgia Fire 12U- Anderson|B-Class
 T|46019|11U 2K15 DIVISION|Lebanon Heat|League/Rec
 T|46019|11U 2K15 DIVISION|Militia 14|C-Class
 T|46019|11U 2K15 DIVISION|Unity Stubbs/Wiley 33/34|B-Class
 T|46019|12U OPEN DIVISION|Alabama Impact 12U -Rice|B-Class
+T|46019|12U OPEN DIVISION|Illusions Gold 2K14|B-Class
 T|46019|12U OPEN DIVISION|Ohio Hawks 2k14- Gabbard|B-Class
 T|46019|12U OPEN DIVISION|Ohio Storm 2032 Streby|B-Class
 T|46019|12U OPEN DIVISION|Rhyne Park Renegades|B-Class
@@ -82,6 +84,7 @@ T|46020|14U OPEN|STX Bombers Gold 14U Martinez|A-Class
 T|46020|14U OPEN|West Columbia Select|C-Class
 T|46020|14U C-CLASS|AP-Underwood 2012|B-Class
 T|46020|14U C-CLASS|East Cobb Chaos|C-Class
+T|46020|14U C-CLASS|Hooks KTX 2031|C-Class
 T|46020|14U C-CLASS|Katy Warriors|C-Class
 T|46020|14U C-CLASS|Lady Missiles -Whitfield|C-Class
 T|46020|14U C-CLASS|Miami County Blaze 13U-Holt|C-Class
@@ -95,6 +98,7 @@ T|46020|16U OPEN|Midwest Aftershock 16U AD|B-Class
 T|46020|16U OPEN|Ohio Emeralds 15u|A-Class
 T|46020|16U OPEN|ProX Phoenix Hardie|B-Class
 T|46020|16U OPEN|STX Bombers Rendon|A-Class
+T|46020|16U OPEN|Tri County Mayhem|B-Class
 T|46020|16U C-CLASS|Firecrackers Kay/Barnes|C-Class
 T|46020|18U OPEN|Midwest Aftershock - BT|A-Class
 T|46020|18U OPEN|Oklahoma Bombers 18u Gold|A-Class
