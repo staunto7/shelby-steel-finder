@@ -67,6 +67,7 @@ T|45982|18 Under Girls|Niagara Riptide|B-Class
 T|45982|18 Under Girls|Patriots|C-Class
 T|45982|18 Under Girls|Southwest Ohio Legends|B-Class
 T|45983|10 Under Girls|Southern Storm 2035|C-Class
+T|45983|10 Under Girls|Velocity 2016|B-Class
 T|45983|14 Under Girls|Kentucky Rebels 14u|C-Class
 T|46019|8U OPEN DIVISION|Lady Prospects-Roberts|C-Class
 T|46019|8U OPEN DIVISION|Tx Pressure|C-Class
