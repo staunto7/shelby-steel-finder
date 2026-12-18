@@ -1,3 +1,37 @@
+T|20543|10 Under Girls|Fielder’s Choice Divas|880
+T|20543|12 Under Girls|Fireproof Boles|0
+T|20543|13 Under Girls|Premier Fastpitch 31/32|280
+T|20543|14 Under Girls|Kennesaw Raptors KR|180
+T|20544|10 Under Girls|Fielder’s Choice Divas|880
+T|20544|11 Under Girls|Fury Platinum 2033 - Craig|0
+T|20544|12 Under Girls|East Cobb Bullets Navy 2032|0
+T|20544|12 Under Girls|EC Bullets Patterson 12U|80
+T|20544|12 Under Girls|Georgia Wild Fastpitch|280
+T|20544|13 Under Girls|East Cobb Chaos|90
+T|20544|14 Under Girls|Thunder 14U - Tomak|440
+T|20545|12 Under Girls|Fireproof Boles|0
+T|20545|13 Under Girls|Mountain Havoc|340
+T|20545|14 Under Girls|Thunder 14U - Tomak|440
+T|20545|18 Under Girls|Alpharetta Fire HS Connor/Rucker|80
+T|20575|10 Under Girls|Bama Elite|0
+T|20579|10 Under Girls|Alpha Dawgs|0
+T|20581|10 Under Girls|Bama Elite|0
+T|20582|10 Under Girls|Unity 10U Tiffany|180
+T|20592|8 Under Girls|Shockwave|200
+T|20592|10 Under Girls|Bama Elite|0
+T|20592|13 Under Girls|East Cobb Chaos|90
+T|20617|12 Under Girls|Canes 2033|260
+T|20617|16 Under Girls|Example Fastpitch|0
+T|20623|12 Under Girls|Alabama Impact 12U -Rice|0
+T|20636|12 Under Girls|Alabama Impact 12U -Rice|0
+T|20644|12 Under Girls|Elite Softball 2032|120
+T|20659|14 Under Girls|Spartans Select 2012|340
+T|20662|8 Under Girls|Southern Storm 2036|290
+T|20664|8 Under Girls|Carrollton Dirt Divas 8U|0
+T|20664|8 Under Girls|Georgia Wild Things|300
+T|20694|10 Under Girls|Fielder’s Choice Divas|880
+T|20694|12 Under Girls|Decatur Venom Black|180
+T|20720|14 Under Girls|Lady Reapers|160
 T|45982|10 Under Girls|Diamond Dogs 2034|C-Class
 T|45982|10 Under Girls|Hocking Valley Thunder|C-Class
 T|45982|10 Under Girls|Midwest Crush 10U|C-Class
