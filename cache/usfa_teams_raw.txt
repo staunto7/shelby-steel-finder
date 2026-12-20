@@ -21,6 +21,7 @@ T|20588|8 Under Girls|Southern Peaches|0
 T|20592|8 Under Girls|Shockwave|200
 T|20592|10 Under Girls|Bama Elite|0
 T|20592|13 Under Girls|East Cobb Chaos|90
+T|20617|8 Under Girls|Southern Storm 2036|290
 T|20617|12 Under Girls|Canes 2033|260
 T|20617|16 Under Girls|Example Fastpitch|0
 T|20623|12 Under Girls|Alabama Impact 12U -Rice|0
