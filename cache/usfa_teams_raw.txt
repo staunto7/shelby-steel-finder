@@ -32,9 +32,15 @@ T|20662|8 Under Girls|Southern Storm 2036|290
 T|20664|8 Under Girls|Carrollton Dirt Divas 8U|0
 T|20664|8 Under Girls|Georgia Wild Things|300
 T|20664|8 Under Girls|Southern Storm 2036|290
+T|20692|16 Under Girls|Atlanta Premier MMR|60
 T|20694|10 Under Girls|Fielder’s Choice Divas|880
 T|20694|12 Under Girls|Decatur Venom Black|180
+T|20694|14 Under Girls|Monticello Outlaws|90
+T|20702|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20720|14 Under Girls|Lady Reapers|160
+T|20724|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20738|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20743|10 Under Girls|Florida Elite 10U - Merritt|470
 T|45982|10 Under Girls|Diamond Dogs 2034|C-Class
 T|45982|10 Under Girls|Hocking Valley Thunder|C-Class
 T|45982|10 Under Girls|Midwest Crush 10U|C-Class
