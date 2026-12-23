@@ -7,6 +7,7 @@ T|20544|11 Under Girls|Fury Platinum 2033 - Craig|0
 T|20544|12 Under Girls|East Cobb Bullets Navy 2032|0
 T|20544|12 Under Girls|EC Bullets Patterson 12U|80
 T|20544|12 Under Girls|Georgia Wild Fastpitch|280
+T|20544|12 Under Girls|Premier Fastpitch Ackerman|90
 T|20544|13 Under Girls|East Cobb Chaos|90
 T|20544|14 Under Girls|Thunder 14U - Tomak|440
 T|20545|12 Under Girls|Fireproof Boles|0
@@ -68,6 +69,7 @@ T|20617|8 Under Girls|Pike Impact 2036|400
 T|20617|8 Under Girls|Southern Storm 2036|290
 T|20617|12 Under Girls|Canes 2033|260
 T|20617|16 Under Girls|Example Fastpitch|0
+T|20618|12 Under Girls|Premier Fastpitch Ackerman|90
 T|20619|10 Under Girls|Southern Storm 2035|450
 T|20619|13 Under Girls|East Cobb Chaos|90
 T|20623|12 Under Girls|Alabama Impact 12U -Rice|0
@@ -79,6 +81,7 @@ T|20647|13 Under Girls|Mountain Havoc|340
 T|20647|13 Under Girls|Premier Fastpitch 31/32|280
 T|20648|14 Under Girls|Force Elite - Lindsay 14U|0
 T|20657|8 Under Girls|Pike Impact 2036|400
+T|20657|10 Under Girls|USA Diamond select 10u Elliott|0
 T|20657|12 Under Girls|EC Bullets Patterson 12U|80
 T|20657|13 Under Girls|Fury Platinum Jones|360
 T|20659|14 Under Girls|Spartans Select 2012|340
@@ -93,6 +96,7 @@ T|20667|8 Under Girls|Southern Storm 2036|290
 T|20668|8 Under Girls|Georgia Wild Things|300
 T|20680|16 Under Girls|Atlanta Premier MMR|60
 T|20681|8 Under Girls|Georgia Wild Things|300
+T|20681|12 Under Girls|Ga Fire 2032 - Sappenfield|0
 T|20682|10 Under Girls|Georgia Misfits 10U|590
 T|20682|11 Under Girls|Georgia Fire 12U- Anderson|280
 T|20682|14 Under Girls|Georgia Misfits-Holland|580
@@ -100,6 +104,7 @@ T|20682|14 Under Girls|Spartans Select 2012|340
 T|20683|10 Under Girls|Georgia Misfits 10U|590
 T|20684|10 Under Girls|Georgia Misfits 10U|590
 T|20684|12 Under Girls|Carrollton Dirt Divas 2032|180
+T|20684|12 Under Girls|Premier Fastpitch Ackerman|90
 T|20684|14 Under Girls|Georgia Misfits- Sipsy|700
 T|20684|14 Under Girls|Georgia Misfits-Holland|580
 T|20685|8 Under Girls|Georgia Wild Things|300
@@ -128,6 +133,7 @@ T|20698|10 Under Girls|Sc Sandlot-Blackwell|0
 T|20698|11 Under Girls|GAP 2033 Ross|90
 T|20698|12 Under Girls|Decatur Venom Black|180
 T|20698|12 Under Girls|EC Bullets Patterson 12U|80
+T|20698|12 Under Girls|Premier Fastpitch Ackerman|90
 T|20698|16 Under Girls|Georgia Fire Smith 16u|170
 T|20700|14 Under Girls|Lady Reapers|160
 T|20702|10 Under Girls|Florida Elite 10U - Merritt|470
