@@ -56,6 +56,7 @@ T|20601|14 Under Girls|Thunder 14U - Tomak|440
 T|20601|16 Under Girls|Atlanta Premier MMR|60
 T|20602|12 Under Girls|Georgia Wild Fastpitch|280
 T|20603|10 Under Girls|FSA KNOCKOUTS MIDDAGH|140
+T|20604|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20615|8 Under Girls|Georgia Wild Things|300
 T|20615|8 Under Girls|Mayhem|0
 T|20615|10 Under Girls|Georgia Misfits 10U|590
@@ -135,19 +136,26 @@ T|20698|12 Under Girls|Decatur Venom Black|180
 T|20698|12 Under Girls|EC Bullets Patterson 12U|80
 T|20698|12 Under Girls|Premier Fastpitch Ackerman|90
 T|20698|16 Under Girls|Georgia Fire Smith 16u|170
+T|20700|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20700|14 Under Girls|Lady Reapers|160
 T|20702|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20705|14 Under Girls|Lady Reapers|160
+T|20710|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20715|10 Under Girls|FSA KNOCKOUTS MIDDAGH|140
 T|20718|16 Under Girls|Atlanta Premier MMR|60
 T|20718|16 Under Girls|Georgia Fire Smith 16u|170
+T|20720|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20720|14 Under Girls|Lady Reapers|160
 T|20721|16 Under Girls|Georgia Fire Smith 16u|170
 T|20724|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20726|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20729|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20735|16 Under Girls|Georgia Fire Smith 16u|170
 T|20738|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20740|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20741|8 Under Girls|Pike Impact 2036|400
 T|20743|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20744|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20751|11 Under Girls|Georgia Fire 12U- Anderson|280
 T|20751|16 Under Girls|Atlanta Premier MMR|60
 T|20751|16 Under Girls|Georgia Fire Smith 16u|170
