@@ -26,16 +26,28 @@ USSSA's state sites and NSA answer 403 to GitHub's servers, so the Mac runs `loc
 ## Mac job: browser-only sources (runs when the Mac is on)
 
 USFA (SincSports / usfaevents.com) and USA Softball FL/TN/MS/GA (registerplay.com) block servers, so the
-Mac's scheduled task refreshes them through the built-in browser:
+Mac's scheduled task refreshes them through a browser: the built-in browser for USFA, Stephen's Chrome for USA Softball:
 
 1. `cd /Users/stephentaunton/Claude/shelby-steel-finder && git pull --rebase -X theirs origin main`
 2. Refresh each source below with the browser and run the matching ingest step.
 3. `git add cache/ && git commit -m "Refresh browser-only sources" && git push origin main`
    (the push triggers GitHub to rebuild and republish the site). If nothing changed, skip the commit.
 
-## USA Softball FL, TN, MS, GA (registerplay.com is behind Cloudflare, so use the browser)
+## USA Softball FL, TN, MS, GA (registerplay.com is behind Cloudflare, so use Chrome)
 
-For each of `fl`, `tn`, `ms`, `ga`: navigate the browser to `https://<st>.registerplay.com/`, wait a few seconds,
+Use Claude in Chrome (`mcp__claude-in-chrome__*`), not the built-in browser: Cloudflare often stops the built-in
+browser at a "Verify you are human" box. Stephen approved using his Chrome for these four registerplay.com sites only.
+
+- Open one new tab, use it for all four states, and close it at the end. Leave his other tabs alone.
+- The Cloudflare page may show "Verifying..." for about 20 seconds. Wait up to 60 seconds for the page title to read
+  "USA Softball of <ST>" before running the script.
+- Never click a "Verify you are human" box. If one stays up, skip that state, keep its existing cache file, and say so.
+- If Chrome isn't connected, try the built-in browser once under the same rules.
+- If the script fails or returns HTML, keep the existing cache file. Only a real `[]` from the site means no events.
+- Chrome cuts script output at about 800 characters. Store the JSON in `window.__us`, return its length and a checksum,
+  read it with `window.__us.slice(...)` 700 characters at a time, and check the saved file's length and checksum match.
+
+For each of `fl`, `tn`, `ms`, `ga`: navigate Chrome to `https://<st>.registerplay.com/`, wait as above,
 run this JavaScript in the page (replace `<st>`), and save the returned JSON to
 `cache/usa_softball_raw_<st>.json`. An empty list `[]` is a valid result (no events posted).
 
