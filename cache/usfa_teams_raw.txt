@@ -1,6 +1,7 @@
 T|20543|10 Under Girls|Fielder’s Choice Divas|880
 T|20543|12 Under Girls|Fireproof Boles|0
 T|20543|13 Under Girls|Premier Fastpitch 31/32|280
+T|20543|14 Under Girls|Firecrackers GA - Watkins|300
 T|20543|14 Under Girls|Georgia Smoke|350
 T|20543|14 Under Girls|Kennesaw Raptors KR|180
 T|20543|18 Under Girls|RELENTLESS RIVALS|260
@@ -89,17 +90,21 @@ T|20648|14 Under Girls|Force Elite - Lindsay 14U|0
 T|20657|8 Under Girls|Pike Impact 2036|400
 T|20657|10 Under Girls|USA Diamond select 10u Elliott|0
 T|20657|12 Under Girls|EC Bullets Patterson 12U|80
+T|20657|13 Under Girls|East Cobb Chaos|90
 T|20657|13 Under Girls|Fury Platinum Jones|360
 T|20659|14 Under Girls|Spartans Select 2012|340
 T|20662|8 Under Girls|Southern Storm 2036|290
 T|20664|8 Under Girls|Carrollton Dirt Divas 8U|0
 T|20664|8 Under Girls|Georgia Wild Things|300
 T|20664|8 Under Girls|Southern Storm 2036|290
+T|20664|14 Under Girls|Canes 14U Goodwin|250
 T|20666|8 Under Girls|Georgia Wild Things|300
 T|20666|8 Under Girls|Southern Storm 2036|290
 T|20666|13 Under Girls|East Cobb Chaos|90
+T|20666|14 Under Girls|Canes 14U Goodwin|250
 T|20667|8 Under Girls|Southern Storm 2036|290
 T|20668|8 Under Girls|Georgia Wild Things|300
+T|20671|14 Under Girls|Canes 14U Goodwin|250
 T|20680|16 Under Girls|Atlanta Premier MMR|60
 T|20681|8 Under Girls|Georgia Wild Things|300
 T|20681|12 Under Girls|Ga Fire 2032 - Sappenfield|0
