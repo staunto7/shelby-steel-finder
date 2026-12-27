@@ -57,18 +57,25 @@ const d=await (await fetch('/api/v1/Event/display/active')).json();JSON.stringif
 
 fetch.py reads these files on its next run; no ingest step is needed.
 
-## USFA (SincSports blocks scripts, so use the browser)
+## USFA (usfaevents.com blocks scripts, so use the browser)
 
-Navigate the browser to `https://softball.sincsports.com/eventlist.aspx?tid=USFAALA&season=10&show=F`,
-then run this JavaScript in the page and save the returned JSON to `cache/usfa_raw.json`:
+Navigate the built-in browser to `https://usfaevents.com/eventlist.aspx?tid=USFA&state=GA&show=F`, then run this JavaScript
+in the page. The site shows about 20 events per page, so the script reads every page for each state and stops with an
+error unless it has as many events as the page's own total ("Showing 21 of 126 events").
 
 ```js
-async function grab(tid,season){const h=await (await fetch(`/eventlist.aspx?tid=${tid}&season=${season}&show=F`)).text();const d=new DOMParser().parseFromString(h,'text/html');return [...d.querySelectorAll('.ev-card')].map(c=>{const chip=c.querySelector('.ev-datechip');const pops=[...c.querySelectorAll('.ev-pop')];const fees=pops[1]?[...pops[1].querySelectorAll('div')].map(x=>x.textContent.match(/\$\d+/)?.[0]).filter(Boolean).map(x=>+x.slice(1)).filter(x=>x>0):[];return [chip.querySelector('.ev-mo').textContent+' '+chip.querySelector('.ev-d').textContent,(chip.textContent.match(/to\s*(\d\d\/\d\d)/)||[])[1]||'',c.querySelector('.ev-name').textContent.trim().replace(/\s+/g,' '),pops[0]?pops[0].textContent.replace('Age divisions','').trim():'',c.querySelector('.ev-loc')?.textContent.trim()||'',fees.length?('$'+Math.min(...fees)+(Math.max(...fees)>Math.min(...fees)?' - $'+Math.max(...fees):'')):'',c.dataset.tid]})}
-const seen=new Set(),out=[];for(const [tid,s] of [['USFAALA',9],['USFAALA',10],['USFAGA',9],['USFAGA',10],['USFAMS',9],['USFAMS',10],['USFATN',7],['USFATN',8],['USFAFL',10],['USFAFL',11]]){try{for(const r of await grab(tid,s)){if(!seen.has(r[6])){seen.add(r[6]);out.push([tid.slice(4,6),...r])}}}catch(e){}}JSON.stringify(out)
+function row(st,c){const chip=c.querySelector('.ev-datechip');const pops=[...c.querySelectorAll('.ev-pop')];const fees=pops[1]?[...pops[1].querySelectorAll('div')].map(x=>x.textContent.match(/\$\d+/)?.[0]).filter(Boolean).map(x=>+x.slice(1)).filter(x=>x>0):[];return [st,chip.querySelector('.ev-mo').textContent+' '+chip.querySelector('.ev-d').textContent,(chip.textContent.match(/to\s*(\d\d\/\d\d)/)||[])[1]||'',c.querySelector('.ev-name').textContent.trim().replace(/\s+/g,' '),pops[0]?pops[0].textContent.replace('Age divisions','').trim():'',c.querySelector('.ev-loc')?.textContent.trim()||'',fees.length?('$'+Math.min(...fees)+(Math.max(...fees)>Math.min(...fees)?' - $'+Math.max(...fees):'')):'',c.dataset.tid]}
+async function grab(st){const got=new Map();let total=null;for(let n=1;n<=40&&(total===null||got.size<total);n++){const r=await fetch(`/eventlist.aspx?tid=USFA&state=${st}&show=F&page=${n}`);if(!r.ok)throw new Error(`${st} page ${n}: HTTP ${r.status}, read ${got.size} of ${total}`);const d=new DOMParser().parseFromString(await r.text(),'text/html');if(n===1){const m=d.body.textContent.replace(/\s+/g,' ').match(/(\d+) events? From/);if(!m)throw new Error(`${st}: no event total on the page`);total=+m[1]}const cards=[...d.querySelectorAll('.ev-card')];if(!cards.length)break;for(const c of cards)if(!got.has(c.dataset.tid))got.set(c.dataset.tid,row(st,c))}if(got.size!==total)throw new Error(`${st}: read ${got.size} of ${total} events`);return [...got.values()]}
+const seen=new Set(),out=[],counts={};for(const st of ['AL','GA','MS','TN','FL']){const rows=await grab(st);counts[st]=rows.length;for(const r of rows)if(!seen.has(r[7])){seen.add(r[7]);out.push(r)}}
+window.__usfa=JSON.stringify(out);const sha=[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(window.__usfa)))].map(b=>b.toString(16).padStart(2,'0')).join('');({events:out.length,counts,length:window.__usfa.length,sha})
 ```
 
-Then: `python3 -I ingest.py usfa cache/usfa_raw.json`
-(SincSports season numbers roll over each year; if a state returns nothing, open usfastpitch.com/tournaments and use the season numbers in its state links.)
+- If it throws, do not ingest. Keep the existing cache files and report the error.
+- Compare `sha` with `shasum -a 256 cache/usfa_raw.json`. If they match, nothing changed, so don't copy the data out.
+- If they differ, read `window.__usfa`, save it to `cache/usfa_raw.json` with no trailing newline, and check the file's
+  SHA-256 equals `sha` before going on.
+
+Then, either way: `python3 -I ingest.py usfa cache/usfa_raw.json` (this also updates the "last checked" time).
 
 ## USFA team lists ("Who's Playing")
 
