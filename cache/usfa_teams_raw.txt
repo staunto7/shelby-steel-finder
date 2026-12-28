@@ -24,8 +24,10 @@ T|20546|16 Under Girls|Example Fastpitch|0
 T|20546|18 Under Girls|Alpharetta Fire HS Connor/Rucker|80
 T|20547|10 Under Girls|Georgia Impact Dupriest 2034|480
 T|20547|10 Under Girls|Southern Storm 2035|450
+T|20547|12 Under Girls|Cherokee Crush|0
 T|20547|12 Under Girls|Georgia Wild Fastpitch|280
 T|20547|14 Under Girls|Thunder 14U - Tomak|440
+T|20548|12 Under Girls|Cherokee Crush|0
 T|20549|14 Under Girls|GA Impact King|0
 T|20549|14 Under Girls|Thunder 14U - Tomak|440
 T|20549|16 Under Girls|GA Impact King|0
@@ -39,6 +41,7 @@ T|20583|12 Under Girls|Georgia Wild Fastpitch|280
 T|20583|13 Under Girls|Mountain Havoc|340
 T|20583|14 Under Girls|Thunder 14U - Tomak|440
 T|20585|10 Under Girls|Fielder’s Choice Divas|880
+T|20585|12 Under Girls|Cherokee Crush|0
 T|20585|12 Under Girls|EC Bullets Patterson 12U|80
 T|20585|13 Under Girls|Mountain Havoc|340
 T|20585|14 Under Girls|Thunder 14U - Tomak|440
@@ -50,10 +53,12 @@ T|20592|8 Under Girls|Shockwave|200
 T|20592|10 Under Girls|Bama Elite|0
 T|20592|13 Under Girls|East Cobb Chaos|90
 T|20594|12 Under Girls|Georgia Wild Fastpitch|280
+T|20595|12 Under Girls|Cherokee Crush|0
 T|20596|12 Under Girls|EC Bullets Patterson 12U|80
 T|20596|12 Under Girls|Wow Factor Premier 2032|0
 T|20600|14 Under Girls|Thunder 14U - Tomak|440
 T|20601|10 Under Girls|Fielder’s Choice Divas|880
+T|20601|12 Under Girls|Cherokee Crush|0
 T|20601|12 Under Girls|EC Bullets Patterson 12U|80
 T|20601|13 Under Girls|Premier Fastpitch 31/32|280
 T|20601|14 Under Girls|Thunder 14U - Tomak|440
@@ -66,6 +71,8 @@ T|20606|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20615|8 Under Girls|Georgia Wild Things|300
 T|20615|8 Under Girls|Mayhem|0
 T|20615|10 Under Girls|Georgia Misfits 10U|590
+T|20615|10 Under Girls|West Cobb Crush 2016|90
+T|20615|12 Under Girls|Cherokee Crush|0
 T|20615|12 Under Girls|East Cobb Bullets Navy 2032|0
 T|20615|13 Under Girls|Lady Dukes Winton-Wilkerson 13U|270
 T|20615|13 Under Girls|West Cobb Crush 2013|290
@@ -86,9 +93,12 @@ T|20644|12 Under Girls|Elite Softball 2032|120
 T|20646|8 Under Girls|Southern Storm 2036|290
 T|20647|13 Under Girls|Mountain Havoc|340
 T|20647|13 Under Girls|Premier Fastpitch 31/32|280
+T|20648|12 Under Girls|Cherokee Crush|0
 T|20648|14 Under Girls|Force Elite - Lindsay 14U|0
+T|20652|12 Under Girls|Cherokee Crush|0
 T|20657|8 Under Girls|Pike Impact 2036|400
 T|20657|10 Under Girls|USA Diamond select 10u Elliott|0
+T|20657|12 Under Girls|Cherokee Crush|0
 T|20657|12 Under Girls|EC Bullets Patterson 12U|80
 T|20657|13 Under Girls|East Cobb Chaos|90
 T|20657|13 Under Girls|Fury Platinum Jones|360
@@ -175,6 +185,7 @@ T|20741|8 Under Girls|Pike Impact 2036|400
 T|20743|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20744|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20747|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20749|12 Under Girls|Cherokee Crush|0
 T|20751|11 Under Girls|Dacula Prime|0
 T|20751|11 Under Girls|Georgia Fire 12U- Anderson|280
 T|20751|16 Under Girls|Atlanta Premier MMR|60
@@ -182,11 +193,15 @@ T|20751|16 Under Girls|Georgia Fire Smith 16u|170
 T|20752|11 Under Girls|Dacula Prime|0
 T|20754|9 Under Girls|Motion 17|200
 T|20756|12 Under Girls|Mississippi Approach 12U Yeager|0
+T|20758|8 Under Girls|Ice Breakers|0
 T|20760|12 Under Girls|Heat Nation-Sutton|280
 T|20762|12 Under Girls|Heat Nation-Sutton|280
+T|20769|8 Under Girls|Saltillo Storm 8u Breaux|200
 T|20769|12 Under Girls|Heat Nation-Sutton|280
 T|20774|12 Under Girls|Heat Nation-Sutton|280
 T|20776|12 Under Girls|Heat Nation-Sutton|280
+T|20781|8 Under Girls|Saltillo Storm 8u Breaux|200
+T|20786|8 Under Girls|Saltillo Storm 8u Breaux|200
 T|20794|12 Under Girls|Germantown Red Devils 12u|0
 T|20795|12 Under Girls|FSA KNOCKOUTS MIDDAGH|140
 T|20795|12 Under Girls|Santa Fe Inferno 12U White|200
