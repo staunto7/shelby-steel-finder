@@ -12,6 +12,7 @@ T|20544|12 Under Girls|EC Bullets Patterson 12U|80
 T|20544|12 Under Girls|Georgia Wild Fastpitch|280
 T|20544|12 Under Girls|Premier Fastpitch Ackerman|90
 T|20544|13 Under Girls|East Cobb Chaos|90
+T|20544|14 Under Girls|Georgia Fire Yawn|410
 T|20544|14 Under Girls|Thunder 14U - Tomak|440
 T|20545|12 Under Girls|Fireproof Boles|0
 T|20545|13 Under Girls|Mountain Havoc|340
@@ -81,6 +82,7 @@ T|20615|14 Under Girls|Spartans Select 2012|340
 T|20615|16 Under Girls|Example Fastpitch|0
 T|20617|8 Under Girls|Pike Impact 2036|400
 T|20617|8 Under Girls|Southern Storm 2036|290
+T|20617|10 Under Girls|East Cobb Edge 10U - Carter|100
 T|20617|12 Under Girls|Canes 2033|260
 T|20617|16 Under Girls|Example Fastpitch|0
 T|20618|12 Under Girls|Premier Fastpitch Ackerman|90
@@ -154,6 +156,7 @@ T|20694|12 Under Girls|Decatur Venom Black|180
 T|20694|14 Under Girls|Monticello Outlaws|90
 T|20694|18 Under Girls|RELENTLESS RIVALS|260
 T|20695|11 Under Girls|Dacula Prime|0
+T|20696|10 Under Girls|East Cobb Edge 10U - Carter|100
 T|20698|10 Under Girls|Sc Sandlot-Blackwell|0
 T|20698|11 Under Girls|Dacula Prime|0
 T|20698|11 Under Girls|GAP 2033 Ross|90
@@ -196,6 +199,7 @@ T|20756|12 Under Girls|Mississippi Approach 12U Yeager|0
 T|20758|8 Under Girls|Ice Breakers|0
 T|20760|12 Under Girls|Heat Nation-Sutton|280
 T|20762|12 Under Girls|Heat Nation-Sutton|280
+T|20765|8 Under Girls|Lady Outlaws|0
 T|20769|8 Under Girls|Saltillo Storm 8u Breaux|200
 T|20769|12 Under Girls|Heat Nation-Sutton|280
 T|20774|12 Under Girls|Heat Nation-Sutton|280
