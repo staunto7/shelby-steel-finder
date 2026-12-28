@@ -116,6 +116,7 @@ T|20683|10 Under Girls|Georgia Misfits 10U|590
 T|20684|10 Under Girls|Georgia Misfits 10U|590
 T|20684|12 Under Girls|Carrollton Dirt Divas 2032|180
 T|20684|12 Under Girls|Premier Fastpitch Ackerman|90
+T|20684|13 Under Girls|Premier Fastpitch 31/32|280
 T|20684|14 Under Girls|Georgia Misfits- Sipsy|700
 T|20684|14 Under Girls|Georgia Misfits-Holland|580
 T|20685|8 Under Girls|Georgia Wild Things|300
