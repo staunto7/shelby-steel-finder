@@ -71,6 +71,7 @@ T|20604|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20606|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20615|8 Under Girls|Georgia Wild Things|300
 T|20615|8 Under Girls|Mayhem|0
+T|20615|9 Under Girls|AP Pope/Lawing 10U|160
 T|20615|10 Under Girls|Georgia Misfits 10U|590
 T|20615|10 Under Girls|West Cobb Crush 2016|90
 T|20615|12 Under Girls|Cherokee Crush|0
@@ -119,12 +120,16 @@ T|20668|8 Under Girls|Georgia Wild Things|300
 T|20671|14 Under Girls|Canes 14U Goodwin|250
 T|20680|16 Under Girls|Atlanta Premier MMR|60
 T|20681|8 Under Girls|Georgia Wild Things|300
+T|20681|9 Under Girls|AP Pope/Lawing 10U|160
+T|20681|11 Under Girls|AP Pope Gold 12U 2033's|0
 T|20681|12 Under Girls|Ga Fire 2032 - Sappenfield|0
+T|20681|14 Under Girls|West Georgia Nightmare 14u Gold|100
 T|20682|10 Under Girls|Georgia Misfits 10U|590
 T|20682|11 Under Girls|Georgia Fire 12U- Anderson|280
 T|20682|14 Under Girls|Georgia Misfits-Holland|580
 T|20682|14 Under Girls|Spartans Select 2012|340
 T|20683|10 Under Girls|Georgia Misfits 10U|590
+T|20684|9 Under Girls|AP Pope/Lawing 10U|160
 T|20684|10 Under Girls|Georgia Misfits 10U|590
 T|20684|12 Under Girls|Carrollton Dirt Divas 2032|180
 T|20684|12 Under Girls|Premier Fastpitch Ackerman|90
@@ -136,18 +141,23 @@ T|20685|8 Under Girls|Southern Peaches|0
 T|20685|10 Under Girls|Georgia Misfits 10U|590
 T|20686|8 Under Girls|Southern Peaches|0
 T|20686|10 Under Girls|Georgia Misfits 10U|590
+T|20687|9 Under Girls|AP Pope/Lawing 10U|160
 T|20687|10 Under Girls|Georgia Misfits 10U|590
 T|20687|14 Under Girls|Georgia Misfits-Holland|580
 T|20688|8 Under Girls|Georgia Wild Things|300
 T|20688|8 Under Girls|Pike Impact 2036|400
 T|20688|8 Under Girls|Southern Peaches|0
+T|20688|9 Under Girls|AP Pope/Lawing 10U|160
 T|20688|10 Under Girls|Georgia Misfits 10U|590
 T|20688|14 Under Girls|Spartans Select 2012|340
+T|20689|9 Under Girls|AP Pope/Lawing 10U|160
 T|20689|12 Under Girls|Carrollton Dirt Divas 2032|180
 T|20690|10 Under Girls|Georgia Misfits 10U|590
 T|20690|14 Under Girls|Georgia Misfits- Sipsy|700
 T|20690|14 Under Girls|Georgia Misfits-Holland|580
+T|20691|9 Under Girls|AP Pope/Lawing 10U|160
 T|20691|10 Under Girls|Georgia Misfits 10U|590
+T|20692|8 Under Girls|Team Bullpen 2036|90
 T|20692|16 Under Girls|Atlanta Premier MMR|60
 T|20692|18 Under Girls|RELENTLESS RIVALS|260
 T|20694|10 Under Girls|Fielder’s Choice Divas|880
@@ -157,6 +167,8 @@ T|20694|14 Under Girls|Monticello Outlaws|90
 T|20694|18 Under Girls|RELENTLESS RIVALS|260
 T|20695|11 Under Girls|Dacula Prime|0
 T|20696|10 Under Girls|East Cobb Edge 10U - Carter|100
+T|20698|8 Under Girls|Southern Storm 2036|290
+T|20698|8 Under Girls|Team Bullpen 2036|90
 T|20698|10 Under Girls|Sc Sandlot-Blackwell|0
 T|20698|11 Under Girls|Dacula Prime|0
 T|20698|11 Under Girls|GAP 2033 Ross|90
@@ -169,18 +181,23 @@ T|20700|14 Under Girls|Lady Reapers|160
 T|20702|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20705|14 Under Girls|Lady Reapers|160
 T|20710|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20713|8 Under Girls|Team Bullpen 2036|90
 T|20715|10 Under Girls|FSA KNOCKOUTS MIDDAGH|140
+T|20718|8 Under Girls|Team Bullpen 2036|90
 T|20718|11 Under Girls|Dacula Prime|0
 T|20718|16 Under Girls|Atlanta Premier MMR|60
 T|20718|16 Under Girls|Georgia Fire Smith 16u|170
 T|20720|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20720|14 Under Girls|Lady Reapers|160
+T|20721|8 Under Girls|Team Bullpen 2036|90
 T|20721|11 Under Girls|Dacula Prime|0
 T|20721|16 Under Girls|Georgia Fire Smith 16u|170
 T|20724|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20726|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20729|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20731|8 Under Girls|Team Bullpen 2036|90
 T|20731|11 Under Girls|Dacula Prime|0
+T|20735|8 Under Girls|Team Bullpen 2036|90
 T|20735|16 Under Girls|Georgia Fire Smith 16u|170
 T|20738|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20740|10 Under Girls|Florida Elite 10U - Merritt|470
