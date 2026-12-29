@@ -21,6 +21,7 @@ T|20545|14 Under Girls|Thunder 14U - Tomak|440
 T|20545|18 Under Girls|Alpharetta Fire HS Connor/Rucker|80
 T|20546|11 Under Girls|Georgia Fire 12U- Anderson|280
 T|20546|13 Under Girls|Mountain Havoc|340
+T|20546|14 Under Girls|Georgia Smoke|350
 T|20546|16 Under Girls|Example Fastpitch|0
 T|20546|18 Under Girls|Alpharetta Fire HS Connor/Rucker|80
 T|20547|10 Under Girls|Georgia Impact Dupriest 2034|480
@@ -45,6 +46,7 @@ T|20585|10 Under Girls|Fielder’s Choice Divas|880
 T|20585|12 Under Girls|Cherokee Crush|0
 T|20585|12 Under Girls|EC Bullets Patterson 12U|80
 T|20585|13 Under Girls|Mountain Havoc|340
+T|20585|14 Under Girls|Georgia Smoke|350
 T|20585|14 Under Girls|Thunder 14U - Tomak|440
 T|20586|12 Under Girls|Wow Factor Premier 2032|0
 T|20586|14 Under Girls|14u Flush Powered by Royal Flush|180
@@ -62,6 +64,7 @@ T|20601|10 Under Girls|Fielder’s Choice Divas|880
 T|20601|12 Under Girls|Cherokee Crush|0
 T|20601|12 Under Girls|EC Bullets Patterson 12U|80
 T|20601|13 Under Girls|Premier Fastpitch 31/32|280
+T|20601|14 Under Girls|Georgia Smoke|350
 T|20601|14 Under Girls|Thunder 14U - Tomak|440
 T|20601|16 Under Girls|Atlanta Premier MMR|60
 T|20602|11 Under Girls|Dacula Prime|0
@@ -99,6 +102,7 @@ T|20647|13 Under Girls|Premier Fastpitch 31/32|280
 T|20648|12 Under Girls|Cherokee Crush|0
 T|20648|14 Under Girls|Force Elite - Lindsay 14U|0
 T|20652|12 Under Girls|Cherokee Crush|0
+T|20653|12 Under Girls|Pc Sox|260
 T|20657|8 Under Girls|Pike Impact 2036|400
 T|20657|10 Under Girls|USA Diamond select 10u Elliott|0
 T|20657|12 Under Girls|Cherokee Crush|0
@@ -110,14 +114,19 @@ T|20662|8 Under Girls|Southern Storm 2036|290
 T|20664|8 Under Girls|Carrollton Dirt Divas 8U|0
 T|20664|8 Under Girls|Georgia Wild Things|300
 T|20664|8 Under Girls|Southern Storm 2036|290
+T|20664|12 Under Girls|Pc Sox|260
 T|20664|14 Under Girls|Canes 14U Goodwin|250
 T|20666|8 Under Girls|Georgia Wild Things|300
 T|20666|8 Under Girls|Southern Storm 2036|290
+T|20666|12 Under Girls|Pc Sox|260
 T|20666|13 Under Girls|East Cobb Chaos|90
 T|20666|14 Under Girls|Canes 14U Goodwin|250
 T|20667|8 Under Girls|Southern Storm 2036|290
 T|20668|8 Under Girls|Georgia Wild Things|300
 T|20671|14 Under Girls|Canes 14U Goodwin|250
+T|20672|12 Under Girls|Pc Sox|260
+T|20674|12 Under Girls|Pc Sox|260
+T|20679|12 Under Girls|Pc Sox|260
 T|20680|16 Under Girls|Atlanta Premier MMR|60
 T|20681|8 Under Girls|Georgia Wild Things|300
 T|20681|9 Under Girls|AP Pope/Lawing 10U|160
