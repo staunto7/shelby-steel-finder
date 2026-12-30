@@ -96,6 +96,7 @@ T|20619|10 Under Girls|Southern Storm 2035|450
 T|20619|13 Under Girls|East Cobb Chaos|90
 T|20623|12 Under Girls|Alabama Impact 12U -Rice|0
 T|20632|12 Under Girls|Elite Softball 2032|120
+T|20633|8 Under Girls|Lady Outlaws|0
 T|20636|12 Under Girls|Alabama Impact 12U -Rice|0
 T|20644|12 Under Girls|Elite Softball 2032|120
 T|20646|8 Under Girls|Southern Storm 2036|290
@@ -206,6 +207,7 @@ T|20718|8 Under Girls|Team Bullpen 2036|90
 T|20718|11 Under Girls|Dacula Prime|0
 T|20718|16 Under Girls|Atlanta Premier MMR|60
 T|20718|16 Under Girls|Georgia Fire Smith 16u|170
+T|20718|16 Under Girls|Marucci Legacy 16U Miller|80
 T|20720|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20720|14 Under Girls|Lady Reapers|160
 T|20721|8 Under Girls|Team Bullpen 2036|90
@@ -220,6 +222,7 @@ T|20729|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20730|10 Under Girls|AP OConnor|0
 T|20731|8 Under Girls|Team Bullpen 2036|90
 T|20731|11 Under Girls|Dacula Prime|0
+T|20733|16 Under Girls|Marucci Legacy 16U Miller|80
 T|20735|8 Under Girls|Team Bullpen 2036|90
 T|20735|16 Under Girls|Georgia Fire Smith 16u|170
 T|20738|8 Under Girls|Dothan Warriors 8U|200
@@ -236,6 +239,7 @@ T|20751|11 Under Girls|Georgia Fire 12U- Anderson|280
 T|20751|16 Under Girls|Atlanta Premier MMR|60
 T|20751|16 Under Girls|Georgia Fire Smith 16u|170
 T|20752|11 Under Girls|Dacula Prime|0
+T|20752|16 Under Girls|Marucci Legacy 16U Miller|80
 T|20754|9 Under Girls|Motion 17|200
 T|20756|12 Under Girls|Mississippi Approach 12U Yeager|0
 T|20758|8 Under Girls|Ice Breakers|0
@@ -244,8 +248,10 @@ T|20762|12 Under Girls|Heat Nation-Sutton|280
 T|20765|8 Under Girls|Lady Outlaws|0
 T|20769|8 Under Girls|Saltillo Storm 8u Breaux|200
 T|20769|12 Under Girls|Heat Nation-Sutton|280
+T|20770|8 Under Girls|Lady Outlaws|0
 T|20774|12 Under Girls|Heat Nation-Sutton|280
 T|20776|12 Under Girls|Heat Nation-Sutton|280
+T|20777|8 Under Girls|Lady Outlaws|0
 T|20781|8 Under Girls|Saltillo Storm 8u Breaux|200
 T|20786|8 Under Girls|Saltillo Storm 8u Breaux|200
 T|20794|12 Under Girls|Germantown Red Devils 12u|0
@@ -294,6 +300,7 @@ T|45983|10 Under Girls|Southern Storm 2035|C-Class
 T|45983|10 Under Girls|Velocity 2016|B-Class
 T|45983|14 Under Girls|Kentucky Rebels 14u|C-Class
 T|46019|8U OPEN DIVISION|Lady Prospects-Roberts|C-Class
+T|46019|8U OPEN DIVISION|Texas Crush 2k18|C-Class
 T|46019|8U OPEN DIVISION|Tx Pressure|C-Class
 T|46019|8U OPEN DIVISION|Unity 2036-Cervantes|B-Class
 T|46019|8U C-CLASS DIVISION|8u Sox Select|League/Rec
@@ -308,12 +315,18 @@ T|46019|9U 2K17 DIVISION|Lady Outlaws Cruz|C-Class
 T|46019|9U 2K17 DIVISION|Mississippi Express 9U Jones|C-Class
 T|46019|9U 2K17 DIVISION|Power Softball Gulf South|C-Class
 T|46019|9U 2K17 DIVISION|Prodigy 2035 Vasquez|C-Class
+T|46019|9U 2K17 DIVISION|Storm Atkins 9U|C-Class
 T|46019|9U 2K17 DIVISION|Sudden Impact 2k17-Schneider|A-Class
 T|46019|9U 2K17 DIVISION|Tennessee Impact 2k35|
 T|46019|9U 2K17 DIVISION|TN Rampage|C-Class
+T|46019|9U 2K17 DIVISION|Vibe 9U|C-Class
+T|46019|9U 2K17 DIVISION|Warpath King 9u|C-Class
+T|46019|9U 2K17 DIVISION|Westside Diamonds Miller|C-Class
+T|46019|10U OPEN DIVISION|AP Pope/Lawing 10U|C-Class
 T|46019|10U OPEN DIVISION|Buzz Premier 2035|C-Class
 T|46019|10U OPEN DIVISION|KnockOuts 2034|A-Class
 T|46019|10U OPEN DIVISION|Rhyne Park Renegades 10U|B-Class
+T|46019|10U C-CLASS DIVISION|Florida Elite 10U - Merritt|B-Class
 T|46019|10U C-CLASS DIVISION|Hocking Valley Thunder|C-Class
 T|46019|10U C-CLASS DIVISION|Howard County Thunder 10U|C-Class
 T|46019|10U C-CLASS DIVISION|Katy Warriors 2K35|C-Class
@@ -323,11 +336,15 @@ T|46019|10U C-CLASS DIVISION|MPACK Softball|C-Class
 T|46019|10U C-CLASS DIVISION|Prestige 2016 10U - Kanselaar|C-Class
 T|46019|10U C-CLASS DIVISION|Texas Thunder 10u|C-Class
 T|46019|10U C-CLASS DIVISION|TN HEAT|C-Class
+T|46019|10U C-CLASS DIVISION|West Georgia Diamonds 2K17|C-Class
+T|46019|11U 2K15 DIVISION|Clarksville Klutch Fastpitch|C-Class
 T|46019|11U 2K15 DIVISION|Georgia Fire 12U- Anderson|B-Class
 T|46019|11U 2K15 DIVISION|Lebanon Heat|League/Rec
 T|46019|11U 2K15 DIVISION|Militia 14|C-Class
 T|46019|11U 2K15 DIVISION|Unity Stubbs/Wiley 33/34|B-Class
 T|46019|12U OPEN DIVISION|Alabama Impact 12U -Rice|B-Class
+T|46019|12U OPEN DIVISION|AP Pope Gold 12U 2032's|B-Class
+T|46019|12U OPEN DIVISION|AP Pope Gold 12U 2033's|B-Class
 T|46019|12U OPEN DIVISION|Illusions Gold 2K14|B-Class
 T|46019|12U OPEN DIVISION|Impact Gold STX 12u Cordova|B-Class
 T|46019|12U OPEN DIVISION|Ohio Hawks 2k14- Gabbard|B-Class
@@ -344,6 +361,7 @@ T|46019|12U C-CLASS DIVISION|Mattoon Pride 12U|C-Class
 T|46019|12U C-CLASS DIVISION|MOJO - Malazzo|C-Class
 T|46019|12U C-CLASS DIVISION|Prestige Town 12u|C-Class
 T|46020|14U OPEN|Force Elite - Lindsay 14U|A-Class
+T|46020|14U OPEN|Oklahoma Fuel 14U-Meza|B-Class
 T|46020|14U OPEN|STX Bombers Gold 14U Martinez|A-Class
 T|46020|14U OPEN|West Columbia Select|C-Class
 T|46020|14U C-CLASS|AP-Underwood 2012|B-Class
@@ -366,6 +384,7 @@ T|46020|16U OPEN|Tri County Mayhem|B-Class
 T|46020|16U C-CLASS|Firecrackers Kay/Barnes|C-Class
 T|46020|18U OPEN|Midwest Aftershock - BT|A-Class
 T|46020|18U OPEN|Oklahoma Bombers 18u Gold|A-Class
+T|46020|18U OPEN|Tribute Premier|A-Class
 T|46020|18U C-CLASS|Texas Inferno 08|C-Class
 T|46020|18U C-CLASS|Tremor Fastpitch 18U|C-Class
 T|46105|8 Under Girls|Lady Outlaws|C-Class
