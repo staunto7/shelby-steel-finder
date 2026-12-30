@@ -34,6 +34,7 @@ T|20549|14 Under Girls|GA Impact King|0
 T|20549|14 Under Girls|Thunder 14U - Tomak|440
 T|20549|16 Under Girls|GA Impact King|0
 T|20575|10 Under Girls|Bama Elite|0
+T|20579|8 Under Girls|Dothan Warriors 8U|200
 T|20579|10 Under Girls|Alpha Dawgs|0
 T|20581|10 Under Girls|Bama Elite|0
 T|20582|10 Under Girls|Unity 10U Tiffany|180
@@ -69,6 +70,7 @@ T|20601|14 Under Girls|Thunder 14U - Tomak|440
 T|20601|16 Under Girls|Atlanta Premier MMR|60
 T|20602|11 Under Girls|Dacula Prime|0
 T|20602|12 Under Girls|Georgia Wild Fastpitch|280
+T|20603|10 Under Girls|Battery - Roberts|400
 T|20603|10 Under Girls|FSA KNOCKOUTS MIDDAGH|140
 T|20604|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20606|10 Under Girls|Florida Elite 10U - Merritt|470
@@ -178,6 +180,7 @@ T|20694|16 Under Girls|Marucci Legacy 16U Miller|80
 T|20694|18 Under Girls|RELENTLESS RIVALS|260
 T|20695|11 Under Girls|Dacula Prime|0
 T|20696|10 Under Girls|East Cobb Edge 10U - Carter|100
+T|20696|16 Under Girls|Georgia Blue Diamonds - Trotter|80
 T|20698|8 Under Girls|Southern Storm 2036|290
 T|20698|8 Under Girls|Team Bullpen 2036|90
 T|20698|10 Under Girls|AP OConnor|0
@@ -187,13 +190,17 @@ T|20698|11 Under Girls|GAP 2033 Ross|90
 T|20698|12 Under Girls|Decatur Venom Black|180
 T|20698|12 Under Girls|EC Bullets Patterson 12U|80
 T|20698|12 Under Girls|Premier Fastpitch Ackerman|90
+T|20698|16 Under Girls|Georgia Blue Diamonds - Trotter|80
 T|20698|16 Under Girls|Georgia Fire Smith 16u|170
 T|20700|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20700|14 Under Girls|Lady Reapers|160
 T|20702|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20703|8 Under Girls|Dothan Warriors 8U|200
 T|20705|14 Under Girls|Lady Reapers|160
 T|20710|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20711|16 Under Girls|Georgia Blue Diamonds - Trotter|80
 T|20713|8 Under Girls|Team Bullpen 2036|90
+T|20715|8 Under Girls|Dothan Warriors 8U|200
 T|20715|10 Under Girls|FSA KNOCKOUTS MIDDAGH|140
 T|20718|8 Under Girls|Team Bullpen 2036|90
 T|20718|11 Under Girls|Dacula Prime|0
@@ -206,13 +213,16 @@ T|20721|10 Under Girls|AP OConnor|0
 T|20721|11 Under Girls|Dacula Prime|0
 T|20721|16 Under Girls|Georgia Fire Smith 16u|170
 T|20724|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20725|8 Under Girls|Dothan Warriors 8U|200
 T|20726|10 Under Girls|Florida Elite 10U - Merritt|470
+T|20729|8 Under Girls|Dothan Warriors 8U|200
 T|20729|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20730|10 Under Girls|AP OConnor|0
 T|20731|8 Under Girls|Team Bullpen 2036|90
 T|20731|11 Under Girls|Dacula Prime|0
 T|20735|8 Under Girls|Team Bullpen 2036|90
 T|20735|16 Under Girls|Georgia Fire Smith 16u|170
+T|20738|8 Under Girls|Dothan Warriors 8U|200
 T|20738|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20740|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20741|8 Under Girls|Pike Impact 2036|400
@@ -257,6 +267,7 @@ T|45982|12 Under Girls|Miami County Blaze Maxson|C-Class
 T|45982|12 Under Girls|Mountain State Misfits|C-Class
 T|45982|12 Under Girls|OC Elite - Berry|C-Class
 T|45982|12 Under Girls|Ohio Mojo 12U Tritipo|B-Class
+T|45982|13 Under Girls|Lady Dukes Michigan|C-Class
 T|45982|14 Under Girls|Brazos Valley Bucks 14U - Strain|C-Class
 T|45982|14 Under Girls|Fenix 2031|C-Class
 T|45982|14 Under Girls|Kentucky Smoke|B-Class
