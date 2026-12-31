@@ -144,10 +144,12 @@ T|20681|8 Under Girls|Georgia Wild Things|300
 T|20681|9 Under Girls|AP Pope/Lawing 10U|160
 T|20681|11 Under Girls|AP Pope Gold 12U 2033's|0
 T|20681|12 Under Girls|Ga Fire 2032 - Sappenfield|0
+T|20681|14 Under Girls|Georgia Misfits-Holland|580
 T|20681|14 Under Girls|West Georgia Nightmare 14u Gold|100
 T|20682|10 Under Girls|Georgia Misfits 10U|590
 T|20682|11 Under Girls|Georgia Fire 12U- Anderson|280
 T|20682|12 Under Girls|Forge Fastpitch 27:17|140
+T|20682|14 Under Girls|AP Carter 30/31|80
 T|20682|14 Under Girls|Georgia Misfits-Holland|580
 T|20682|14 Under Girls|Spartans Select 2012|340
 T|20683|10 Under Girls|Georgia Misfits 10U|590
@@ -163,6 +165,7 @@ T|20685|8 Under Girls|Southern Peaches|0
 T|20685|10 Under Girls|Georgia Misfits 10U|590
 T|20686|8 Under Girls|Southern Peaches|0
 T|20686|10 Under Girls|Georgia Misfits 10U|590
+T|20686|14 Under Girls|Georgia Misfits-Holland|580
 T|20687|9 Under Girls|AP Pope/Lawing 10U|160
 T|20687|10 Under Girls|Georgia Misfits 10U|590
 T|20687|14 Under Girls|Georgia Misfits-Holland|580
@@ -187,6 +190,7 @@ T|20694|10 Under Girls|Fielder’s Choice Divas|880
 T|20694|11 Under Girls|Dacula Prime|0
 T|20694|12 Under Girls|Decatur Venom Black|180
 T|20694|12 Under Girls|Forge Fastpitch 27:17|140
+T|20694|14 Under Girls|Georgia Misfits-Holland|580
 T|20694|14 Under Girls|Monticello Outlaws|90
 T|20694|16 Under Girls|Marucci Legacy 16U Miller|80
 T|20694|18 Under Girls|RELENTLESS RIVALS|260
@@ -243,6 +247,7 @@ T|20731|11 Under Girls|Rhyne Park Renegades 11U|0
 T|20733|12 Under Girls|Forge Fastpitch 27:17|140
 T|20733|16 Under Girls|Marucci Legacy 16U Miller|80
 T|20735|8 Under Girls|Team Bullpen 2036|90
+T|20735|14 Under Girls|Georgia Misfits-Holland|580
 T|20735|16 Under Girls|Georgia Fire Smith 16u|170
 T|20738|8 Under Girls|Dothan Warriors 8U|200
 T|20738|10 Under Girls|Florida Elite 10U - Merritt|470
