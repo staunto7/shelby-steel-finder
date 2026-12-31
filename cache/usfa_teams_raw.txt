@@ -1,6 +1,7 @@
 T|20543|10 Under Girls|Fielder’s Choice Divas|880
 T|20543|12 Under Girls|Fireproof Boles|0
 T|20543|13 Under Girls|Premier Fastpitch 31/32|280
+T|20543|13 Under Girls|Stars Fastpitch - GA - Czarnecke|250
 T|20543|14 Under Girls|Firecrackers GA - Watkins|300
 T|20543|14 Under Girls|Georgia Smoke|350
 T|20543|14 Under Girls|Kennesaw Raptors KR|180
@@ -9,6 +10,7 @@ T|20544|10 Under Girls|Fielder’s Choice Divas|880
 T|20544|11 Under Girls|Fury Platinum 2033 - Craig|0
 T|20544|12 Under Girls|East Cobb Bullets Navy 2032|0
 T|20544|12 Under Girls|EC Bullets Patterson 12U|80
+T|20544|12 Under Girls|Forge Fastpitch 27:17|140
 T|20544|12 Under Girls|Georgia Wild Fastpitch|280
 T|20544|12 Under Girls|Premier Fastpitch Ackerman|90
 T|20544|13 Under Girls|East Cobb Chaos|90
@@ -40,6 +42,7 @@ T|20581|10 Under Girls|Bama Elite|0
 T|20582|10 Under Girls|Unity 10U Tiffany|180
 T|20583|10 Under Girls|Fielder’s Choice Divas|880
 T|20583|11 Under Girls|Fury Platinum 2033 - Craig|0
+T|20583|12 Under Girls|Forge Fastpitch 27:17|140
 T|20583|12 Under Girls|Georgia Wild Fastpitch|280
 T|20583|13 Under Girls|Mountain Havoc|340
 T|20583|14 Under Girls|Thunder 14U - Tomak|440
@@ -56,10 +59,12 @@ T|20589|12 Under Girls|FSA KNOCKOUTS MIDDAGH|140
 T|20592|8 Under Girls|Shockwave|200
 T|20592|10 Under Girls|Bama Elite|0
 T|20592|13 Under Girls|East Cobb Chaos|90
+T|20594|12 Under Girls|Forge Fastpitch 27:17|140
 T|20594|12 Under Girls|Georgia Wild Fastpitch|280
 T|20595|12 Under Girls|Cherokee Crush|0
 T|20596|12 Under Girls|EC Bullets Patterson 12U|80
 T|20596|12 Under Girls|Wow Factor Premier 2032|0
+T|20600|12 Under Girls|Forge Fastpitch 27:17|140
 T|20600|14 Under Girls|Thunder 14U - Tomak|440
 T|20601|10 Under Girls|Fielder’s Choice Divas|880
 T|20601|12 Under Girls|Cherokee Crush|0
@@ -69,6 +74,7 @@ T|20601|14 Under Girls|Georgia Smoke|350
 T|20601|14 Under Girls|Thunder 14U - Tomak|440
 T|20601|16 Under Girls|Atlanta Premier MMR|60
 T|20602|11 Under Girls|Dacula Prime|0
+T|20602|12 Under Girls|Forge Fastpitch 27:17|140
 T|20602|12 Under Girls|Georgia Wild Fastpitch|280
 T|20603|10 Under Girls|Battery - Roberts|400
 T|20603|10 Under Girls|FSA KNOCKOUTS MIDDAGH|140
@@ -94,6 +100,7 @@ T|20617|12 Under Girls|Canes 2033|260
 T|20617|16 Under Girls|Example Fastpitch|0
 T|20618|12 Under Girls|Premier Fastpitch Ackerman|90
 T|20619|10 Under Girls|Southern Storm 2035|450
+T|20619|12 Under Girls|Forge Fastpitch 27:17|140
 T|20619|13 Under Girls|East Cobb Chaos|90
 T|20623|12 Under Girls|Alabama Impact 12U -Rice|0
 T|20632|12 Under Girls|Elite Softball 2032|120
@@ -140,6 +147,7 @@ T|20681|12 Under Girls|Ga Fire 2032 - Sappenfield|0
 T|20681|14 Under Girls|West Georgia Nightmare 14u Gold|100
 T|20682|10 Under Girls|Georgia Misfits 10U|590
 T|20682|11 Under Girls|Georgia Fire 12U- Anderson|280
+T|20682|12 Under Girls|Forge Fastpitch 27:17|140
 T|20682|14 Under Girls|Georgia Misfits-Holland|580
 T|20682|14 Under Girls|Spartans Select 2012|340
 T|20683|10 Under Girls|Georgia Misfits 10U|590
@@ -178,12 +186,14 @@ T|20693|10 Under Girls|AP OConnor|0
 T|20694|10 Under Girls|Fielder’s Choice Divas|880
 T|20694|11 Under Girls|Dacula Prime|0
 T|20694|12 Under Girls|Decatur Venom Black|180
+T|20694|12 Under Girls|Forge Fastpitch 27:17|140
 T|20694|14 Under Girls|Monticello Outlaws|90
 T|20694|16 Under Girls|Marucci Legacy 16U Miller|80
 T|20694|18 Under Girls|RELENTLESS RIVALS|260
 T|20695|11 Under Girls|Dacula Prime|0
 T|20696|10 Under Girls|East Cobb Edge 10U - Carter|100
 T|20696|11 Under Girls|Rhyne Park Renegades 11U|0
+T|20696|12 Under Girls|Forge Fastpitch 27:17|140
 T|20696|16 Under Girls|Georgia Blue Diamonds - Trotter|80
 T|20698|8 Under Girls|Southern Storm 2036|290
 T|20698|8 Under Girls|Team Bullpen 2036|90
@@ -203,12 +213,14 @@ T|20703|8 Under Girls|Dothan Warriors 8U|200
 T|20705|14 Under Girls|Lady Reapers|160
 T|20710|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20711|16 Under Girls|Georgia Blue Diamonds - Trotter|80
+T|20712|12 Under Girls|Forge Fastpitch 27:17|140
 T|20713|8 Under Girls|Team Bullpen 2036|90
 T|20715|8 Under Girls|Dothan Warriors 8U|200
 T|20715|10 Under Girls|FSA KNOCKOUTS MIDDAGH|140
 T|20718|8 Under Girls|Team Bullpen 2036|90
 T|20718|11 Under Girls|Dacula Prime|0
 T|20718|11 Under Girls|Rhyne Park Renegades 11U|0
+T|20718|12 Under Girls|Forge Fastpitch 27:17|140
 T|20718|16 Under Girls|Atlanta Premier MMR|60
 T|20718|16 Under Girls|Georgia Fire Smith 16u|170
 T|20718|16 Under Girls|Marucci Legacy 16U Miller|80
@@ -224,8 +236,11 @@ T|20726|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20729|8 Under Girls|Dothan Warriors 8U|200
 T|20729|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20730|10 Under Girls|AP OConnor|0
+T|20730|12 Under Girls|Forge Fastpitch 27:17|140
 T|20731|8 Under Girls|Team Bullpen 2036|90
 T|20731|11 Under Girls|Dacula Prime|0
+T|20731|11 Under Girls|Rhyne Park Renegades 11U|0
+T|20733|12 Under Girls|Forge Fastpitch 27:17|140
 T|20733|16 Under Girls|Marucci Legacy 16U Miller|80
 T|20735|8 Under Girls|Team Bullpen 2036|90
 T|20735|16 Under Girls|Georgia Fire Smith 16u|170
@@ -237,6 +252,7 @@ T|20743|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20744|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20747|10 Under Girls|Florida Elite 10U - Merritt|470
 T|20748|10 Under Girls|AP OConnor|0
+T|20748|11 Under Girls|Rhyne Park Renegades 11U|0
 T|20749|12 Under Girls|Cherokee Crush|0
 T|20751|11 Under Girls|Dacula Prime|0
 T|20751|11 Under Girls|Georgia Fire 12U- Anderson|280
@@ -246,6 +262,7 @@ T|20752|11 Under Girls|Dacula Prime|0
 T|20752|16 Under Girls|Marucci Legacy 16U Miller|80
 T|20754|9 Under Girls|Motion 17|200
 T|20756|12 Under Girls|Mississippi Approach 12U Yeager|0
+T|20757|12 Under Girls|Mississippi Drip 2032|260
 T|20758|8 Under Girls|Ice Breakers|0
 T|20760|12 Under Girls|Heat Nation-Sutton|280
 T|20762|12 Under Girls|Heat Nation-Sutton|280
