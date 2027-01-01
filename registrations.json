@@ -1,5 +1,5 @@
 {
-  "_help": "Shelby Steel registrations the sanctions' team lists don't show. The team name to look for and the team list live in site/team.json. Add anything it misses to 'manual' (copy an entry and edit it). 'team' must be one of the teams in site/team.json.",
+  "_help": "Shelby Steel registrations the sanctions' team lists don't show. The team name to look for and the team list live in site/team.json. Add anything it misses to 'manual' (copy an entry and edit it). 'team' must be one of the teams in site/team.json. For a tournament the team plans to play but isn't signed up for, add \"planned\": true (shows a Planned badge), and \"eventId\" (the id in site/data.json) to link it to the listing: the badge goes away by itself once the sanction lists the team.",
   "manual": [
     {
       "team": "10U",
@@ -11,6 +11,144 @@
       "sanction": "",
       "url": "",
       "note": "Added by hand. Sanction and exact dates not confirmed."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "Tournament TBD",
+      "start": "2027-02-06",
+      "end": "2027-02-06",
+      "city": "Location TBD",
+      "state": "",
+      "sanction": "",
+      "url": "",
+      "note": "Planned. Tournament details to come."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "Perfect Game Southeast Mardi Gras Bash 2/1 $375",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "city": "Cullman",
+      "state": "AL",
+      "sanction": "Perfect Game",
+      "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=27808",
+      "eventId": "0773970544",
+      "note": "Planned. Not registered yet."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "Perfect Game Pot of Gold 2/1 $375",
+      "start": "2027-03-13",
+      "end": "2027-03-13",
+      "city": "Oxford",
+      "state": "AL",
+      "sanction": "Perfect Game",
+      "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=28074",
+      "eventId": "f0f0b0e341",
+      "note": "Planned. Not registered yet."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "USA Elite 50 Futures",
+      "start": "2027-04-03",
+      "end": "2027-04-04",
+      "city": "Decatur",
+      "state": "AL",
+      "sanction": "USA Softball",
+      "url": "",
+      "note": "Planned. Dates to be confirmed."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "USSSA Local Event",
+      "start": "2027-04-17",
+      "end": "2027-04-17",
+      "city": "Location TBD",
+      "state": "",
+      "sanction": "USSSA",
+      "url": "",
+      "note": "Planned. Tournament details to come."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "The Original GOAT 12u in CORDELE 10u in Dublin",
+      "start": "2027-05-01",
+      "end": "2027-05-02",
+      "city": "Cordele",
+      "state": "GA",
+      "sanction": "USSSA",
+      "url": "https://gafastpitch.usssa.com/event/the-original-goat-12u-in-cordele-10u-in-dublin/",
+      "eventId": "fa5b226883",
+      "note": "Planned. Not registered yet."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "USSSA Local Event",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "city": "Location TBD",
+      "state": "",
+      "sanction": "USSSA",
+      "url": "",
+      "note": "Planned. Tournament details to come."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "MAYDAY MAYHEM",
+      "start": "2027-05-29",
+      "end": "2027-05-30",
+      "city": "Calera",
+      "state": "AL",
+      "sanction": "USSSA",
+      "url": "https://alfastpitch.usssa.com/event/mayday-mayhem/",
+      "eventId": "559d81d31a",
+      "note": "Planned. Not registered yet."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "USSSA Local Event",
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "city": "Location TBD",
+      "state": "",
+      "sanction": "USSSA",
+      "url": "",
+      "note": "Planned. Tournament details to come."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "Summer Slam",
+      "start": "2027-06-12",
+      "end": "2027-06-13",
+      "city": "Chattanooga",
+      "state": "TN",
+      "sanction": "USSSA",
+      "url": "https://tnfastpitch.usssa.com/event/summer-slam-5/",
+      "eventId": "1e76ab8e94",
+      "note": "Planned. Not registered yet."
+    },
+    {
+      "team": "12U",
+      "planned": true,
+      "name": "THE 2027 GRAND SLAM SOFTBALL WORLD SERIES SESSION II",
+      "start": "2027-06-28",
+      "end": "2027-07-03",
+      "city": "Panama City Beach",
+      "state": "FL",
+      "sanction": "Grand Slam",
+      "url": "https://www.grandslamtournaments.com/fastpitch/Events/Details/4734/the-2027-grand-slam-softball-world-series-session-ii",
+      "eventId": "532eb5ad1e",
+      "note": "Planned. Not registered yet."
     }
   ]
 }

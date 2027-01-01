@@ -202,6 +202,7 @@ input[type=date],select,input[type=search]{font:500 16px var(--f-body);color:var
 .ours .ev{background:var(--bg)}
 .ours .none{color:var(--muted);padding:6px 2px 2px;font-size:15px}
 .team-pill{display:inline-block;font:700 12px/1 var(--f-label);letter-spacing:.08em;text-transform:uppercase;padding:4px 7px;border-radius:3px;background:var(--ink);color:var(--surface);margin:0 6px 6px 0}
+.team-pill.planned{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--muted)}
 .reg-flag{display:inline-flex;align-items:center;gap:6px;font:700 12px/1 var(--f-label);letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--steel-soft);border:1px solid var(--line);padding:5px 8px;border-radius:3px;margin-top:8px}
 .reg-flag svg{width:12px;height:12px}
 .note{font-size:13.5px;color:var(--muted);margin-top:4px}
@@ -544,7 +545,7 @@ function computeRegs(){
     }
   }
   for (const r of OURS.registrations || []) if (r.source === "manual")
-    for (const t of MY) if ((TEAM.match||[]).some(m => norm(m) === t.match) && (!t.age || t.age === parseInt(r.team))) add({...r, eventId:r.eventId || r.name}, t, {});
+    for (const t of MY) if ((TEAM.match||[]).some(m => norm(m) === t.match) && (!t.age || t.age === parseInt(r.team))) add({...r, eventId:r.eventId || r.name + "|" + r.start}, t, {});
   REGS = out.sort((a,b) => a.start.localeCompare(b.start));
 }
 const activeKeys = () => new Set(activeTeams().map(teamKey));
@@ -725,8 +726,8 @@ function card(e, opts = {}){
   const nTeams = info ? info.divisions.reduce((n,d)=>n+d.teams.length,0) : 0;
   const tag = e.sanction ? `<span class="tag" style="background:${SANCTIONS[e.sanction]?.color||"var(--muted)"}">${esc(e.sanction)}</span>` : "";
   const title = e.url ? `<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.name)}</a>` : esc(e.name);
-  const team = opts.reg ? `<span class="team-pill">${esc(opts.reg.age ? ageLabel(opts.reg.age) : opts.reg.teamLabel)}</span>` : "";
-  const flags = !opts.reg && regs.length ? regs.map(r => `<span class="reg-flag">${checkSvg}${esc(r.teamName||r.teamLabel)} registered</span>`).join(" ") : "";
+  const team = opts.reg ? `<span class="team-pill">${esc(opts.reg.age ? ageLabel(opts.reg.age) : opts.reg.teamLabel)}</span>${opts.reg.planned ? `<span class="team-pill planned">Planned</span>` : ""}` : "";
+  const flags = !opts.reg && regs.length ? regs.map(r => `<span class="reg-flag">${checkSvg}${esc(r.teamName||r.teamLabel)} ${r.planned ? "planned" : "registered"}</span>`).join(" ") : "";
   const who = opts.reg && opts.reg.teamName ? `<span>${esc(opts.reg.teamName)}${opts.reg.division?` · ${esc(opts.reg.division)}`:""}</span>` : "";
   const id = esc(e.id||"");
   const g = e.id && GAMES[e.id];
@@ -737,8 +738,8 @@ function card(e, opts = {}){
     <div class="when"><div class="mo">${MON[s.getMonth()].toUpperCase()}</div><div class="d">${s.getDate()}</div><div class="dow">${multi?fmtRange(e.start,e.end).replace(/^[A-Za-z]+ /,""):DOW[s.getDay()]}</div></div>
     <div class="head">
       <h3 class="name">${team}${tag}${title}</h3>
-      <div class="meta"><span><b>${esc(e.city)}, ${esc(e.state)}</b></span>${where}${who}${e.ages&&!opts.reg?`<span>${esc(e.ages)}</span>`:""}${e.fee&&!opts.reg?`<span>${esc(e.fee)}</span>`:""}${multi?`<span>${fmtRange(e.start,e.end)}</span>`:""}</div>
-      ${flags}${e.note?`<div class="note">${esc(e.note)}</div>`:""}${opts.reg ? gcBtn(gcLink(teamByKey(opts.reg.teamKey), opts.reg.teamName)) : ""}
+      <div class="meta"><span><b>${esc([(opts.reg && opts.reg.planned && opts.reg.city) || e.city, e.state].filter(Boolean).join(", "))}</b></span>${where}${who}${e.ages&&!opts.reg?`<span>${esc(e.ages)}</span>`:""}${e.fee&&!opts.reg?`<span>${esc(e.fee)}</span>`:""}${multi?`<span>${fmtRange(e.start,e.end)}</span>`:""}</div>
+      ${flags}${e.note || opts.reg?.note?`<div class="note">${esc(e.note || opts.reg.note)}</div>`:""}${opts.reg ? gcBtn(gcLink(teamByKey(opts.reg.teamKey), opts.reg.teamName)) : ""}
     </div>
     ${opts.reg?"<div></div>":`<button type="button" class="star" aria-pressed="${on}" aria-label="${on?"Remove from saved":"Save tournament"}" data-k="${esc(key)}">${starSvg}</button>`}
     <div class="actions">
