@@ -23,6 +23,22 @@
    "venues": []
   },
   {
+   "team": "10U",
+   "squad": "Shelby Steel 2034 - Lackey",
+   "planned": true,
+   "name": "2027 PG Southeast Home-run For Hearts 3GG",
+   "start": "2027-02-13",
+   "end": "2027-02-13",
+   "city": "Albertville",
+   "state": "AL",
+   "sanction": "Perfect Game",
+   "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=27723",
+   "eventId": "43d512b303",
+   "note": "Planned. Not registered yet.",
+   "source": "manual",
+   "venues": []
+  },
+  {
    "team": "12U",
    "planned": true,
    "name": "Perfect Game Southeast Mardi Gras Bash 2/1 $375",
@@ -34,6 +50,21 @@
    "url": "https://www.perfectgame.org/Schedule/GroupedEvents.aspx?gid=27808",
    "eventId": "0773970544",
    "note": "Planned. Not registered yet.",
+   "source": "manual",
+   "venues": []
+  },
+  {
+   "team": "10U",
+   "squad": "Shelby Steel 2034 - Lackey",
+   "planned": true,
+   "name": "Shelby Steel Invitational",
+   "start": "2027-02-27",
+   "end": "2027-02-27",
+   "city": "Location TBD",
+   "state": "",
+   "sanction": "",
+   "url": "",
+   "note": "Planned. Location to come.",
    "source": "manual",
    "venues": []
   },
@@ -80,6 +111,21 @@
    "venues": []
   },
   {
+   "team": "10U",
+   "squad": "Shelby Steel 2034 - Lackey",
+   "planned": true,
+   "name": "Tournament TBD",
+   "start": "2027-03-27",
+   "end": "2027-03-27",
+   "city": "Location TBD",
+   "state": "",
+   "sanction": "",
+   "url": "",
+   "note": "Planned. Tournament details to come.",
+   "source": "manual",
+   "venues": []
+  },
+  {
    "team": "12U",
    "planned": true,
    "name": "USA Elite 50 Futures",
@@ -94,6 +140,21 @@
    "venues": []
   },
   {
+   "team": "10U",
+   "squad": "Shelby Steel 2034 - Lackey",
+   "planned": true,
+   "name": "USA Barbie Blitz",
+   "start": "2027-04-10",
+   "end": "2027-04-10",
+   "city": "Pell City",
+   "state": "AL",
+   "sanction": "USA Softball",
+   "url": "",
+   "note": "Planned. Date to be confirmed.",
+   "source": "manual",
+   "venues": []
+  },
+  {
    "team": "12U",
    "planned": true,
    "name": "USSSA Local Event",
@@ -104,6 +165,22 @@
    "sanction": "USSSA",
    "url": "",
    "note": "Planned. Tournament details to come.",
+   "source": "manual",
+   "venues": []
+  },
+  {
+   "team": "10U",
+   "squad": "Shelby Steel 2034 - Lackey",
+   "planned": true,
+   "name": "USA Border Wars (6 game friendly with championship))",
+   "start": "2027-04-24",
+   "end": "2027-04-25",
+   "city": "Montgomery",
+   "state": "AL",
+   "sanction": "USA Softball",
+   "url": "https://usasoftballofalabama.com/pages/event/8185975761",
+   "eventId": "634cdd385f",
+   "note": "Planned. Not registered yet.",
    "source": "manual",
    "venues": []
   },
@@ -129,6 +206,33 @@
     {
      "name": "Southern Pines Regional Sports Complex",
      "address": "575 Southern Pines Road, Dublin, GA, 31021",
+     "ages": []
+    }
+   ]
+  },
+  {
+   "team": "10U",
+   "squad": "Shelby Steel 2034 - Lackey",
+   "planned": true,
+   "name": "PGF Super Select Southern Championship(Instant Replay Event)",
+   "start": "2027-05-07",
+   "end": "2027-05-09",
+   "city": "Gardendale/Hoover",
+   "state": "AL",
+   "sanction": "PGF",
+   "url": "https://softball.tournamentconnect.premiergirlsfastpitch.com/events/register/tournaments/provider/premiergirlsfastpitch#event-5315",
+   "eventId": "d3aa2e3b53",
+   "note": "Planned. Not registered yet.",
+   "source": "manual",
+   "venues": [
+    {
+     "name": "Gardendale Sports Complex",
+     "address": "2109 Moncrief Rd, Gardendale, 35071",
+     "ages": []
+    },
+    {
+     "name": "Hoover Metropolitan Sports Complex",
+     "address": "100 Ben Chapman Drive, Hoover, 35244",
      "ages": []
     }
    ]
@@ -206,6 +310,21 @@
    ]
   },
   {
+   "team": "10U",
+   "squad": "Shelby Steel 2034 - Lackey",
+   "planned": true,
+   "name": "Tournament TBD",
+   "start": "2027-06-05",
+   "end": "2027-06-05",
+   "city": "Location TBD",
+   "state": "",
+   "sanction": "",
+   "url": "",
+   "note": "Planned. Tournament details to come.",
+   "source": "manual",
+   "venues": []
+  },
+  {
    "team": "12U",
    "planned": true,
    "name": "USSSA Local Event",
@@ -233,6 +352,48 @@
    "note": "Planned. Not registered yet.",
    "source": "manual",
    "venues": []
+  },
+  {
+   "team": "10U",
+   "squad": "Shelby Steel 2034 - Lackey",
+   "planned": true,
+   "name": "Tournament TBD",
+   "start": "2027-06-19",
+   "end": "2027-06-19",
+   "city": "Location TBD",
+   "state": "",
+   "sanction": "",
+   "url": "",
+   "note": "Planned. Tournament details to come.",
+   "source": "manual",
+   "venues": []
+  },
+  {
+   "team": "10U",
+   "squad": "Shelby Steel 2034 - Lackey",
+   "planned": true,
+   "name": "THE 2027 GRAND SLAM SOFTBALL WORLD SERIES",
+   "start": "2027-06-21",
+   "end": "2027-06-27",
+   "city": "Panama City Beach",
+   "state": "FL",
+   "sanction": "Grand Slam",
+   "url": "https://www.grandslamtournaments.com/fastpitch/Events/Details/4731/the-2027-grand-slam-softball-world-series",
+   "eventId": "efc3e3d73a",
+   "note": "Planned. Not registered yet.",
+   "source": "manual",
+   "venues": [
+    {
+     "name": "Frank Brown Park",
+     "address": "16200 Panama City Beach Parkway, Panama City Beach, FL 32413",
+     "ages": []
+    },
+    {
+     "name": "Southport Sports Complex",
+     "address": "8598 State Road 77, Southport, FL 32409",
+     "ages": []
+    }
+   ]
   },
   {
    "team": "12U",
