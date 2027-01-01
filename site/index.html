@@ -545,7 +545,7 @@ function computeRegs(){
     }
   }
   for (const r of OURS.registrations || []) if (r.source === "manual")
-    for (const t of MY) if ((TEAM.match||[]).some(m => norm(m) === t.match) && (!t.age || t.age === parseInt(r.team))) add({...r, eventId:r.eventId || r.name + "|" + r.start}, t, {});
+    for (const t of MY) if (((TEAM.match||[]).some(m => norm(m) === t.match) || (r.squad && norm(r.squad) === t.match)) && (!t.age || t.age === parseInt(r.team))) add({...r, eventId:r.eventId || r.name + "|" + r.start}, t, {});
   REGS = out.sort((a,b) => a.start.localeCompare(b.start));
 }
 const activeKeys = () => new Set(activeTeams().map(teamKey));
