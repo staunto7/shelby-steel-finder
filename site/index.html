@@ -22,7 +22,14 @@
 <title>Shelby Steel Tournament Finder</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <!-- Home-screen app: SS icon, opens full screen with the black header running under the status bar. -->
-<link rel="manifest" href="manifest.webmanifest">
+<script>
+/* iPhone and iPad give a home-screen app its own storage, separate from Safari, and a manifest's start_url would open it
+   with no teams. So there we skip the manifest: the icon opens the page's own address, which carries the followed teams
+   (?my=, kept current by syncAddress). Name, icon and full screen come from the apple- tags below. Android shares
+   storage with Chrome and keeps the manifest. */
+window.IS_IOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+if (!IS_IOS) document.write('<link rel="manifest" href="manifest.webmanifest">');
+</script>
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="theme-color" content="#0B0D10">
@@ -516,7 +523,14 @@ function initMyTeams(){
     saveMy();
   }
 }
-const saveMy = () => store.set("myteams", MY);
+const saveMy = () => { store.set("myteams", MY); syncAddress(); };
+const isHomeApp = () => matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+const packTeams = () => JSON.stringify(MY.map(t => [t.label, t.match, t.age || 0, t.preset ? 1 : t.exact ? 2 : 0, ...(t.gc ? [t.gc] : [])]));
+/* Keep the followed teams in Safari's address, so "Add to Home Screen" brings them along. */
+function syncAddress(){
+  if (!window.IS_IOS || isHomeApp()) return;
+  history.replaceState(null, "", location.pathname + (MY.length ? "?my=" + encodeURIComponent(packTeams()) : "") + location.hash);
+}
 const activeTeams = () => MY.filter(t => t.on);
 const teamMatches = (t, name, age) => norm(name).includes(t.match) && (!t.age || !age || age === 99 || t.age === age);
 /* GameChanger: no API, so a team's GameChanger page is a link someone pastes in. A parent's own link is saved with
@@ -983,13 +997,23 @@ function refreshTeams(){
   if (document.body.dataset.view === "games") renderGames();
 }
 /* Our schedule: where the followed teams are registered. */
+/* Nothing followed yet: one-tap buttons for the club's own teams that have upcoming dates. */
+function clubPicks(){
+  const ages = [...new Set((OURS.registrations || []).filter(r => (r.end||r.start) >= iso(today)).map(r => parseInt(r.team)))].filter(Boolean).sort((a,b) => a-b);
+  return ages.length ? `<div class="seg" style="margin-top:12px">${ages.map(a => `<button type="button" class="chip" data-club="${a}">Follow ${esc(TEAM.name)} ${a}U</button>`).join("")}</div>` : "";
+}
+document.getElementById("oursList").addEventListener("click", e => {
+  const b = e.target.closest("[data-club]"); if (!b) return;
+  const age = +b.dataset.club;
+  toggleFollow({label:`${TEAM.name} ${age}U`, match:norm((TEAM.match || [])[0] || TEAM.name), age, preset:true, on:true});
+});
 function renderOurs(){
   renderFollowChips("follow");
   document.getElementById("oursTitle").textContent = "Your teams' schedule";
   const byId = Object.fromEntries(EVENTS.map(e => [e.id, e])), on = activeKeys();
   const regs = REGS.filter(r => on.has(r.teamKey) && (r.end||r.start) >= iso(today));
   const list = document.getElementById("oursList");
-  if (!MY.length){ list.innerHTML = `<div class="none">Tap <b>+ Find your team</b> to search for your team and see where it's playing. You can follow more than one.</div>`; return; }
+  if (!MY.length){ list.innerHTML = `<div class="none">Tap <b>+ Find your team</b> to search for your team and see where it's playing. You can follow more than one.${clubPicks()}</div>`; return; }
   if (!on.size){ list.innerHTML = `<div class="none">Turn on a team above to see where they're playing.</div>`; return; }
   if (!regs.length){ list.innerHTML = `<div class="none">No upcoming tournaments found for ${esc(activeTeams().map(t => t.label).join(", "))} yet. They show up here automatically once a sanction lists the team.</div>`; return; }
   list.innerHTML = regs.map(r => card(r.eventId && byId[r.eventId] ? byId[r.eventId] : r, {reg:r})).join("");
@@ -1064,19 +1088,23 @@ sheet.addEventListener("change", e => {
 });
 /* Share: a link that offers the same teams to whoever opens it (a coach can send it to the team's parents). */
 document.getElementById("shareTeams").addEventListener("click", async e => {
-  const data = MY.map(t => [t.label, t.match, t.age || 0, t.preset ? 1 : t.exact ? 2 : 0, ...(t.gc ? [t.gc] : [])]);
-  const url = location.origin + location.pathname + "#teams=" + encodeURIComponent(JSON.stringify(data));
+  const url = location.origin + location.pathname + "#teams=" + encodeURIComponent(packTeams());
   try { if (navigator.share) await navigator.share({title:"Teams to follow", url}); else { await navigator.clipboard.writeText(url); e.currentTarget.textContent = "Link copied"; } }
   catch(err){}
 });
 let PENDING_IMPORT = [];
 function checkImport(){
-  const m = location.hash.match(/teams=([^&]+)/); if (!m) return;
-  history.replaceState(null, "", location.pathname + location.search);
+  const shared = location.hash.match(/teams=([^&]+)/), m = shared || location.search.match(/[?&]my=([^&]+)/);
+  if (!m){ syncAddress(); return; }
+  if (shared) history.replaceState(null, "", location.pathname + location.search);
   try {
     PENDING_IMPORT = JSON.parse(decodeURIComponent(m[1])).slice(0, 20).map(([label, match, age, kind, gc]) =>
       ({label:String(label).slice(0, 80), match:norm(match).slice(0, 80), age:+age || null, preset:kind === 1, exact:kind === 2, on:true, ...(gcOk(gc || "") ? {gc:gcOk(gc)} : {})})).filter(t => t.match);
   } catch(err){ return; }
+  if (!shared){  // teams carried in the address: a new home-screen app follows them right away; after that its own list wins
+    if (store.get("myteams", null) !== null){ PENDING_IMPORT = []; syncAddress(); return; }
+    if (isHomeApp()){ MY = PENDING_IMPORT; PENDING_IMPORT = []; saveMy(); refreshTeams(); return; }
+  }
   let linked = 0;  // teams already followed pick up a shared GameChanger link they don't have yet
   for (const t of PENDING_IMPORT){ const x = MY.find(m => teamKey(m) === teamKey(t)); if (x && t.gc && !x.gc){ x.gc = t.gc; linked++; } }
   if (linked){ saveMy(); refreshTeams(); }
